@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PDF変換・圧縮</string>
+    <string name="widget_compact_2x2_name">PDFスキャン (2×2)</string>
+    <string name="widget_compact_2x2_description">カメラ書類スキャンと写真PDF変換をワンタップ起動。</string>
+    <string name="widget_studio_4x2_name">PDFオフラインスタジオ (4×2)</string>
+    <string name="widget_studio_4x2_description">スキャン・写真PDF・圧縮・最近のPDFへ素早くアクセス。</string>
+    <string name="widget_action_scan">スキャン</string>
+    <string name="widget_action_photo_to_pdf">写真PDF</string>
+    <string name="widget_action_compress">PDF圧縮</string>
+    <string name="widget_action_last_pdf_label">最近のPDF:</string>
+    <string name="widget_action_last_pdf_empty">ライブラリを開く</string>
+    <string name="widget_preview_showcase_pdf_title">見積書_2026_A4.pdf</string>
+</resources>

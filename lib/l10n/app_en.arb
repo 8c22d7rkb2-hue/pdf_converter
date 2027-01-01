@@ -1,0 +1,514 @@
+{
+  "@@locale": "en",
+  "appTitle": "PDF Converter & Signer",
+  "studioSubtitle": "Precision Offline Document Studio",
+  "offlinePrivacyBadge": "100% Offline • Zero Cloud Uploads",
+  "navStudio": "Studio",
+  "navLibrary": "Library",
+  "navVault": "Vault",
+  "navSettings": "Settings",
+  "sectionCoreTools": "PDF Tools",
+  "sectionSecurityAndVault": "Security & Seals",
+  "toolPhotoToPdfTitle": "Photo to PDF",
+  "toolPhotoToPdfSubtitle": "Convert HEIC, JPG & PNG in batches",
+  "toolCameraScanTitle": "Camera Scan",
+  "toolCameraScanSubtitle": "Auto-crop & crisp B/W filters",
+  "toolCompressPdfTitle": "Compress PDF",
+  "toolCompressPdfSubtitle": "Shrink under 2 MB for portals",
+  "toolMergeSplitTitle": "Merge & Organize",
+  "toolMergeSplitSubtitle": "Combine, split, reorder & rotate",
+  "toolPdfToImageTitle": "PDF to Images",
+  "toolPdfToImageSubtitle": "150 / 300 DPI JPG or PNG ZIP",
+  "toolHankoSignTitle": "Sign & Hanko Seal",
+  "toolHankoSignSubtitle": "Vector ink & vermilion stamps",
+  "toolPasswordLockTitle": "Password Lock",
+  "toolPasswordLockSubtitle": "Offline AES PDF encryption",
+  "toolPrivateVaultTitle": "Private Vault",
+  "toolPrivateVaultSubtitle": "Biometric-locked local folder",
+  "paperA4": "A4",
+  "paperUsLetter": "US Letter",
+  "paperFitImage": "Fit Image",
+  "defaultPaperBadge": "Default Paper: {paper}",
+  "@defaultPaperBadge": {
+    "placeholders": {
+      "paper": {
+        "type": "String"
+      }
+    }
+  },
+  "compressionLightTitle": "Light (~200 DPI)",
+  "compressionLightSubtitle": "Sharp print quality with modest savings",
+  "compressionBalancedTitle": "Balanced (< 2 MB Portal)",
+  "compressionBalancedSubtitle": "Tuned for job, visa & government uploads",
+  "compressionMaxTitle": "Max (~96 DPI)",
+  "compressionMaxSubtitle": "Smallest file size for quick messaging",
+  "compressionBeforeLabel": "Before",
+  "compressionAfterLabel": "After",
+  "compressionSavedPercent": "Saved {percent}%",
+  "@compressionSavedPercent": {
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "compressionSummaryTemplate": "{before} → {after} (Saved {percent}%)",
+  "@compressionSummaryTemplate": {
+    "placeholders": {
+      "before": {
+        "type": "String"
+      },
+      "after": {
+        "type": "String"
+      },
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "hankoStyleMaruin": "Round Seal (Maruin)",
+  "hankoStyleHizukein": "Date Seal (Hizukein)",
+  "hankoStyleKakuin": "Square Seal (Kakuin)",
+  "hankoLegalNotice": "Visual electronic seals created here are designed for everyday document workflows and do not constitute government-certified cryptographic certificates.",
+  "proTitle": "Unlock Unlimited Offline Pro",
+  "proZeroWatermarkBadge": "Zero Watermarks — Even on Free Plan",
+  "proPlanMonthlyTitle": "Monthly",
+  "proPlanYearlyTitle": "Annual",
+  "proPlanLifetimeTitle": "Lifetime",
+  "proPlanLifetimeLabel": "One-Time Purchase",
+  "restorePurchases": "Restore Purchases",
+  "settingsLegalSectionTitle": "About & Legal",
+  "settingsPublisherLabel": "Publisher",
+  "settingsSupportEmailLabel": "Support",
+  "settingsOfflineGuarantee": "All PDF conversion, compression, and signing run 100% locally on your device.",
+  "themeLightLabel": "Light",
+  "themeDarkLabel": "Dark",
+  "themeSystemLabel": "System",
+  "languageSelectorLabel": "Language",
+  "foundationReadyBanner": "Offline Native PDF Architecture Ready",
+  "importPdfButton": "Import PDF",
+  "recentDocumentsTitle": "Recent Documents",
+  "viewAllLibraryButton": "View All",
+  "emptyRecentTitle": "No PDFs in Your Studio Yet",
+  "emptyRecentSubtitle": "Import an existing PDF or launch Camera Scan or Photo to PDF above — 100% offline.",
+  "pageCountLabel": "{count, plural, =0{0 pages} =1{1 page} other{{count} pages}}",
+  "@pageCountLabel": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "encryptedBadgeLabel": "Locked",
+  "librarySearchHint": "Search PDFs by title…",
+  "filterAllLabel": "All",
+  "filterFavoritesLabel": "Favorites",
+  "newFolderButton": "+ New Folder",
+  "newFolderDialogTitle": "New Folder",
+  "renameFolderDialogTitle": "Rename Folder",
+  "deleteFolderDialogTitle": "Delete Folder?",
+  "deleteFolderDialogBody": "Documents inside this folder will remain safely in your Library.",
+  "folderNameHint": "Folder name",
+  "noFolderUnassigned": "No Folder (All Library)",
+  "sortRecentLabel": "Recent",
+  "sortNameAscLabel": "Name A–Z",
+  "sortSizeDescLabel": "Largest Size",
+  "emptyLibraryFilteredTitle": "No Matching Documents",
+  "sourceImported": "Imported",
+  "sourceCameraScan": "Scan",
+  "sourcePhotoToPdf": "Photo PDF",
+  "sourceCompressed": "Compressed",
+  "sourceMerged": "Merged",
+  "sourceOrganized": "Organized",
+  "sourceSignedHanko": "Signed / Seal",
+  "sourcePasswordLocked": "AES Locked",
+  "sourcePasswordUnlocked": "Unlocked",
+  "actionOpen": "Open",
+  "actionShare": "Share",
+  "actionRename": "Rename",
+  "actionMoveToFolder": "Move to Folder",
+  "actionMoveToVault": "Move to Private Vault",
+  "actionRemoveFromVault": "Restore to Library",
+  "actionDelete": "Delete",
+  "actionCancel": "Cancel",
+  "actionSave": "Save",
+  "actionCreate": "Create",
+  "renameDocumentDialogTitle": "Rename PDF",
+  "deleteDocumentDialogTitle": "Delete PDF Permanently?",
+  "deleteDocumentDialogBody": "This removes the local PDF copy from app storage.",
+  "movedToVaultNotice": "Moved to Private Vault",
+  "viewerEncryptedTitle": "Password-Protected PDF",
+  "viewerEncryptedSubtitle": "Enter the document password to render pages locally in memory. Your password is never saved.",
+  "viewerPasswordHint": "Document password",
+  "viewerUnlockButton": "Unlock & View",
+  "viewerInvalidPasswordError": "Incorrect password. Please try again.",
+  "viewerPageCounter": "{current} / {total}",
+  "@viewerPageCounter": {
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "viewerQuickActionsBanner": "Opened External PDF — Quick Tools:",
+  "viewerDismissBanner": "Dismiss",
+  "vaultGateTitle": "Biometric Private Vault",
+  "vaultGateSubtitle": "Confidential PDFs moved to your Vault stay hidden from Recent & Library views until unlocked with fingerprint, face unlock, or device biometrics.",
+  "vaultLockedCountBadge": "{count, plural, =0{0 Vaulted PDFs Protected} =1{1 Vaulted PDF Protected} other{{count} Vaulted PDFs Protected}}",
+  "@vaultLockedCountBadge": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "vaultUnlockCta": "Unlock Private Vault",
+  "vaultPhaseReadyNote": "Local biometric encryption shield active.",
+  "settingsAppearanceSection": "Appearance & Language",
+  "settingsPaperSection": "Default PDF Paper Format",
+  "settingsPaperAutoNote": "Automatically matched to your region (US Letter for English, A4 international) or customize below.",
+  "settingsUseLocaleDefault": "Auto ({paper})",
+  "@settingsUseLocaleDefault": {
+    "placeholders": {
+      "paper": {
+        "type": "String"
+      }
+    }
+  },
+  "toolWorkspaceReadyTitle": "Offline Studio Workspace",
+  "toolWorkspaceTargetDocument": "Selected PDF: {title}",
+  "@toolWorkspaceTargetDocument": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "toolWorkspaceNoDocument": "Ready to select or capture offline files.",
+  "scanIntakeCameraTitle": "Smart Camera Scan",
+  "scanIntakeCameraSubtitle": "Auto edge detection & crisp document lighting",
+  "scanIntakeGalleryTitle": "Photo & HEIC Gallery",
+  "scanIntakeGallerySubtitle": "Batch select JPG, PNG & HEIC photos",
+  "scanIntakeFilesTitle": "Browse Image Files",
+  "scanIntakeFilesSubtitle": "Import raw HEIC, PNG, or JPG from Files",
+  "filterOriginal": "Original",
+  "filterCrispBw": "Crisp B&W",
+  "filterMagicContrast": "Magic Contrast",
+  "filterGrayscale": "Grayscale",
+  "filterApplyToAll": "Apply filter to all pages",
+  "cropEditorTitle": "Perspective Crop & Filter",
+  "cropResetFullPage": "Reset Full Page",
+  "cropRotate90": "Rotate 90°",
+  "cropApplyButton": "Apply",
+  "cropBadgeAdjusted": "Cropped",
+  "pageMoveLeftTooltip": "Move earlier",
+  "pageMoveRightTooltip": "Move later",
+  "pageCropFilterAction": "Crop",
+  "addMorePagesButton": "Add Pages",
+  "clearAllPagesButton": "Clear All",
+  "marginPresetLabel": "Margins",
+  "marginNone": "No Margin",
+  "marginCompact": "Compact",
+  "marginStandard": "Standard",
+  "outputFileNameLabel": "PDF Filename",
+  "createPdfCtaPages": "{count, plural, =1{Create PDF (1 Page)} other{Create PDF ({count} Pages)}}",
+  "@createPdfCtaPages": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "exportingPdfProgress": "Generating Offline PDF…",
+  "freePageLimitBanner": "Free Plan: Up to {limit} pages per PDF (Zero Watermarks). Unlock Pro for unlimited pages.",
+  "@freePageLimitBanner": {
+    "placeholders": {
+      "limit": {
+        "type": "int"
+      }
+    }
+  },
+  "upgradeToProShort": "Unlock Pro",
+  "celebrationHeadline": "PDF Ready • Zero Watermarks",
+  "celebrationStoredLocallyPill": "Zero Watermarks • Stored Locally",
+  "celebrationSharePdfCta": "Share PDF",
+  "celebrationOpenViewerCta": "Open in Viewer",
+  "celebrationDoneCta": "Done",
+  "pickerSelectPdfTitle": "Select a PDF Document",
+  "pickerSelectPdfSubtitle": "Choose from your offline Studio Library or browse device files.",
+  "pickerChooseFromLibrary": "Choose from Library",
+  "pickerBrowseDeviceFiles": "Browse Files",
+  "unlockedCopyTitle": "{title} (Unlocked)",
+  "@unlockedCopyTitle": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "changePdfButton": "Change PDF",
+  "compressorScreenTitle": "Compress PDF",
+  "compressorCtaButton": "Compress PDF",
+  "compressingProgressLabel": "Compressing Offline…",
+  "compressionComparisonHeadline": "Before: {before} → After: {after} (Saved {percent}%!)",
+  "@compressionComparisonHeadline": {
+    "placeholders": {
+      "before": {
+        "type": "String"
+      },
+      "after": {
+        "type": "String"
+      },
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "portalReadyUnder2MbBadge": "< 2.0 MB Portal Ready",
+  "proBadgeShort": "PRO",
+  "openCelebrationCardButton": "Result Summary",
+  "quotaRemainingAdvancedBanner": "Free Daily Tool Exports: {remaining} of {total} left (Zero Watermarks)",
+  "@quotaRemainingAdvancedBanner": {
+    "placeholders": {
+      "remaining": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "quotaDailyLimitReachedBanner": "You’ve used your 2 free daily tool exports. Unlock Pro for unlimited offline compression, merging & signing.",
+  "quotaProPortalTierBanner": "The < 2 MB Job & Gov Portal tier is a Pro feature. Choose Light or Max for free, or unlock Pro.",
+  "mergeSplitScreenTitle": "Merge, Split & Organize",
+  "tabMergePdfs": "Merge PDFs",
+  "tabSplitOrganize": "Split & Organize",
+  "mergeAddPdfsButton": "Add PDFs",
+  "mergeSummaryPill": "{fileCount, plural, =1{1 PDF} other{{fileCount} PDFs}} • {pageCount, plural, =1{1 Total Page} other{{pageCount} Total Pages}}",
+  "@mergeSummaryPill": {
+    "placeholders": {
+      "fileCount": {
+        "type": "int"
+      },
+      "pageCount": {
+        "type": "int"
+      }
+    }
+  },
+  "mergeCtaButton": "Merge PDFs",
+  "mergeNeedAtLeastTwoHint": "Add at least 2 PDF files to reorder and merge.",
+  "rangeInputHint": "Page range (e.g. 1-3, 5)",
+  "rangeSelectAction": "Select Range",
+  "rangeExtractKeepAction": "Keep Only Range",
+  "rangeErrorInvalid": "Enter valid pages within document bounds (e.g. 1-3, 5).",
+  "organizeSelectAll": "Select All",
+  "organizeRotateSelected": "Rotate Selected 90°",
+  "organizeDeleteSelected": "Delete Selected",
+  "organizeResetOriginal": "Reset",
+  "organizeExportCta": "{count, plural, =1{Export PDF (1 Page)} other{Export PDF ({count} Pages)}}",
+  "@organizeExportCta": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "pdfToImagesScreenTitle": "PDF to Images",
+  "formatJpgLabel": "JPG",
+  "formatPngLabel": "PNG",
+  "dpi150Label": "150 DPI (Fast)",
+  "dpi300Label": "300 DPI (High Print)",
+  "exportAllPagesToggle": "Export All Pages",
+  "convertToImagesCta": "Convert to Images",
+  "exportedImagesSummaryPill": "{count, plural, =1{1 Image} other{{count} Images}} • {dpi} DPI {format}",
+  "@exportedImagesSummaryPill": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "dpi": {
+        "type": "int"
+      },
+      "format": {
+        "type": "String"
+      }
+    }
+  },
+  "saveToPhotosCta": "Save to Photos",
+  "exportZipCta": "Export .ZIP",
+  "shareImagesCta": "Share Images",
+  "savedToPhotosSuccess": "{count, plural, =1{Saved 1 image to Photos} other{Saved {count} images to Photos}}",
+  "@savedToPhotosSuccess": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "quotaHankoProBanner": "Japanese Hanko electronic seals (Maruin, Date Stamp & Kakuin) are part of Offline Pro. Handwritten ink signatures are included in the Free plan.",
+  "quotaPasswordProBanner": "AES PDF Password Lock & Unlock is a Pro Studio feature.",
+  "quotaVaultProBanner": "The Biometric Private Vault is part of Offline Pro.",
+  "signHankoScreenTitle": "Sign & Hanko Seal",
+  "addSignatureButton": "+ Draw Signature",
+  "addHankoButton": "+ Hanko Seal",
+  "savedStampsButton": "Saved Stamps",
+  "noSavedStampsEmpty": "No saved signatures or Hanko seals yet.",
+  "saveToStampsToggle": "Save for future reuse",
+  "defaultSignatureStampLabel": "Signature",
+  "signaturePadTitle": "Draw Ink Signature",
+  "inkColorBlack": "Black",
+  "inkColorNavy": "Navy",
+  "inkColorVermilion": "Vermilion",
+  "nibWeightFine": "Fine",
+  "nibWeightMedium": "Medium",
+  "nibWeightBold": "Bold",
+  "actionUndo": "Undo",
+  "actionClear": "Clear",
+  "placeOnDocumentButton": "Place on Page",
+  "pageChipLabel": "P{page}",
+  "@pageChipLabel": {
+    "placeholders": {
+      "page": {
+        "type": "int"
+      }
+    }
+  },
+  "pageChipWithStampsLabel": "P{page} ({count})",
+  "@pageChipWithStampsLabel": {
+    "placeholders": {
+      "page": {
+        "type": "int"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "hankoGeneratorTitle": "Japanese Hanko Seal",
+  "hankoTextFieldLabel": "Seal Text (1–4 chars)",
+  "hankoTopBandLabel": "Top Band (Dept / Title)",
+  "hankoBottomBandLabel": "Bottom Band (Name / Stamp)",
+  "hankoSquareTextLabel": "Square Seal Text",
+  "hankoCalendarGregorian": "YYYY.MM.DD",
+  "hankoCalendarReiwa": "Reiwa Era",
+  "hankoPickDateButton": "Change Date",
+  "hankoPresetCompleted": "済",
+  "hankoPresetApproved": "承認",
+  "hankoPresetInspected": "検収",
+  "hankoPresetConfidential": "秘",
+  "hankoPresetUrgent": "至急",
+  "stampScaleSmaller": "Size −",
+  "stampScaleLarger": "Size +",
+  "stampRotateLeft": "Rotate −15°",
+  "stampRotateRight": "Rotate +15°",
+  "stampDuplicate": "Duplicate",
+  "applyAndSavePdfCta": "{count, plural, =1{Apply & Save PDF (1 Item)} other{Apply & Save PDF ({count} Items)}}",
+  "@applyAndSavePdfCta": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "passwordStudioTitle": "PDF Password Lock",
+  "tabLockPdf": "Lock PDF (AES)",
+  "tabUnlockPdf": "Unlock PDF",
+  "openPasswordLabel": "Open Password (Required)",
+  "confirmOpenPasswordLabel": "Confirm Open Password",
+  "ownerPasswordOptionalLabel": "Permissions / Owner Password (Optional)",
+  "currentPdfPasswordLabel": "Current PDF Password",
+  "offlineAesReminder": "100% Offline AES Encryption • Passwords are never uploaded or stored — keep your password safe.",
+  "passwordMismatchError": "Passwords do not match.",
+  "passwordEmptyError": "Please enter a password.",
+  "lockPdfCta": "Encrypt & Lock PDF",
+  "unlockPdfCta": "Unlock & Remove Password",
+  "vaultUnlockedTitle": "Private Vault (Unlocked)",
+  "vaultAutoLockNotice": "Auto-locks immediately when app goes to background",
+  "vaultLockNowTooltip": "Lock Vault Now",
+  "vaultAddFromLibraryButton": "+ Add PDF to Vault",
+  "vaultEmptyUnlocked": "Your Private Vault is empty. Move confidential PDFs here to hide them from Recent & Library.",
+  "vaultDeviceNotConfiguredError": "Biometrics or device screen lock is not configured on this device. Enable screen lock in OS Settings first.",
+  "vaultAuthFailedError": "Authentication cancelled or failed.",
+  "vaultAuthReason": "Authenticate to unlock your offline Private Vault",
+  "onboardingSkipButton": "Skip",
+  "onboardingNextButton": "Next",
+  "onboardingStartButton": "Start Studio",
+  "onboardingSlide1Title": "Scan & Convert 100% Offline",
+  "onboardingSlide1Body": "Turn camera scans, photos, and HEIC files into crisp, watermark-free PDFs on your device — zero cloud uploads.",
+  "onboardingSlide2Title": "Smart < 2 MB Portal Compression",
+  "onboardingSlide2Body": "Shrink large PDFs for job, visa, and government portals, or merge, split, and rotate pages in seconds.",
+  "onboardingSlide3Title": "Sign, Japanese Hanko & Private Vault",
+  "onboardingSlide3Body": "Add smooth ink signatures, vermilion seals, AES password encryption, and biometric Private Vault protection.",
+  "onboardingPaperPrompt": "Preferred Default Paper Size",
+  "celebrationSaveToDeviceCta": "Save Copy to Device",
+  "celebrationSavedToDeviceToast": "PDF copy saved to your device.",
+  "celebrationRenameTooltip": "Rename PDF",
+  "librarySelectedCountLabel": "{count, plural, =1{1 Selected} other{{count} Selected}}",
+  "@librarySelectedCountLabel": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "librarySelectAllTooltip": "Select All",
+  "libraryClearSelectionTooltip": "Clear Selection",
+  "batchDeleteConfirmTitle": "{count, plural, =1{Delete 1 PDF?} other{Delete {count} PDFs?}}",
+  "@batchDeleteConfirmTitle": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "batchDeleteConfirmBody": "Selected PDFs will be permanently removed from your offline Studio Library.",
+  "settingsReplayOnboardingButton": "Replay Welcome Tour",
+  "proSubtitle": "100% Offline • Zero Cloud Uploads • Zero Watermarks on Free & Pro",
+  "proActiveBadge": "Pro Unlocked",
+  "proActiveSubtitle": "All offline PDF tools, Hanko seals, AES encryption, Private Vault & ad-free studio are unlocked.",
+  "proSettingsUpgradeSubtitle": "Unlimited pages, < 2 MB portal compression, Hanko seals, AES lock, Private Vault & 0 ads.",
+  "proBenefitUnlimitedPages": "Unlimited pages & daily batch PDF exports",
+  "proBenefitPortalCompression": "< 2 MB Smart Job & Gov Portal Compression",
+  "proBenefitHankoSuite": "3-Style Japanese Hanko Seal Suite (Maruin, Date, Kakuin)",
+  "proBenefitAesPassword": "Offline AES PDF Password Lock & Unlock",
+  "proBenefitPrivateVault": "Biometric-Protected Private PDF Vault",
+  "proBenefitAdFree": "100% Ad-Free Precision Studio",
+  "proBestValueBadge": "Best Value",
+  "proYearlySubtitle": "Billed annually • Save 58%",
+  "proLifetimeSubtitle": "Pay once, own forever • No recurring fees",
+  "proMonthlySubtitle": "Flexible monthly billing • Cancel anytime",
+  "proPeriodPerMonth": "{price} / mo",
+  "@proPeriodPerMonth": {
+    "placeholders": {
+      "price": {
+        "type": "String"
+      }
+    }
+  },
+  "proPeriodPerYear": "{price} / yr",
+  "@proPeriodPerYear": {
+    "placeholders": {
+      "price": {
+        "type": "String"
+      }
+    }
+  },
+  "proContinueWithPlanCta": "Continue — {price}",
+  "@proContinueWithPlanCta": {
+    "placeholders": {
+      "price": {
+        "type": "String"
+      }
+    }
+  },
+  "proProcessingLabel": "Processing…",
+  "proPurchaseRestoredToast": "Pro purchases restored.",
+  "proNoPurchasesFoundToast": "No previous Pro purchases found on this account.",
+  "proPurchaseErrorToast": "Purchase could not be completed. Please try again.",
+  "proApple312ComplianceNotice": "Subscriptions renew automatically unless cancelled at least 24 hours before the end of the current period. Your account is charged for renewal within 24 hours prior to the end of the current period. Manage or cancel anytime in your store account settings. Lifetime is a non-recurring one-time purchase.",
+  "privacyPolicyTitle": "Privacy Policy",
+  "termsOfUseTitle": "Terms of Use"
+}

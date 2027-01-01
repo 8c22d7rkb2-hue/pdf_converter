@@ -1,0 +1,6 @@
+"CFBundleDisplayName" = "Konverter PDF";
+"NSCameraUsageDescription" = "Akses kamera digunakan sepenuhnya secara offline di perangkat Anda untuk memindai dokumen menjadi file PDF.";
+"NSFaceIDUsageDescription" = "Face ID melindungi akses ke dokumen PDF rahasia yang disimpan di Brankas Pribadi offline Anda.";
+"NSPhotoLibraryUsageDescription" = "Akses pustaka foto memungkinkan Anda memilih foto di perangkat untuk diubah secara lokal menjadi file PDF.";
+"NSPhotoLibraryAddUsageDescription" = "Memungkinkan penyimpanan gambar halaman PDF yang diekspor langsung ke aplikasi Foto.";
+"NSUserTrackingUsageDescription" = "Pengidentifikasi ini digunakan untuk menampilkan iklan yang lebih relevan di versi gratis dan membatasi pengulangan iklan. Dokumen PDF dan Brankas Pribadi Anda tetap 100% pribadi secara offline di perangkat Anda.";

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Conversor PDF</string>
+    <string name="widget_compact_2x2_name">Scanner PDF rápido (2×2)</string>
+    <string name="widget_compact_2x2_description">Atalho offline para Scanner de câmera e Foto para PDF.</string>
+    <string name="widget_studio_4x2_name">Estúdio PDF offline (4×2)</string>
+    <string name="widget_studio_4x2_description">Acesso rápido a Digitalizar, Foto para PDF, Comprimir e último PDF.</string>
+    <string name="widget_action_scan">Digitalizar</string>
+    <string name="widget_action_photo_to_pdf">Foto PDF</string>
+    <string name="widget_action_compress">Comprimir</string>
+    <string name="widget_action_last_pdf_label">Último PDF:</string>
+    <string name="widget_action_last_pdf_empty">Abrir Biblioteca</string>
+    <string name="widget_preview_showcase_pdf_title">Contrato_2026_A4.pdf</string>
+</resources>

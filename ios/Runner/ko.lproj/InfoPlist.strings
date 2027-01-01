@@ -1,0 +1,6 @@
+"CFBundleDisplayName" = "PDF 변환·압축";
+"NSCameraUsageDescription" = "문서를 기기 내에서 오프라인으로 스캔하여 PDF 파일로 변환하기 위해 카메라 접근 권한이 필요합니다. 이미지는 외부 서버로 전송되지 않습니다.";
+"NSFaceIDUsageDescription" = "오프라인 보안 금고에 보관된 기밀 PDF 문서를 보호하고 잠금 해제하기 위해 Face ID를 사용합니다.";
+"NSPhotoLibraryUsageDescription" = "기기의 사진을 선택하여 오프라인에서 PDF 파일로 변환하기 위해 사진 보관함 접근 권한이 필요합니다.";
+"NSPhotoLibraryAddUsageDescription" = "PDF에서 내보낸 페이지 이미지를 사진 앱에 직접 저장하기 위해 사용합니다.";
+"NSUserTrackingUsageDescription" = "무료 버전에서 더 관련성 높은 광고를 제공하고 반복 노출을 줄이기 위해 사용됩니다. 모든 PDF 문서와 보안 금고 파일은 100% 기기 내 오프라인으로 안전하게 유지됩니다.";

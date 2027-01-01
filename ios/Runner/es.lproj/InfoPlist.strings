@@ -1,0 +1,6 @@
+"CFBundleDisplayName" = "Convertidor PDF";
+"NSCameraUsageDescription" = "El acceso a la cámara se utiliza exclusivamente sin conexión en tu dispositivo para escanear documentos en archivos PDF.";
+"NSFaceIDUsageDescription" = "Face ID protege el acceso a los documentos PDF confidenciales guardados en tu Bóveda privada sin conexión.";
+"NSPhotoLibraryUsageDescription" = "El acceso a tu fototeca te permite seleccionar fotos del dispositivo para convertirlas localmente en archivos PDF.";
+"NSPhotoLibraryAddUsageDescription" = "Permite guardar las imágenes exportadas de tus páginas PDF directamente en la app Fotos.";
+"NSUserTrackingUsageDescription" = "Este identificador se utiliza para mostrar anuncios más relevantes en la versión gratuita y limitar anuncios repetitivos. Tus documentos PDF y la Bóveda permanecen 100 % privados sin conexión en tu dispositivo.";

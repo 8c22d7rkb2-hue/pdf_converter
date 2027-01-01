@@ -1,0 +1,6 @@
+"CFBundleDisplayName" = "Conversor PDF";
+"NSCameraUsageDescription" = "O acesso à câmera é usado exclusivamente offline no seu dispositivo para digitalizar documentos em arquivos PDF.";
+"NSFaceIDUsageDescription" = "O Face ID protege o acesso aos documentos PDF confidenciais armazenados no seu Cofre privado offline.";
+"NSPhotoLibraryUsageDescription" = "O acesso à fototeca permite selecionar fotos no seu dispositivo para convertê-las localmente em arquivos PDF.";
+"NSPhotoLibraryAddUsageDescription" = "Permite salvar diretamente no app Fotos as imagens exportadas das páginas do seu PDF.";
+"NSUserTrackingUsageDescription" = "Este identificador é usado para exibir anúncios mais relevantes na versão gratuita e limitar repetições. Seus documentos PDF e arquivos do Cofre permanecem 100% privados offline no dispositivo.";

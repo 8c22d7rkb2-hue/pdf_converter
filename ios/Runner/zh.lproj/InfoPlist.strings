@@ -1,0 +1,6 @@
+"CFBundleDisplayName" = "PDF轉換・壓縮";
+"NSCameraUsageDescription" = "僅於您的裝置本機離線使用相機掃描文件並建立 PDF 檔案，影像絕不會上傳至外部伺服器。";
+"NSFaceIDUsageDescription" = "使用 Face ID 保護並解鎖存放於離線私密保險箱中的機密 PDF 文件。";
+"NSPhotoLibraryUsageDescription" = "存取相簿以選取裝置上的照片，於本機離線轉換為 PDF 檔案。";
+"NSPhotoLibraryAddUsageDescription" = "允許將匯出的 PDF 頁面圖片直接儲存至「照片」App。";
+"NSUserTrackingUsageDescription" = "此識別碼僅用於在免費版中提供更合適的廣告並減少重複顯示；您的所有 PDF 文件與私密保險箱檔案均 100% 離線保存在您的裝置上。";

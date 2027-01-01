@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">تحويل وضغط PDF</string>
+    <string name="widget_compact_2x2_name">مسح PDF سريع (2×2)</string>
+    <string name="widget_compact_2x2_description">اختصار مباشر لمسح المستندات وتحويل الصور إلى PDF.</string>
+    <string name="widget_studio_4x2_name">استوديو PDF المحلي (4×2)</string>
+    <string name="widget_studio_4x2_description">وصول سريع للمسح الضوئي وصور PDF والضغط وآخر ملف.</string>
+    <string name="widget_action_scan">مسح ضوئي</string>
+    <string name="widget_action_photo_to_pdf">صور PDF</string>
+    <string name="widget_action_compress">ضغط PDF</string>
+    <string name="widget_action_last_pdf_label">آخر ملف:</string>
+    <string name="widget_action_last_pdf_empty">فتح المكتبة</string>
+    <string name="widget_preview_showcase_pdf_title">مستند_2026_A4.pdf</string>
+</resources>

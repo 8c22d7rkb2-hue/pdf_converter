@@ -1,0 +1,6 @@
+"CFBundleDisplayName" = "PDF変換・圧縮";
+"NSCameraUsageDescription" = "書類をオフラインでスキャンしてPDFファイルを作成するためにカメラを使用します。画像が外部サーバーに送信されることはありません。";
+"NSFaceIDUsageDescription" = "端末内のプライベート金庫に保管された機密PDFを保護・ロック解除するためにFace IDを使用します。";
+"NSPhotoLibraryUsageDescription" = "端末内の写真を選択してオフラインでPDFへ変換するために写真ライブラリへのアクセスを使用します。";
+"NSPhotoLibraryAddUsageDescription" = "PDFから書き出したページ画像を「写真」アプリへ保存するために使用します。";
+"NSUserTrackingUsageDescription" = "無料版でより関連性の高い広告を表示し、同じ広告の過度な繰り返しを抑えるために使用されます。お客様のPDF書類や金庫内のファイルは100%端末内で安全に保護されます。";

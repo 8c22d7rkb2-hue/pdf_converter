@@ -1,0 +1,6 @@
+"CFBundleDisplayName" = "Convertisseur PDF";
+"NSCameraUsageDescription" = "L’accès à la caméra est utilisé uniquement hors ligne sur votre appareil pour numériser des documents en fichiers PDF.";
+"NSFaceIDUsageDescription" = "Face ID protège l’accès aux documents PDF confidentiels conservés dans votre Coffre-fort privé hors ligne.";
+"NSPhotoLibraryUsageDescription" = "L’accès à la photothèque vous permet de sélectionner des photos sur votre appareil afin de les convertir localement en PDF.";
+"NSPhotoLibraryAddUsageDescription" = "Permet d’enregistrer directement dans Photos les images exportées depuis vos pages PDF.";
+"NSUserTrackingUsageDescription" = "Cet identifiant permet d’afficher des annonces plus pertinentes dans la version gratuite et d’en limiter la répétition. Vos documents PDF et votre Coffre restent 100 % privés hors ligne sur votre appareil.";

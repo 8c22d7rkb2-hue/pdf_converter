@@ -1,0 +1,479 @@
+{
+  "@@locale": "nl",
+  "appTitle": "PDF-converter & Handtekening",
+  "studioSubtitle": "Nauwkeurige offline documentstudio",
+  "offlinePrivacyBadge": "100% offline • Geen clouduploads",
+  "navStudio": "Studio",
+  "navLibrary": "Bibliotheek",
+  "navVault": "Kluis",
+  "navSettings": "Instellingen",
+  "sectionCoreTools": "PDF-gereedschappen",
+  "sectionSecurityAndVault": "Beveiliging & Stempels",
+  "toolPhotoToPdfTitle": "Foto naar PDF",
+  "toolPhotoToPdfSubtitle": "HEIC, JPG & PNG in batch omzetten",
+  "toolCameraScanTitle": "Camerascan",
+  "toolCameraScanSubtitle": "Automatisch bijsnijden & Z/W-filters",
+  "toolCompressPdfTitle": "PDF comprimeren",
+  "toolCompressPdfSubtitle": "Verklein tot onder 2 MB voor portalen",
+  "toolMergeSplitTitle": "Samenvoegen & Ordenen",
+  "toolMergeSplitSubtitle": "Combineren, splitsen, sorteren & draaien",
+  "toolPdfToImageTitle": "PDF naar afbeelding",
+  "toolPdfToImageSubtitle": "150 / 300 DPI JPG of PNG (ZIP)",
+  "toolHankoSignTitle": "Handtekening & Stempel",
+  "toolHankoSignSubtitle": "Vectorinkt & vermiljoenrode stempels",
+  "toolPasswordLockTitle": "Wachtwoordslot",
+  "toolPasswordLockSubtitle": "Lokale offline AES-versleuteling",
+  "toolPrivateVaultTitle": "Privékluis",
+  "toolPrivateVaultSubtitle": "Biometrisch beveiligde lokale map",
+  "paperA4": "A4",
+  "paperUsLetter": "US Letter",
+  "paperFitImage": "Passend op afbeelding",
+  "defaultPaperBadge": "Standaardformaat: {paper}",
+  "@defaultPaperBadge": {
+    "placeholders": {
+      "paper": {
+        "type": "String"
+      }
+    }
+  },
+  "compressionLightTitle": "Licht (~200 DPI)",
+  "compressionLightSubtitle": "Scherpe afdrukkwaliteit met nette besparing",
+  "compressionBalancedTitle": "Gebalanceerd (< 2 MB portaal)",
+  "compressionBalancedSubtitle": "Ideaal voor overheid, sollicitaties & visa",
+  "compressionMaxTitle": "Maximaal (~96 DPI)",
+  "compressionMaxSubtitle": "Kleinste bestandsgrootte voor e-mail & chat",
+  "compressionBeforeLabel": "Voor",
+  "compressionAfterLabel": "Na",
+  "compressionSavedPercent": "{percent}% bespaard",
+  "@compressionSavedPercent": {
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "compressionSummaryTemplate": "{before} → {after} ({percent}% bespaard)",
+  "@compressionSummaryTemplate": {
+    "placeholders": {
+      "before": {
+        "type": "String"
+      },
+      "after": {
+        "type": "String"
+      },
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "hankoStyleMaruin": "Ronde stempel (Maruin)",
+  "hankoStyleHizukein": "Datumstempel (Hizukein)",
+  "hankoStyleKakuin": "Vierkante stempel (Kakuin)",
+  "hankoLegalNotice": "Visuele elektronische stempels zijn bedoeld voor dagelijkse documentworkflows en vormen geen gekwalificeerd cryptografisch certificaat van een certificeringsinstantie.",
+  "proTitle": "Ontgrendel onbeperkt Offline Pro",
+  "proZeroWatermarkBadge": "Geen watermerken — ook niet in de gratis versie",
+  "proPlanMonthlyTitle": "Maandelijks",
+  "proPlanYearlyTitle": "Jaarlijks",
+  "proPlanLifetimeTitle": "Levenslang",
+  "proPlanLifetimeLabel": "Eenmalige aankoop",
+  "restorePurchases": "Aankopen herstellen",
+  "settingsLegalSectionTitle": "Over & Juridisch",
+  "settingsPublisherLabel": "Uitgever",
+  "settingsSupportEmailLabel": "Ondersteuning",
+  "settingsOfflineGuarantee": "Alle PDF-conversies, compressies en handtekeningen worden 100% lokaal op uw apparaat uitgevoerd.",
+  "themeLightLabel": "Licht",
+  "themeDarkLabel": "Donker",
+  "themeSystemLabel": "Systeem",
+  "languageSelectorLabel": "Taal",
+  "foundationReadyBanner": "Offline lokale PDF-engine gereed",
+  "importPdfButton": "PDF importeren",
+  "recentDocumentsTitle": "Recente documenten",
+  "viewAllLibraryButton": "Alles tonen",
+  "emptyRecentTitle": "Nog geen PDF’s in uw studio",
+  "emptyRecentSubtitle": "Importeer een bestaande PDF of start hierboven Camerascan of Foto naar PDF — 100% offline.",
+  "pageCountLabel": "{count, plural, =0{0 pagina’s} =1{1 pagina} other{{count} pagina’s}}",
+  "@pageCountLabel": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "encryptedBadgeLabel": "Beveiligd",
+  "librarySearchHint": "Zoek PDF’s op titel…",
+  "filterAllLabel": "Alle",
+  "filterFavoritesLabel": "Favorieten",
+  "newFolderButton": "+ Nieuwe map",
+  "newFolderDialogTitle": "Nieuwe map",
+  "renameFolderDialogTitle": "Mapnaam wijzigen",
+  "deleteFolderDialogTitle": "Map verwijderen?",
+  "deleteFolderDialogBody": "Documenten in deze map blijven veilig bewaard in uw Bibliotheek.",
+  "folderNameHint": "Mapnaam",
+  "noFolderUnassigned": "Geen map (Alle documenten)",
+  "sortRecentLabel": "Recent",
+  "sortNameAscLabel": "Naam A–Z",
+  "sortSizeDescLabel": "Grootste eerst",
+  "emptyLibraryFilteredTitle": "Geen overeenkomende documenten",
+  "sourceImported": "Geïmporteerd",
+  "sourceCameraScan": "Scan",
+  "sourcePhotoToPdf": "Foto-PDF",
+  "sourceCompressed": "Gecomprimeerd",
+  "sourceMerged": "Samengevoegd",
+  "sourceOrganized": "Geordend",
+  "sourceSignedHanko": "Ondertekend",
+  "sourcePasswordLocked": "AES-slot",
+  "sourcePasswordUnlocked": "Ontgrendeld",
+  "actionOpen": "Openen",
+  "actionShare": "Delen",
+  "actionRename": "Naam wijzigen",
+  "actionMoveToFolder": "Verplaats naar map",
+  "actionMoveToVault": "Verplaats naar Privékluis",
+  "actionRemoveFromVault": "Terugzetten naar Bibliotheek",
+  "actionDelete": "Verwijderen",
+  "actionCancel": "Annuleren",
+  "actionSave": "Opslaan",
+  "actionCreate": "Aanmaken",
+  "renameDocumentDialogTitle": "PDF hernoemen",
+  "deleteDocumentDialogTitle": "PDF definitief verwijderen?",
+  "deleteDocumentDialogBody": "Hiermee verwijdert u het lokale PDF-bestand uit de app-opslag.",
+  "movedToVaultNotice": "Verplaatst naar Privékluis",
+  "viewerEncryptedTitle": "Met wachtwoord beveiligde PDF",
+  "viewerEncryptedSubtitle": "Voer het wachtwoord in om pagina’s lokaal in het werkgeheugen te tonen. Uw wachtwoord wordt nooit opgeslagen.",
+  "viewerPasswordHint": "Documentwachtwoord",
+  "viewerUnlockButton": "Ontgrendelen & tonen",
+  "viewerInvalidPasswordError": "Onjuist wachtwoord. Probeer het opnieuw.",
+  "viewerPageCounter": "{current} / {total}",
+  "@viewerPageCounter": {
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "viewerQuickActionsBanner": "Externe PDF geopend — Snelle acties:",
+  "viewerDismissBanner": "Sluiten",
+  "vaultGateTitle": "Biometrische Privékluis",
+  "vaultGateSubtitle": "Vertrouwelijke PDF’s in uw Kluis blijven verborgen in Recent en Bibliotheek tot u ontgrendelt met vingerafdruk, gezicht of biometrie.",
+  "vaultLockedCountBadge": "{count, plural, =0{0 beveiligde PDF’s in Kluis} =1{1 beveiligde PDF in Kluis} other{{count} beveiligde PDF’s in Kluis}}",
+  "@vaultLockedCountBadge": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "vaultUnlockCta": "Privékluis ontgrendelen",
+  "vaultPhaseReadyNote": "Lokale biometrische beveiliging actief.",
+  "settingsAppearanceSection": "Weergave & Taal",
+  "settingsPaperSection": "Standaard papierformaat",
+  "settingsPaperAutoNote": "Automatisch afgestemd op uw regio (A4 internationaal, US Letter voor Engels) of kies hieronder.",
+  "settingsUseLocaleDefault": "Automatisch ({paper})",
+  "@settingsUseLocaleDefault": {
+    "placeholders": {
+      "paper": {
+        "type": "String"
+      }
+    }
+  },
+  "toolWorkspaceReadyTitle": "Offline werkruimte",
+  "toolWorkspaceTargetDocument": "Geselecteerde PDF: {title}",
+  "@toolWorkspaceTargetDocument": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "toolWorkspaceNoDocument": "Klaar om bestanden lokaal te verwerken.",
+  "scanIntakeCameraTitle": "Slimme camerascan",
+  "scanIntakeCameraSubtitle": "Automatische randdetectie & helder contrast",
+  "scanIntakeGalleryTitle": "Foto- & HEIC-galerij",
+  "scanIntakeGallerySubtitle": "Selecteer meerdere JPG-, PNG- & HEIC-foto’s",
+  "scanIntakeFilesTitle": "Afbeeldingsbestanden kiezen",
+  "scanIntakeFilesSubtitle": "Importeer HEIC, PNG of JPG uit Bestanden",
+  "filterOriginal": "Origineel",
+  "filterCrispBw": "Scherp Z/W",
+  "filterMagicContrast": "Slim contrast",
+  "filterGrayscale": "Grijswaarden",
+  "filterApplyToAll": "Filter op alle pagina’s toepassen",
+  "cropEditorTitle": "Perspectief & Filter",
+  "cropResetFullPage": "Hele pagina",
+  "cropRotate90": "90° draaien",
+  "cropApplyButton": "Toepassen",
+  "cropBadgeAdjusted": "Bijgesneden",
+  "pageMoveLeftTooltip": "Eerder plaatsen",
+  "pageMoveRightTooltip": "Later plaatsen",
+  "pageCropFilterAction": "Bijsnijden",
+  "addMorePagesButton": "Pagina’s toevoegen",
+  "clearAllPagesButton": "Alles wissen",
+  "marginPresetLabel": "Marges",
+  "marginNone": "Geen marge",
+  "marginCompact": "Smal",
+  "marginStandard": "Standaard",
+  "outputFileNameLabel": "PDF-bestandsnaam",
+  "createPdfCtaPages": "{count, plural, =1{PDF maken (1 pagina)} other{PDF maken ({count} pagina’s)}}",
+  "@createPdfCtaPages": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "exportingPdfProgress": "Offline PDF wordt gemaakt…",
+  "freePageLimitBanner": "Gratis versie: tot {limit} pagina’s per PDF (zonder watermerk). Ontgrendel Pro voor onbeperkt aantal pagina’s.",
+  "@freePageLimitBanner": {
+    "placeholders": {
+      "limit": {
+        "type": "int"
+      }
+    }
+  },
+  "upgradeToProShort": "Ontgrendel Pro",
+  "celebrationHeadline": "PDF gereed • Zonder watermerk",
+  "celebrationStoredLocallyPill": "Geen watermerk • Lokaal opgeslagen",
+  "celebrationSharePdfCta": "PDF delen",
+  "celebrationOpenViewerCta": "Document openen",
+  "celebrationDoneCta": "Gereed",
+  "pickerSelectPdfTitle": "Selecteer een PDF-document",
+  "pickerSelectPdfSubtitle": "Kies uit uw lokale Bibliotheek of blader door apparaatbestanden.",
+  "pickerChooseFromLibrary": "Kiezen uit Bibliotheek",
+  "pickerBrowseDeviceFiles": "Bestanden kiezen",
+  "unlockedCopyTitle": "{title} (Ontgrendeld)",
+  "@unlockedCopyTitle": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "changePdfButton": "Wijzigen",
+  "compressorScreenTitle": "PDF comprimeren",
+  "compressorCtaButton": "PDF comprimeren",
+  "compressingProgressLabel": "Lokaal aan het comprimeren…",
+  "compressionComparisonHeadline": "Voor: {before} → Na: {after} ({percent}% bespaard!)",
+  "@compressionComparisonHeadline": {
+    "placeholders": {
+      "before": {
+        "type": "String"
+      },
+      "after": {
+        "type": "String"
+      },
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "portalReadyUnder2MbBadge": "< 2,0 MB • Portaal-geschikt",
+  "proBadgeShort": "PRO",
+  "openCelebrationCardButton": "Overzicht",
+  "quotaRemainingAdvancedBanner": "Gratis exports vandaag: {remaining} van {total} over (zonder watermerk)",
+  "@quotaRemainingAdvancedBanner": {
+    "placeholders": {
+      "remaining": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "quotaDailyLimitReachedBanner": "Uw 2 gratis dagelijkse exports zijn gebruikt. Ontgrendel Pro voor onbeperkt comprimeren, samenvoegen en ondertekenen.",
+  "quotaProPortalTierBanner": "Het < 2 MB portaalniveau is een Pro-functie. Kies Licht/Maximaal gratis of ontgrendel Pro.",
+  "mergeSplitScreenTitle": "Samenvoegen, splitsen & ordenen",
+  "tabMergePdfs": "Samenvoegen",
+  "tabSplitOrganize": "Splitsen & Ordenen",
+  "mergeAddPdfsButton": "PDF’s toevoegen",
+  "mergeSummaryPill": "{fileCount, plural, =1{1 PDF} other{{fileCount} PDF’s}} • {pageCount, plural, =1{1 pagina totaal} other{{pageCount} pagina’s totaal}}",
+  "@mergeSummaryPill": {
+    "placeholders": {
+      "fileCount": {
+        "type": "int"
+      },
+      "pageCount": {
+        "type": "int"
+      }
+    }
+  },
+  "mergeCtaButton": "PDF’s samenvoegen",
+  "mergeNeedAtLeastTwoHint": "Voeg minimaal 2 PDF-bestanden toe om te sorteren en samen te voegen.",
+  "rangeInputHint": "Paginabereik (bijv. 1-3, 5)",
+  "rangeSelectAction": "Bereik selecteren",
+  "rangeExtractKeepAction": "Bereik extraheren",
+  "rangeErrorInvalid": "Voer geldige paginanummers binnen het document in.",
+  "organizeSelectAll": "Alles selecteren",
+  "organizeRotateSelected": "90° draaien",
+  "organizeDeleteSelected": "Selectie verwijderen",
+  "organizeResetOriginal": "Herstellen",
+  "organizeExportCta": "{count, plural, =1{PDF exporteren (1 pagina)} other{PDF exporteren ({count} pagina’s)}}",
+  "@organizeExportCta": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "pdfToImagesScreenTitle": "PDF naar afbeeldingen",
+  "formatJpgLabel": "JPG",
+  "formatPngLabel": "PNG",
+  "dpi150Label": "150 DPI (Snel)",
+  "dpi300Label": "300 DPI (Drukwerk)",
+  "exportAllPagesToggle": "Alle pagina’s exporteren",
+  "convertToImagesCta": "Omzetten naar afbeeldingen",
+  "exportedImagesSummaryPill": "{count, plural, =1{1 afbeelding} other{{count} afbeeldingen}} • {dpi} DPI {format}",
+  "@exportedImagesSummaryPill": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "dpi": {
+        "type": "int"
+      },
+      "format": {
+        "type": "String"
+      }
+    }
+  },
+  "saveToPhotosCta": "Bewaar in Foto’s",
+  "exportZipCta": "Exporteer .ZIP",
+  "shareImagesCta": "Afbeeldingen delen",
+  "savedToPhotosSuccess": "{count, plural, =1{1 afbeelding bewaard in Foto’s} other{{count} afbeeldingen bewaard in Foto’s}}",
+  "@savedToPhotosSuccess": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "quotaHankoProBanner": "Japanse Hanko-stempels (Maruin, datumstempel & Kakuin) horen bij Offline Pro. Handgeschreven handtekeningen zijn inbegrepen in de gratis versie.",
+  "quotaPasswordProBanner": "Offline AES PDF-wachtwoordbeveiliging & ontgrendelen hoort bij Offline Pro.",
+  "quotaVaultProBanner": "De biometrische Privékluis hoort bij Offline Pro.",
+  "signHankoScreenTitle": "Handtekening & Stempel",
+  "addSignatureButton": "+ Handtekening",
+  "addHankoButton": "+ Hanko-stempel",
+  "savedStampsButton": "Opgeslagen",
+  "noSavedStampsEmpty": "Nog geen opgeslagen handtekeningen of stempels.",
+  "saveToStampsToggle": "Bewaren voor hergebruik",
+  "defaultSignatureStampLabel": "Handtekening",
+  "signaturePadTitle": "Handtekening zetten",
+  "inkColorBlack": "Zwart",
+  "inkColorNavy": "Marineblauw",
+  "inkColorVermilion": "Vermiljoenrood",
+  "nibWeightFine": "Fijn",
+  "nibWeightMedium": "Normaal",
+  "nibWeightBold": "Dik",
+  "actionUndo": "Ongedaan maken",
+  "actionClear": "Wissen",
+  "placeOnDocumentButton": "Op pagina plaatsen",
+  "pageChipLabel": "P. {page}",
+  "@pageChipLabel": {
+    "placeholders": {
+      "page": {
+        "type": "int"
+      }
+    }
+  },
+  "pageChipWithStampsLabel": "P. {page} ({count})",
+  "@pageChipWithStampsLabel": {
+    "placeholders": {
+      "page": {
+        "type": "int"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "hankoGeneratorTitle": "Japanse Hanko-stempel maken",
+  "hankoTextFieldLabel": "Stempeltekst (1–4 tekens)",
+  "hankoTopBandLabel": "Bovenste band (Afdeling / Rol)",
+  "hankoBottomBandLabel": "Onderste band (Naam / Akkoord)",
+  "hankoSquareTextLabel": "Tekst vierkante stempel",
+  "hankoCalendarGregorian": "JJJJ.MM.DD",
+  "hankoCalendarReiwa": "Reiwa-tijdperk",
+  "hankoPickDateButton": "Datum wijzigen",
+  "hankoPresetCompleted": "済",
+  "hankoPresetApproved": "承認",
+  "hankoPresetInspected": "検収",
+  "hankoPresetConfidential": "秘",
+  "hankoPresetUrgent": "至急",
+  "stampScaleSmaller": "Kleiner −",
+  "stampScaleLarger": "Groter +",
+  "stampRotateLeft": "−15°",
+  "stampRotateRight": "+15°",
+  "stampDuplicate": "Dupliceren",
+  "applyAndSavePdfCta": "{count, plural, =1{Toepassen & PDF opslaan (1 item)} other{Toepassen & PDF opslaan ({count} items)}}",
+  "@applyAndSavePdfCta": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "passwordStudioTitle": "PDF-wachtwoordslot",
+  "tabLockPdf": "Vergrendelen (AES)",
+  "tabUnlockPdf": "Ontgrendelen",
+  "openPasswordLabel": "Wachtwoord om te openen (vereist)",
+  "confirmOpenPasswordLabel": "Wachtwoord bevestigen",
+  "ownerPasswordOptionalLabel": "Rechtenwachtwoord (optioneel)",
+  "currentPdfPasswordLabel": "Huidig PDF-wachtwoord",
+  "offlineAesReminder": "100% offline AES-versleuteling • Wachtwoorden worden nooit geüpload of opgeslagen; bewaar uw wachtwoord veilig.",
+  "passwordMismatchError": "Wachtwoorden komen niet overeen.",
+  "passwordEmptyError": "Voer een wachtwoord in.",
+  "lockPdfCta": "Versleutelen & opslaan",
+  "unlockPdfCta": "Ontgrendelen & wachtwoord wissen",
+  "vaultUnlockedTitle": "Privékluis (Ontgrendeld)",
+  "vaultAutoLockNotice": "Vergrendelt direct automatisch op de achtergrond",
+  "vaultLockNowTooltip": "Nu vergrendelen",
+  "vaultAddFromLibraryButton": "+ PDF aan Kluis toevoegen",
+  "vaultEmptyUnlocked": "Uw Privékluis is leeg. Verplaats vertrouwelijke PDF’s hierheen om ze uit de Bibliotheek te verbergen.",
+  "vaultDeviceNotConfiguredError": "Geen biometrie of schermvergrendeling ingesteld op dit apparaat. Schakel eerst schermvergrendeling in via Instellingen.",
+  "vaultAuthFailedError": "Verificatie geannuleerd of mislukt.",
+  "vaultAuthReason": "Verifieer om uw offline Privékluis te openen",
+  "onboardingSkipButton": "Overslaan",
+  "onboardingNextButton": "Volgende",
+  "onboardingStartButton": "Studio starten",
+  "onboardingSlide1Title": "100% offline scannen & omzetten",
+  "onboardingSlide1Body": "Zet camerascans, foto’s en HEIC-bestanden direct op uw apparaat om in scherpe pdf’s zonder watermerk of cloud.",
+  "onboardingSlide2Title": "Slimme < 2 MB portaalcompressie",
+  "onboardingSlide2Body": "Verklein grote pdf’s voor sollicitatie- en overheidsportalen, of voeg pagina’s samen en roteer ze in seconden.",
+  "onboardingSlide3Title": "Handtekening, stempels & Privékluis",
+  "onboardingSlide3Body": "Onderteken documenten, versleutel met een AES-wachtwoord en beveilig vertrouwelijke pdf’s met biometrie.",
+  "onboardingPaperPrompt": "Standaard papierformaat",
+  "celebrationSaveToDeviceCta": "Opslaan op apparaat",
+  "celebrationSavedToDeviceToast": "Pdf-kopie opgeslagen op uw apparaat.",
+  "celebrationRenameTooltip": "Pdf hernoemen",
+  "librarySelectedCountLabel": "{count, plural, =1{1 geselecteerd} other{{count} geselecteerd}}",
+  "librarySelectAllTooltip": "Alles selecteren",
+  "libraryClearSelectionTooltip": "Selectie wissen",
+  "batchDeleteConfirmTitle": "{count, plural, =1{1 pdf verwijderen?} other{{count} pdf’s verwijderen?}}",
+  "batchDeleteConfirmBody": "De geselecteerde pdf’s worden definitief uit uw offline bibliotheek verwijderd.",
+  "settingsReplayOnboardingButton": "Welkomstrondleiding opnieuw tonen",
+  "proSubtitle": "100% offline • Geen clouduploads • Geen watermerk in Gratis & Pro",
+  "proActiveBadge": "Pro Actief",
+  "proActiveSubtitle": "Alle offline pdf-tools, stempels, AES-versleuteling, Privékluis en reclamevrije studio zijn actief.",
+  "proSettingsUpgradeSubtitle": "Onbeperkte pagina’s, < 2 MB portaalcompressie, stempels, AES-slot, Privékluis & 0 reclame.",
+  "proBenefitUnlimitedPages": "Onbeperkt aantal pagina’s & dagelijkse pdf-exports",
+  "proBenefitPortalCompression": "< 2 MB slimme compressie voor portalen",
+  "proBenefitHankoSuite": "3-stijlen Hanko-stempelsuite (Rond, Datum, Vierkant)",
+  "proBenefitAesPassword": "Offline AES-wachtwoordbeveiliging & ontgrendelen",
+  "proBenefitPrivateVault": "Biometrisch beveiligde Privékluis",
+  "proBenefitAdFree": "100% reclamevrije precisiestudio",
+  "proBestValueBadge": "Beste keus",
+  "proYearlySubtitle": "Jaarlijks gefactureerd • Bespaar 58%",
+  "proLifetimeSubtitle": "Eenmalige aankoop • Voor altijd toegang zonder abonnement",
+  "proMonthlySubtitle": "Flexibel per maand • Altijd opzegbaar",
+  "proPeriodPerMonth": "{price} / mnd",
+  "proPeriodPerYear": "{price} / jr",
+  "proContinueWithPlanCta": "Doorgaan — {price}",
+  "proProcessingLabel": "Verwerken…",
+  "proPurchaseRestoredToast": "Pro-aankopen hersteld.",
+  "proNoPurchasesFoundToast": "Geen eerdere Pro-aankopen gevonden op dit account.",
+  "proPurchaseErrorToast": "Aankoop kon niet worden voltooid. Probeer het opnieuw.",
+  "proApple312ComplianceNotice": "Abonnementen worden automatisch verlengd tenzij ze minimaal 24 uur voor het einde van de huidige periode worden opgezegd. Binnen 24 uur voor afloop wordt uw account belast. Beheren of opzeggen kan altijd in uw store-accountinstellingen. Levenslang is een eenmalige aankoop zonder verlenging.",
+  "privacyPolicyTitle": "Privacybeleid",
+  "termsOfUseTitle": "Gebruiksvoorwaarden"
+}

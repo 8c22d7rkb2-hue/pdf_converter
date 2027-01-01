@@ -1,0 +1,72 @@
+<en-US>
+Initial 1.0.0 release! Convert photos & camera scans to watermark-free PDFs, shrink files under 2 MB, merge/split pages, add smooth ink signatures & electronic Hanko seals, and lock PDFs with offline AES encryption — 100% on-device.
+</en-US>
+<en-GB>
+Initial 1.0.0 release! Convert photos & camera scans to watermark-free PDFs, shrink files under 2 MB, merge/split pages, add smooth ink signatures & electronic seals, and lock PDFs with offline AES encryption — 100% on-device.
+</en-GB>
+<en-CA>
+Initial 1.0.0 release! Convert photos & camera scans to watermark-free PDFs, shrink files under 2 MB, merge/split pages, add smooth ink signatures & electronic seals, and lock PDFs with offline AES encryption — 100% on-device.
+</en-CA>
+<en-AU>
+Initial 1.0.0 release! Convert photos & camera scans to watermark-free PDFs, shrink files under 2 MB, merge/split pages, add smooth ink signatures & electronic seals, and lock PDFs with offline AES encryption — 100% on-device.
+</en-AU>
+<ja-JP>
+バージョン1.0.0 初回リリース！登録不要・完全オフライン・透かしなしで写真や書類スキャンをPDFに変換。2MB以下のスマート圧縮、PDF結合・分割、手書き署名＆3種の朱色電子印鑑（丸印・日付印・角印）、AESパスワード保護、生体認証金庫に対応しました。
+</ja-JP>
+<de-DE>
+Erstveröffentlichung 1.0.0! Fotos & Dokumente ohne Wasserzeichen in PDF umwandeln, unter 2 MB komprimieren, Seiten zusammenfügen oder teilen, unterschreiben und mit AES-Passwort schützen – 100 % offline auf Ihrem Gerät.
+</de-DE>
+<ko-KR>
+버전 1.0.0 첫 출시! 회원가입·클라우드 전송·워터마크 없이 사진 및 문서 스캔을 100% 기기 내 오프라인으로 PDF 변환, 2MB 이하 스마트 압축, 병합·분할, 자필 서명·전자도장 및 AES 암호 잠금을 지원합니다.
+</ko-KR>
+<ar>
+الإصدار الأول 1.0.0! حوّل الصور ومسح الكاميرا إلى ملفات PDF بدون أي علامة مائية، واضغط الحجم لأقل من 2 ميجابايت، وادمج أو قسّم الصفحات، وأضف التوقيع اليدوي والأختام وتشفير AES والخزنة بالبصمة — محلياً 100% بدون إنترنت.
+</ar>
+<fr-FR>
+Version initiale 1.0.0 ! Convertissez vos photos et scans en PDF sans filigrane, compressez sous 2 Mo, fusionnez ou divisez les pages, signez et protégez vos fichiers par mot de passe AES — 100 % hors ligne sur votre appareil.
+</fr-FR>
+<fr-CA>
+Version initiale 1.0.0 ! Convertissez vos photos et numérisations en PDF sans filigrane, compressez sous 2 Mo, fusionnez ou divisez les pages, signez et protégez vos PDF par mot de passe AES — 100 % hors ligne.
+</fr-CA>
+<es-419>
+¡Lanzamiento inicial 1.0.0! Convierte fotos y escaneos a PDF sin marca de agua, comprime archivos a menos de 2 MB, une o divide páginas, firma documentos y protege con contraseña AES — 100 % sin conexión en tu dispositivo.
+</es-419>
+<es-ES>
+¡Lanzamiento inicial 1.0.0! Convierte fotos y escaneos a PDF sin marca de agua, comprime archivos a menos de 2 MB, une o divide páginas, firma documentos y protege con contraseña AES — 100 % sin conexión en tu móvil.
+</es-ES>
+<pt-BR>
+Lançamento inicial 1.0.0! Converta fotos e digitalizações em PDF sem marca d’água, comprima abaixo de 2 MB, junte ou divida páginas, assine documentos e proteja com senha AES — 100% offline no seu celular.
+</pt-BR>
+<pt-PT>
+Lançamento inicial 1.0.0! Converta fotografias e digitalizações em PDF sem marca de água, comprima abaixo de 2 MB, junte ou divida páginas, assine documentos e proteja com palavra-passe AES — 100% offline.
+</pt-PT>
+<it-IT>
+Versione iniziale 1.0.0! Converti foto e scansioni in PDF senza filigrana, comprimi sotto 2 MB, unisci o dividi pagine, firma documenti e proteggili con password AES — 100% offline sul tuo dispositivo.
+</it-IT>
+<tr-TR>
+1.0.0 ilk sürüm! Fotoğrafları ve belge taramalarını filigransız PDF’e dönüştürün, 2 MB altına sıkıştırın, sayfaları birleştirin/ayırın, imzalayın ve AES şifreyle koruyun — %100 cihaz içi çevrimdışı.
+</tr-TR>
+<nl-NL>
+Eerste release 1.0.0! Zet foto’s en scans om naar pdf zonder watermerk, comprimeer onder 2 MB, voeg pagina’s samen of splits ze, onderteken en beveilig met AES-wachtwoord — 100% offline op uw toestel.
+</nl-NL>
+<pl-PL>
+Pierwsze wydanie 1.0.0! Konwertuj zdjęcia i skany do PDF bez znaku wodnego, kompresuj poniżej 2 MB, łącz lub dziel strony, podpisuj dokumenty i chroń hasłem AES — w 100% offline na Twoim urządzeniu.
+</pl-PL>
+<zh-TW>
+1.0.0 首發版本！免註冊、零雲端上傳、無浮水印，100% 本機離線將照片與文件掃描轉為 PDF，支援 2MB 以下智慧壓縮、合併分割、手寫簽名、朱紅電子印章、AES 密碼保護與生物辨識私密保險箱。
+</zh-TW>
+<zh-CN>
+1.0.0 首发版本！免注册、零云端上传、无水印，100% 本地离线将照片与文档扫描转为 PDF，支持 2MB 以下智能压缩、合并拆分、手写签名、朱红电子印章、AES 密码加密与生物识别私密保险箱。
+</zh-CN>
+<id>
+Rilis perdana 1.0.0! Ubah foto & pindaian kamera ke PDF tanpa watermark, kompres di bawah 2 MB, gabung/pisah halaman, tanda tangani dokumen, dan kunci dengan sandi AES — 100% offline di perangkat Anda.
+</id>
+<th>
+เปิดตัวเวอร์ชัน 1.0.0! แปลงรูปภาพและสแกนเอกสารเป็น PDF ไม่มีลายน้ำ บีบอัดไฟล์ต่ำกว่า 2 MB รวมหรือแยกหน้า เซ็นชื่อ และล็อกรหัสผ่าน AES ทำงานแบบออฟไลน์บนเครื่อง 100%
+</th>
+<vi>
+Phiên bản 1.0.0 đầu tiên! Chuyển ảnh & quét tài liệu sang PDF không hình mờ, nén dưới 2 MB, gộp/tách trang, ký tên mượt mà và khóa mật khẩu AES — 100% ngoại tuyến ngay trên thiết bị của bạn.
+</vi>
+<sv-SE>
+Första utgåvan 1.0.0! Konvertera foton och skanningar till PDF utan vattenstämpel, komprimera under 2 MB, slå ihop eller dela sidor, signera och skydda med AES-lösenord — 100 % offline på din enhet.
+</sv-SE>

@@ -1,0 +1,6 @@
+"CFBundleDisplayName" = "PDF Converter";
+"NSCameraUsageDescription" = "Camera access is used strictly offline on your device to scan documents into PDF files.";
+"NSFaceIDUsageDescription" = "Face ID protects access to confidential PDF documents stored in your offline Private Vault.";
+"NSPhotoLibraryUsageDescription" = "Photo library access lets you select photos on your device to convert into offline PDF files.";
+"NSPhotoLibraryAddUsageDescription" = "Photo library save access lets you save exported PDF page images directly to Photos.";
+"NSUserTrackingUsageDescription" = "This identifier is used to deliver more relevant ads in the free version and limit repetitive ad displays. Your PDF documents and Vault files remain 100% private offline on your device.";

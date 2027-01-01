@@ -1,0 +1,479 @@
+{
+  "@@locale": "id",
+  "appTitle": "Konverter PDF & Tanda Tangan",
+  "studioSubtitle": "Studio Dokumen Presisi 100% Offline",
+  "offlinePrivacyBadge": "100% Offline • Tanpa Unggah ke Cloud",
+  "navStudio": "Studio",
+  "navLibrary": "Pustaka",
+  "navVault": "Brankas",
+  "navSettings": "Setelan",
+  "sectionCoreTools": "Alat PDF",
+  "sectionSecurityAndVault": "Keamanan & Stempel",
+  "toolPhotoToPdfTitle": "Foto ke PDF",
+  "toolPhotoToPdfSubtitle": "Ubah HEIC, JPG & PNG sekaligus",
+  "toolCameraScanTitle": "Pindai Kamera",
+  "toolCameraScanSubtitle": "Potong otomatis & filter hitam putih",
+  "toolCompressPdfTitle": "Kompres PDF",
+  "toolCompressPdfSubtitle": "Kecilkan di bawah 2 MB untuk portal",
+  "toolMergeSplitTitle": "Gabung & Atur",
+  "toolMergeSplitSubtitle": "Gabung, pisah, urutkan & putar halaman",
+  "toolPdfToImageTitle": "PDF ke Gambar",
+  "toolPdfToImageSubtitle": "JPG atau PNG 150 / 300 DPI (ZIP)",
+  "toolHankoSignTitle": "Tanda Tangan & Stempel",
+  "toolHankoSignSubtitle": "Tinta vektor & stempel merah",
+  "toolPasswordLockTitle": "Kunci Sandi",
+  "toolPasswordLockSubtitle": "Enkripsi PDF AES lokal offline",
+  "toolPrivateVaultTitle": "Brankas Pribadi",
+  "toolPrivateVaultSubtitle": "Folder lokal terkunci biometrik",
+  "paperA4": "A4",
+  "paperUsLetter": "US Letter",
+  "paperFitImage": "Sesuai Gambar",
+  "defaultPaperBadge": "Kertas Bawaan: {paper}",
+  "@defaultPaperBadge": {
+    "placeholders": {
+      "paper": {
+        "type": "String"
+      }
+    }
+  },
+  "compressionLightTitle": "Ringan (~200 DPI)",
+  "compressionLightSubtitle": "Kualitas cetak tajam dengan ukuran lebih hemat",
+  "compressionBalancedTitle": "Seimbang (< 2 MB Portal)",
+  "compressionBalancedSubtitle": "Ideal untuk portal kerja, CPNS, visa & instansi",
+  "compressionMaxTitle": "Maksimal (~96 DPI)",
+  "compressionMaxSubtitle": "Ukuran paling kecil untuk email & chat",
+  "compressionBeforeLabel": "Sebelum",
+  "compressionAfterLabel": "Sesudah",
+  "compressionSavedPercent": "Hemat {percent}%",
+  "@compressionSavedPercent": {
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "compressionSummaryTemplate": "{before} → {after} (Hemat {percent}%)",
+  "@compressionSummaryTemplate": {
+    "placeholders": {
+      "before": {
+        "type": "String"
+      },
+      "after": {
+        "type": "String"
+      },
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "hankoStyleMaruin": "Stempel Bulat (Maruin)",
+  "hankoStyleHizukein": "Stempel Tanggal (Hizukein)",
+  "hankoStyleKakuin": "Stempel Persegi (Kakuin)",
+  "hankoLegalNotice": "Stempel elektronik visual yang dibuat di sini ditujukan untuk alur dokumen harian dan bukan sertifikat elektronik tersertifikasi pemerintah.",
+  "proTitle": "Buka Offline Pro Tanpa Batas",
+  "proZeroWatermarkBadge": "Tanpa Tanda Air — Bahkan di Paket Gratis",
+  "proPlanMonthlyTitle": "Bulanan",
+  "proPlanYearlyTitle": "Tahunan",
+  "proPlanLifetimeTitle": "Selamanya",
+  "proPlanLifetimeLabel": "Sekali Beli",
+  "restorePurchases": "Pulihkan Pembelian",
+  "settingsLegalSectionTitle": "Tentang & Informasi Hukum",
+  "settingsPublisherLabel": "Penerbit",
+  "settingsSupportEmailLabel": "Dukungan",
+  "settingsOfflineGuarantee": "Semua konversi, kompresi, dan tanda tangan PDF diproses 100% secara lokal di perangkat Anda.",
+  "themeLightLabel": "Terang",
+  "themeDarkLabel": "Gelap",
+  "themeSystemLabel": "Sistem",
+  "languageSelectorLabel": "Bahasa",
+  "foundationReadyBanner": "Mesin PDF Lokal Offline Siap",
+  "importPdfButton": "Impor PDF",
+  "recentDocumentsTitle": "Dokumen Terbaru",
+  "viewAllLibraryButton": "Lihat Semua",
+  "emptyRecentTitle": "Belum Ada PDF di Studio Anda",
+  "emptyRecentSubtitle": "Impor file PDF yang ada atau mulai Pindai Kamera atau Foto ke PDF di atas — 100% offline.",
+  "pageCountLabel": "{count} halaman",
+  "@pageCountLabel": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "encryptedBadgeLabel": "Terkunci",
+  "librarySearchHint": "Cari PDF berdasarkan judul…",
+  "filterAllLabel": "Semua",
+  "filterFavoritesLabel": "Favorit",
+  "newFolderButton": "+ Folder Baru",
+  "newFolderDialogTitle": "Folder Baru",
+  "renameFolderDialogTitle": "Ubah Nama Folder",
+  "deleteFolderDialogTitle": "Hapus Folder?",
+  "deleteFolderDialogBody": "Dokumen di dalam folder ini tetap tersimpan aman di Pustaka Anda.",
+  "folderNameHint": "Nama folder",
+  "noFolderUnassigned": "Tanpa Folder (Semua Pustaka)",
+  "sortRecentLabel": "Terbaru",
+  "sortNameAscLabel": "Nama A–Z",
+  "sortSizeDescLabel": "Ukuran Terbesar",
+  "emptyLibraryFilteredTitle": "Tidak Ada Dokumen yang Cocok",
+  "sourceImported": "Diimpor",
+  "sourceCameraScan": "Pindaian",
+  "sourcePhotoToPdf": "Foto PDF",
+  "sourceCompressed": "Dikompres",
+  "sourceMerged": "Digabung",
+  "sourceOrganized": "Diatur",
+  "sourceSignedHanko": "Ditandatangani",
+  "sourcePasswordLocked": "Terkunci AES",
+  "sourcePasswordUnlocked": "Terbuka",
+  "actionOpen": "Buka",
+  "actionShare": "Bagikan",
+  "actionRename": "Ubah Nama",
+  "actionMoveToFolder": "Pindahkan ke Folder",
+  "actionMoveToVault": "Pindahkan ke Brankas",
+  "actionRemoveFromVault": "Kembalikan ke Pustaka",
+  "actionDelete": "Hapus",
+  "actionCancel": "Batal",
+  "actionSave": "Simpan",
+  "actionCreate": "Buat",
+  "renameDocumentDialogTitle": "Ubah Nama PDF",
+  "deleteDocumentDialogTitle": "Hapus PDF Secara Permanen?",
+  "deleteDocumentDialogBody": "Tindakan ini menghapus salinan PDF lokal dari penyimpanan aplikasi.",
+  "movedToVaultNotice": "Dipindahkan ke Brankas Pribadi",
+  "viewerEncryptedTitle": "PDF Dilindungi Kata Sandi",
+  "viewerEncryptedSubtitle": "Masukkan kata sandi dokumen untuk menampilkan halaman secara lokal di memori. Sandi tidak pernah disimpan.",
+  "viewerPasswordHint": "Kata sandi dokumen",
+  "viewerUnlockButton": "Buka Kunci & Lihat",
+  "viewerInvalidPasswordError": "Kata sandi salah. Silakan coba lagi.",
+  "viewerPageCounter": "{current} / {total}",
+  "@viewerPageCounter": {
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "viewerQuickActionsBanner": "PDF Eksternal Dibuka — Alat Cepat:",
+  "viewerDismissBanner": "Tutup",
+  "vaultGateTitle": "Brankas Pribadi Biometrik",
+  "vaultGateSubtitle": "PDF rahasia di Brankas disembunyikan sepenuhnya dari Terbaru & Pustaka hingga dibuka dengan sidik jari atau biometrik perangkat.",
+  "vaultLockedCountBadge": "{count} PDF Terlindungi di Brankas",
+  "@vaultLockedCountBadge": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "vaultUnlockCta": "Buka Brankas Pribadi",
+  "vaultPhaseReadyNote": "Perisai enkripsi biometrik lokal aktif.",
+  "settingsAppearanceSection": "Tampilan & Bahasa",
+  "settingsPaperSection": "Format Kertas PDF Bawaan",
+  "settingsPaperAutoNote": "Disesuaikan otomatis menurut wilayah (A4 internasional, US Letter untuk Inggris) atau atur di bawah.",
+  "settingsUseLocaleDefault": "Otomatis ({paper})",
+  "@settingsUseLocaleDefault": {
+    "placeholders": {
+      "paper": {
+        "type": "String"
+      }
+    }
+  },
+  "toolWorkspaceReadyTitle": "Ruang Kerja Studio Offline",
+  "toolWorkspaceTargetDocument": "PDF Terpilih: {title}",
+  "@toolWorkspaceTargetDocument": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "toolWorkspaceNoDocument": "Siap memilih atau memindai file secara offline.",
+  "scanIntakeCameraTitle": "Pindai Kamera Cerdas",
+  "scanIntakeCameraSubtitle": "Deteksi tepi otomatis & pencahayaan dokumen tajam",
+  "scanIntakeGalleryTitle": "Galeri Foto & HEIC",
+  "scanIntakeGallerySubtitle": "Pilih banyak foto JPG, PNG & HEIC sekaligus",
+  "scanIntakeFilesTitle": "Telusuri File Gambar",
+  "scanIntakeFilesSubtitle": "Impor file HEIC, PNG, atau JPG dari penyimpanan",
+  "filterOriginal": "Asli",
+  "filterCrispBw": "Hitam Putih",
+  "filterMagicContrast": "Kontras Cerdas",
+  "filterGrayscale": "Abu-abu",
+  "filterApplyToAll": "Terapkan filter ke semua halaman",
+  "cropEditorTitle": "Potong Perspektif & Filter",
+  "cropResetFullPage": "Satu Halaman Penuh",
+  "cropRotate90": "Putar 90°",
+  "cropApplyButton": "Terapkan",
+  "cropBadgeAdjusted": "Dipotong",
+  "pageMoveLeftTooltip": "Pindah ke awal",
+  "pageMoveRightTooltip": "Pindah ke akhir",
+  "pageCropFilterAction": "Potong",
+  "addMorePagesButton": "Tambah Halaman",
+  "clearAllPagesButton": "Hapus Semua",
+  "marginPresetLabel": "Margin",
+  "marginNone": "Tanpa Margin",
+  "marginCompact": "Rapat",
+  "marginStandard": "Standar",
+  "outputFileNameLabel": "Nama File PDF",
+  "createPdfCtaPages": "Buat PDF ({count} Halaman)",
+  "@createPdfCtaPages": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "exportingPdfProgress": "Membuat PDF Offline…",
+  "freePageLimitBanner": "Paket Gratis: Hingga {limit} halaman per PDF (Tanpa Tanda Air). Buka Pro untuk halaman tanpa batas.",
+  "@freePageLimitBanner": {
+    "placeholders": {
+      "limit": {
+        "type": "int"
+      }
+    }
+  },
+  "upgradeToProShort": "Buka Pro",
+  "celebrationHeadline": "PDF Siap • Tanpa Tanda Air",
+  "celebrationStoredLocallyPill": "Tanpa Tanda Air • Tersimpan Lokal",
+  "celebrationSharePdfCta": "Bagikan PDF",
+  "celebrationOpenViewerCta": "Buka Dokumen",
+  "celebrationDoneCta": "Selesai",
+  "pickerSelectPdfTitle": "Pilih Dokumen PDF",
+  "pickerSelectPdfSubtitle": "Pilih dari Pustaka lokal Anda atau telusuri file perangkat.",
+  "pickerChooseFromLibrary": "Pilih dari Pustaka",
+  "pickerBrowseDeviceFiles": "Telusuri File",
+  "unlockedCopyTitle": "{title} (Terbuka)",
+  "@unlockedCopyTitle": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "changePdfButton": "Ganti",
+  "compressorScreenTitle": "Kompres PDF",
+  "compressorCtaButton": "Kompres PDF",
+  "compressingProgressLabel": "Mengompres Secara Offline…",
+  "compressionComparisonHeadline": "Sebelum: {before} → Sesudah: {after} (Hemat {percent}%!)",
+  "@compressionComparisonHeadline": {
+    "placeholders": {
+      "before": {
+        "type": "String"
+      },
+      "after": {
+        "type": "String"
+      },
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "portalReadyUnder2MbBadge": "< 2,0 MB • Siap Unggah Portal",
+  "proBadgeShort": "PRO",
+  "openCelebrationCardButton": "Ringkasan",
+  "quotaRemainingAdvancedBanner": "Kuota Ekspor Harian Gratis: sisa {remaining} dari {total} (Tanpa Tanda Air)",
+  "@quotaRemainingAdvancedBanner": {
+    "placeholders": {
+      "remaining": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "quotaDailyLimitReachedBanner": "Anda telah menggunakan 2 ekspor gratis hari ini. Buka Pro untuk kompresi, gabung & tanda tangan tanpa batas.",
+  "quotaProPortalTierBanner": "Mode < 2 MB untuk portal resmi adalah fitur Pro. Pilih Ringan/Maksimal gratis atau buka Pro.",
+  "mergeSplitScreenTitle": "Gabung, Pisah & Atur",
+  "tabMergePdfs": "Gabung PDF",
+  "tabSplitOrganize": "Pisah & Atur",
+  "mergeAddPdfsButton": "Tambah PDF",
+  "mergeSummaryPill": "{fileCount} PDF • Total {pageCount} Halaman",
+  "@mergeSummaryPill": {
+    "placeholders": {
+      "fileCount": {
+        "type": "int"
+      },
+      "pageCount": {
+        "type": "int"
+      }
+    }
+  },
+  "mergeCtaButton": "Gabungkan File PDF",
+  "mergeNeedAtLeastTwoHint": "Tambahkan minimal 2 file PDF untuk diurutkan dan digabungkan.",
+  "rangeInputHint": "Rentang halaman (mis. 1-3, 5)",
+  "rangeSelectAction": "Pilih Rentang",
+  "rangeExtractKeepAction": "Ambil Rentang Saja",
+  "rangeErrorInvalid": "Masukkan nomor halaman yang valid sesuai jumlah halaman dokumen.",
+  "organizeSelectAll": "Pilih Semua",
+  "organizeRotateSelected": "Putar 90°",
+  "organizeDeleteSelected": "Hapus Pilihan",
+  "organizeResetOriginal": "Atur Ulang",
+  "organizeExportCta": "Ekspor PDF ({count} Halaman)",
+  "@organizeExportCta": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "pdfToImagesScreenTitle": "PDF ke Gambar",
+  "formatJpgLabel": "JPG",
+  "formatPngLabel": "PNG",
+  "dpi150Label": "150 DPI (Cepat)",
+  "dpi300Label": "300 DPI (Cetak Tajam)",
+  "exportAllPagesToggle": "Ekspor Semua Halaman",
+  "convertToImagesCta": "Ubah ke Gambar",
+  "exportedImagesSummaryPill": "{count} Gambar • {dpi} DPI {format}",
+  "@exportedImagesSummaryPill": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "dpi": {
+        "type": "int"
+      },
+      "format": {
+        "type": "String"
+      }
+    }
+  },
+  "saveToPhotosCta": "Simpan ke Galeri",
+  "exportZipCta": "Ekspor .ZIP",
+  "shareImagesCta": "Bagikan Gambar",
+  "savedToPhotosSuccess": "{count} gambar disimpan ke Galeri",
+  "@savedToPhotosSuccess": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "quotaHankoProBanner": "Stempel elektronik Hanko Jepang (Maruin, Tanggal & Kakuin) termasuk dalam Offline Pro. Tanda tangan tulis tangan tersedia di paket Gratis.",
+  "quotaPasswordProBanner": "Kunci & buka sandi PDF AES termasuk fitur Pro.",
+  "quotaVaultProBanner": "Brankas Pribadi Biometrik termasuk dalam Offline Pro.",
+  "signHankoScreenTitle": "Tanda Tangan & Stempel",
+  "addSignatureButton": "+ Tanda Tangan",
+  "addHankoButton": "+ Stempel Hanko",
+  "savedStampsButton": "Tersimpan",
+  "noSavedStampsEmpty": "Belum ada tanda tangan atau stempel tersimpan.",
+  "saveToStampsToggle": "Simpan untuk dipakai lagi",
+  "defaultSignatureStampLabel": "Tanda Tangan",
+  "signaturePadTitle": "Gambar Tanda Tangan",
+  "inkColorBlack": "Hitam",
+  "inkColorNavy": "Biru Tua",
+  "inkColorVermilion": "Merah Stempel",
+  "nibWeightFine": "Tipis",
+  "nibWeightMedium": "Sedang",
+  "nibWeightBold": "Tebal",
+  "actionUndo": "Urungkan",
+  "actionClear": "Bersihkan",
+  "placeOnDocumentButton": "Tempel di Halaman",
+  "pageChipLabel": "Hal. {page}",
+  "@pageChipLabel": {
+    "placeholders": {
+      "page": {
+        "type": "int"
+      }
+    }
+  },
+  "pageChipWithStampsLabel": "Hal. {page} ({count})",
+  "@pageChipWithStampsLabel": {
+    "placeholders": {
+      "page": {
+        "type": "int"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "hankoGeneratorTitle": "Buat Stempel Hanko Jepang",
+  "hankoTextFieldLabel": "Teks Stempel (1–4 karakter)",
+  "hankoTopBandLabel": "Baris Atas (Divisi / Jabatan)",
+  "hankoBottomBandLabel": "Baris Bawah (Nama / Paraf)",
+  "hankoSquareTextLabel": "Teks Stempel Persegi",
+  "hankoCalendarGregorian": "TTTT.BB.HH",
+  "hankoCalendarReiwa": "Era Reiwa",
+  "hankoPickDateButton": "Ubah Tanggal",
+  "hankoPresetCompleted": "済",
+  "hankoPresetApproved": "承認",
+  "hankoPresetInspected": "検収",
+  "hankoPresetConfidential": "秘",
+  "hankoPresetUrgent": "至急",
+  "stampScaleSmaller": "Kecilkan −",
+  "stampScaleLarger": "Besarkan +",
+  "stampRotateLeft": "−15°",
+  "stampRotateRight": "+15°",
+  "stampDuplicate": "Duplikat",
+  "applyAndSavePdfCta": "Terapkan & Simpan PDF ({count} Item)",
+  "@applyAndSavePdfCta": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "passwordStudioTitle": "Kunci Sandi PDF",
+  "tabLockPdf": "Kunci PDF (AES)",
+  "tabUnlockPdf": "Buka Kunci PDF",
+  "openPasswordLabel": "Sandi Pembuka (Wajib)",
+  "confirmOpenPasswordLabel": "Konfirmasi Sandi Pembuka",
+  "ownerPasswordOptionalLabel": "Sandi Izin / Pemilik (Opsional)",
+  "currentPdfPasswordLabel": "Sandi PDF Saat Ini",
+  "offlineAesReminder": "Enkripsi AES 100% Offline • Kata sandi tidak pernah diunggah atau disimpan — simpan sandi Anda dengan aman.",
+  "passwordMismatchError": "Kata sandi tidak cocok.",
+  "passwordEmptyError": "Masukkan kata sandi.",
+  "lockPdfCta": "Enkripsi & Kunci PDF",
+  "unlockPdfCta": "Buka Kunci & Hapus Sandi",
+  "vaultUnlockedTitle": "Brankas Pribadi (Terbuka)",
+  "vaultAutoLockNotice": "Mengunci otomatis seketika saat aplikasi di latar belakang",
+  "vaultLockNowTooltip": "Kunci Sekarang",
+  "vaultAddFromLibraryButton": "+ Tambah PDF ke Brankas",
+  "vaultEmptyUnlocked": "Brankas Pribadi Anda kosong. Pindahkan PDF rahasia ke sini agar tersembunyi dari Pustaka.",
+  "vaultDeviceNotConfiguredError": "Biometrik atau kunci layar belum diatur di perangkat ini. Aktifkan kunci layar di Setelan sistem terlebih dahulu.",
+  "vaultAuthFailedError": "Autentikasi dibatalkan atau gagal.",
+  "vaultAuthReason": "Verifikasi untuk membuka Brankas Pribadi offline Anda",
+  "onboardingSkipButton": "Lewati",
+  "onboardingNextButton": "Berikutnya",
+  "onboardingStartButton": "Mulai Studio",
+  "onboardingSlide1Title": "Pindai & Konversi 100% Offline",
+  "onboardingSlide1Body": "Ubah hasil pindai kamera, foto, dan file HEIC menjadi PDF tajam tanpa watermark di perangkat Anda — tanpa cloud.",
+  "onboardingSlide2Title": "Kompresi Cerdas < 2 MB untuk Portal",
+  "onboardingSlide2Body": "Kecilkan PDF besar untuk portal lamaran kerja & instansi, atau gabung, pisah, dan putar halaman dalam hitungan detik.",
+  "onboardingSlide3Title": "Tanda Tangan, Stempel & Brankas Pribadi",
+  "onboardingSlide3Body": "Tambahkan tanda tangan tinta halus, enkripsi kata sandi AES, dan perlindungan Brankas Pribadi biometrik.",
+  "onboardingPaperPrompt": "Ukuran Kertas Bawaan",
+  "celebrationSaveToDeviceCta": "Simpan Salinan ke Perangkat",
+  "celebrationSavedToDeviceToast": "Salinan PDF berhasil disimpan ke perangkat.",
+  "celebrationRenameTooltip": "Ubah Nama PDF",
+  "librarySelectedCountLabel": "{count} Dipilih",
+  "librarySelectAllTooltip": "Pilih Semua",
+  "libraryClearSelectionTooltip": "Batal Pilih",
+  "batchDeleteConfirmTitle": "Hapus {count} PDF terpilih?",
+  "batchDeleteConfirmBody": "File PDF yang dipilih akan dihapus permanen dari pustaka offline Anda.",
+  "settingsReplayOnboardingButton": "Lihat Ulang Panduan Awal",
+  "proSubtitle": "100% Offline • Tanpa Cloud • Tanpa Watermark di Gratis & Pro",
+  "proActiveBadge": "Pro Aktif",
+  "proActiveSubtitle": "Semua alat PDF offline, stempel, enkripsi AES, Brankas Pribadi & bebas iklan telah aktif.",
+  "proSettingsUpgradeSubtitle": "Halaman tak terbatas, kompresi portal < 2 MB, stempel Hanko, kunci AES, Brankas & 0 iklan.",
+  "proBenefitUnlimitedPages": "Halaman & ekspor PDF harian tanpa batas",
+  "proBenefitPortalCompression": "Kompresi Cerdas < 2 MB untuk Portal Kerja & CPNS",
+  "proBenefitHankoSuite": "3 Gaya Stempel Hanko (Bulat, Tanggal & Persegi)",
+  "proBenefitAesPassword": "Kunci & Buka Sandi PDF AES Offline",
+  "proBenefitPrivateVault": "Brankas PDF Pribadi dengan Kunci Biometrik",
+  "proBenefitAdFree": "Studio Presisi 100% Bebas Iklan",
+  "proBestValueBadge": "Paling Hemat",
+  "proYearlySubtitle": "Ditagih tahunan • Hemat 58%",
+  "proLifetimeSubtitle": "Sekali bayar selamanya • Tanpa biaya berulang",
+  "proMonthlySubtitle": "Bulanan fleksibel • Batalkan kapan saja",
+  "proPeriodPerMonth": "{price} / bln",
+  "proPeriodPerYear": "{price} / thn",
+  "proContinueWithPlanCta": "Lanjutkan — {price}",
+  "proProcessingLabel": "Memproses…",
+  "proPurchaseRestoredToast": "Pembelian Pro berhasil dipulihkan.",
+  "proNoPurchasesFoundToast": "Tidak ditemukan pembelian Pro sebelumnya di akun ini.",
+  "proPurchaseErrorToast": "Pembelian belum dapat diselesaikan. Silakan coba lagi.",
+  "proApple312ComplianceNotice": "Langganan diperpanjang otomatis kecuali dibatalkan minimal 24 jam sebelum akhir periode berjalan. Akun Anda akan ditagih dalam 24 jam sebelum periode berakhir. Kelola atau batalkan kapan saja di pengaturan akun toko Anda. Paket Selamanya adalah pembelian sekali bayar tanpa perpanjangan.",
+  "privacyPolicyTitle": "Kebijakan Privasi",
+  "termsOfUseTitle": "Ketentuan Penggunaan"
+}

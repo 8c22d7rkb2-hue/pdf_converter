@@ -1,0 +1,6 @@
+"CFBundleDisplayName" = "PDF Dönüştürücü";
+"NSCameraUsageDescription" = "Kamera erişimi, belgeleri PDF olarak taramak için yalnızca cihazınızda çevrimdışı olarak kullanılır.";
+"NSFaceIDUsageDescription" = "Face ID, çevrimdışı Özel Kasanızdaki gizli PDF belgelerine erişimi korur.";
+"NSPhotoLibraryUsageDescription" = "Fotoğraf arşivi erişimi, cihazınızdaki fotoğrafları seçip çevrimdışı PDF dosyalarına dönüştürmenizi sağlar.";
+"NSPhotoLibraryAddUsageDescription" = "Dışa aktarılan PDF sayfa görsellerini doğrudan Fotoğraflar uygulamasına kaydetmenizi sağlar.";
+"NSUserTrackingUsageDescription" = "Bu tanımlayıcı, ücretsiz sürümde daha alakalı reklamlar sunmak ve tekrarları sınırlamak için kullanılır. PDF belgeleriniz ve Özel Kasa dosyalarınız cihazınızda %100 çevrimdışı ve gizli kalır.";

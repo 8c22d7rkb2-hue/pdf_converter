@@ -1,0 +1,479 @@
+{
+  "@@locale": "tr",
+  "appTitle": "PDF Dönüştürücü ve İmza",
+  "studioSubtitle": "Hassas Çevrimdışı Belge Stüdyosu",
+  "offlinePrivacyBadge": "%100 Çevrimdışı • Buluta Yükleme Yok",
+  "navStudio": "Stüdyo",
+  "navLibrary": "Kitaplık",
+  "navVault": "Kasa",
+  "navSettings": "Ayarlar",
+  "sectionCoreTools": "PDF Araçları",
+  "sectionSecurityAndVault": "Güvenlik ve Mühürler",
+  "toolPhotoToPdfTitle": "Fotoğraftan PDF’e",
+  "toolPhotoToPdfSubtitle": "HEIC, JPG ve PNG toplu dönüştürme",
+  "toolCameraScanTitle": "Kamera Tarayıcı",
+  "toolCameraScanSubtitle": "Otomatik kırpma ve net S/B filtreler",
+  "toolCompressPdfTitle": "PDF Sıkıştır",
+  "toolCompressPdfSubtitle": "Portallar için 2 MB altına küçültün",
+  "toolMergeSplitTitle": "Birleştir ve Düzenle",
+  "toolMergeSplitSubtitle": "Birleştir, böl, sırala ve döndür",
+  "toolPdfToImageTitle": "PDF’ten Görsele",
+  "toolPdfToImageSubtitle": "150 / 300 DPI JPG veya PNG (ZIP)",
+  "toolHankoSignTitle": "İmza ve Hanko Mühür",
+  "toolHankoSignSubtitle": "Vektörel mürekkep ve kırmızı kaşeler",
+  "toolPasswordLockTitle": "Şifre Koruması",
+  "toolPasswordLockSubtitle": "Çevrimdışı AES PDF şifreleme",
+  "toolPrivateVaultTitle": "Özel Kasa",
+  "toolPrivateVaultSubtitle": "Biyometrik kilitli yerel klasör",
+  "paperA4": "A4",
+  "paperUsLetter": "US Letter",
+  "paperFitImage": "Görsele Sığdır",
+  "defaultPaperBadge": "Varsayılan Kağıt: {paper}",
+  "@defaultPaperBadge": {
+    "placeholders": {
+      "paper": {
+        "type": "String"
+      }
+    }
+  },
+  "compressionLightTitle": "Hafif (~200 DPI)",
+  "compressionLightSubtitle": "Keskin baskı kalitesi ve dengeli küçültme",
+  "compressionBalancedTitle": "Dengeli (< 2 MB Portal)",
+  "compressionBalancedSubtitle": "Resmi kurum, vize ve iş başvuruları için ideal",
+  "compressionMaxTitle": "Maksimum (~96 DPI)",
+  "compressionMaxSubtitle": "E-posta ve mesajlaşma için en küçük boyut",
+  "compressionBeforeLabel": "Önce",
+  "compressionAfterLabel": "Sonra",
+  "compressionSavedPercent": "%{percent} tasarruf",
+  "@compressionSavedPercent": {
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "compressionSummaryTemplate": "{before} → {after} (%{percent} tasarruf)",
+  "@compressionSummaryTemplate": {
+    "placeholders": {
+      "before": {
+        "type": "String"
+      },
+      "after": {
+        "type": "String"
+      },
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "hankoStyleMaruin": "Yuvarlak Mühür (Maruin)",
+  "hankoStyleHizukein": "Tarih Kaşesi (Hizukein)",
+  "hankoStyleKakuin": "Kare Mühür (Kakuin)",
+  "hankoLegalNotice": "Burada oluşturulan görsel elektronik mühürler günlük belge iş akışları içindir; resmi makamlarca verilen nitelikli elektronik sertifika yerine geçmez.",
+  "proTitle": "Sınırsız Çevrimdışı Pro’ya Geçin",
+  "proZeroWatermarkBadge": "Filigran Yok — Ücretsiz Planda Bile",
+  "proPlanMonthlyTitle": "Aylık",
+  "proPlanYearlyTitle": "Yıllık",
+  "proPlanLifetimeTitle": "Ömür Boyu",
+  "proPlanLifetimeLabel": "Tek Seferlik Satın Alma",
+  "restorePurchases": "Satın Alımları Geri Yükle",
+  "settingsLegalSectionTitle": "Hakkında ve Yasal Bilgiler",
+  "settingsPublisherLabel": "Yayıncı",
+  "settingsSupportEmailLabel": "Destek",
+  "settingsOfflineGuarantee": "Tüm PDF dönüştürme, sıkıştırma ve imzalama işlemleri %100 yerel olarak cihazınızda gerçekleşir.",
+  "themeLightLabel": "Açık",
+  "themeDarkLabel": "Koyu",
+  "themeSystemLabel": "Sistem",
+  "languageSelectorLabel": "Dil",
+  "foundationReadyBanner": "Çevrimdışı Yerel PDF Mimarisi Hazır",
+  "importPdfButton": "PDF İçe Aktar",
+  "recentDocumentsTitle": "Son Belgeler",
+  "viewAllLibraryButton": "Tümünü Gör",
+  "emptyRecentTitle": "Stüdyonuzda Henüz PDF Yok",
+  "emptyRecentSubtitle": "Mevcut bir PDF’i içe aktarın veya yukarıdan Kamera Tarayıcı ya da Fotoğraftan PDF’e aracını başlatın — %100 çevrimdışı.",
+  "pageCountLabel": "{count} sayfa",
+  "@pageCountLabel": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "encryptedBadgeLabel": "Kilitli",
+  "librarySearchHint": "Başlığa göre PDF ara…",
+  "filterAllLabel": "Tümü",
+  "filterFavoritesLabel": "Favoriler",
+  "newFolderButton": "+ Yeni Klasör",
+  "newFolderDialogTitle": "Yeni Klasör",
+  "renameFolderDialogTitle": "Klasörü Yeniden Adlandır",
+  "deleteFolderDialogTitle": "Klasör Silinsin mi?",
+  "deleteFolderDialogBody": "Bu klasördeki belgeler silinmez; Kitaplığınızda güvenle kalır.",
+  "folderNameHint": "Klasör adı",
+  "noFolderUnassigned": "Klasör Yok (Tüm Kitaplık)",
+  "sortRecentLabel": "En Yeni",
+  "sortNameAscLabel": "Ad A–Z",
+  "sortSizeDescLabel": "En Büyük Boyut",
+  "emptyLibraryFilteredTitle": "Eşleşen Belge Bulunamadı",
+  "sourceImported": "İçe Aktarıldı",
+  "sourceCameraScan": "Tarama",
+  "sourcePhotoToPdf": "Foto PDF",
+  "sourceCompressed": "Sıkıştırıldı",
+  "sourceMerged": "Birleştirildi",
+  "sourceOrganized": "Düzenlendi",
+  "sourceSignedHanko": "İmzalandı",
+  "sourcePasswordLocked": "AES Kilitli",
+  "sourcePasswordUnlocked": "Kilidi Açıldı",
+  "actionOpen": "Aç",
+  "actionShare": "Paylaş",
+  "actionRename": "Yeniden Adlandır",
+  "actionMoveToFolder": "Klasöre Taşı",
+  "actionMoveToVault": "Özel Kasaya Taşı",
+  "actionRemoveFromVault": "Kitaplığa Geri Yükle",
+  "actionDelete": "Sil",
+  "actionCancel": "İptal",
+  "actionSave": "Kaydet",
+  "actionCreate": "Oluştur",
+  "renameDocumentDialogTitle": "PDF’i Yeniden Adlandır",
+  "deleteDocumentDialogTitle": "PDF Kalıcı Olarak Silinsin mi?",
+  "deleteDocumentDialogBody": "Bu işlem yerel PDF kopyasını uygulama depolama alanından kaldırır.",
+  "movedToVaultNotice": "Özel Kasaya taşındı",
+  "viewerEncryptedTitle": "Şifre Korumalı PDF",
+  "viewerEncryptedSubtitle": "Sayfaları cihaz belleğinde açmak için belge şifresini girin. Şifreniz asla kaydedilmez.",
+  "viewerPasswordHint": "Belge şifresi",
+  "viewerUnlockButton": "Kilidi Aç ve Görüntüle",
+  "viewerInvalidPasswordError": "Hatalı şifre. Lütfen tekrar deneyin.",
+  "viewerPageCounter": "{current} / {total}",
+  "@viewerPageCounter": {
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "viewerQuickActionsBanner": "Harici PDF Açıldı — Hızlı Araçlar:",
+  "viewerDismissBanner": "Kapat",
+  "vaultGateTitle": "Biyometrik Özel Kasa",
+  "vaultGateSubtitle": "Kasaya taşınan gizli PDF’ler, parmak izi veya biyometrik doğrulamayla kilidi açılana kadar Son Belgeler ve Kitaplık’ta tamamen gizlenir.",
+  "vaultLockedCountBadge": "Kasada Korunan PDF: {count}",
+  "@vaultLockedCountBadge": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "vaultUnlockCta": "Özel Kasayı Aç",
+  "vaultPhaseReadyNote": "Yerel biyometrik koruma kalkanı etkin.",
+  "settingsAppearanceSection": "Görünüm ve Dil",
+  "settingsPaperSection": "Varsayılan PDF Kağıt Boyutu",
+  "settingsPaperAutoNote": "Bölgenize göre otomatik seçilir (uluslararası A4, İngilizce için US Letter) veya aşağıdan özelleştirin.",
+  "settingsUseLocaleDefault": "Otomatik ({paper})",
+  "@settingsUseLocaleDefault": {
+    "placeholders": {
+      "paper": {
+        "type": "String"
+      }
+    }
+  },
+  "toolWorkspaceReadyTitle": "Çevrimdışı Stüdyo Alanı",
+  "toolWorkspaceTargetDocument": "Seçili PDF: {title}",
+  "@toolWorkspaceTargetDocument": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "toolWorkspaceNoDocument": "Dosyaları çevrimdışı seçmeye veya taramaya hazır.",
+  "scanIntakeCameraTitle": "Akıllı Kamera Taraması",
+  "scanIntakeCameraSubtitle": "Otomatik kenar algılama ve net belge aydınlatması",
+  "scanIntakeGalleryTitle": "Fotoğraf ve HEIC Galerisi",
+  "scanIntakeGallerySubtitle": "Toplu JPG, PNG ve HEIC fotoğraf seçimi",
+  "scanIntakeFilesTitle": "Görsel Dosyalarına Göz At",
+  "scanIntakeFilesSubtitle": "Dosyalar’dan HEIC, PNG veya JPG içe aktarın",
+  "filterOriginal": "Orijinal",
+  "filterCrispBw": "Net S/B",
+  "filterMagicContrast": "Sihirli Kontrast",
+  "filterGrayscale": "Gri Tonlama",
+  "filterApplyToAll": "Filtreyi tüm sayfalara uygula",
+  "cropEditorTitle": "Perspektif Kırpma ve Filtre",
+  "cropResetFullPage": "Tam Sayfa Yap",
+  "cropRotate90": "90° Döndür",
+  "cropApplyButton": "Uygula",
+  "cropBadgeAdjusted": "Kırpıldı",
+  "pageMoveLeftTooltip": "Önceye taşı",
+  "pageMoveRightTooltip": "Sonraya taşı",
+  "pageCropFilterAction": "Kırp",
+  "addMorePagesButton": "Sayfa Ekle",
+  "clearAllPagesButton": "Tümünü Temizle",
+  "marginPresetLabel": "Kenar Boşluğu",
+  "marginNone": "Boşluksuz",
+  "marginCompact": "Dar",
+  "marginStandard": "Standart",
+  "outputFileNameLabel": "PDF Dosya Adı",
+  "createPdfCtaPages": "PDF Oluştur ({count} Sayfa)",
+  "@createPdfCtaPages": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "exportingPdfProgress": "Çevrimdışı PDF Oluşturuluyor…",
+  "freePageLimitBanner": "Ücretsiz Plan: PDF başına en fazla {limit} sayfa (filigransız). Sınırsız sayfa için Pro’ya geçin.",
+  "@freePageLimitBanner": {
+    "placeholders": {
+      "limit": {
+        "type": "int"
+      }
+    }
+  },
+  "upgradeToProShort": "Pro’ya Geç",
+  "celebrationHeadline": "PDF Hazır • Filigransız",
+  "celebrationStoredLocallyPill": "Filigran Yok • Cihazda Kayıtlı",
+  "celebrationSharePdfCta": "PDF Paylaş",
+  "celebrationOpenViewerCta": "Belgeyi Aç",
+  "celebrationDoneCta": "Tamam",
+  "pickerSelectPdfTitle": "Bir PDF Belgesi Seçin",
+  "pickerSelectPdfSubtitle": "Yerel Kitaplığınızdan seçin veya cihaz dosyalarına göz atın.",
+  "pickerChooseFromLibrary": "Kitaplıktan Seç",
+  "pickerBrowseDeviceFiles": "Dosyalara Göz At",
+  "unlockedCopyTitle": "{title} (Kilidi Açık)",
+  "@unlockedCopyTitle": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "changePdfButton": "Değiştir",
+  "compressorScreenTitle": "PDF Sıkıştır",
+  "compressorCtaButton": "PDF Sıkıştır",
+  "compressingProgressLabel": "Çevrimdışı Sıkıştırılıyor…",
+  "compressionComparisonHeadline": "Önce: {before} → Sonra: {after} (%{percent} tasarruf!)",
+  "@compressionComparisonHeadline": {
+    "placeholders": {
+      "before": {
+        "type": "String"
+      },
+      "after": {
+        "type": "String"
+      },
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "portalReadyUnder2MbBadge": "< 2,0 MB • Portallara Uygun",
+  "proBadgeShort": "PRO",
+  "openCelebrationCardButton": "Sonuç Özeti",
+  "quotaRemainingAdvancedBanner": "Bugünkü Ücretsiz Araç Hakkı: {remaining}/{total} kaldı (filigransız)",
+  "@quotaRemainingAdvancedBanner": {
+    "placeholders": {
+      "remaining": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "quotaDailyLimitReachedBanner": "Bugünkü 2 ücretsiz gelişmiş dışa aktarma hakkınızı kullandınız. Sınırsız sıkıştırma, birleştirme ve imza için Pro’ya geçin.",
+  "quotaProPortalTierBanner": "< 2 MB Resmi Portal seviyesi bir Pro özelliğidir. Hafif/Maksimum modunu ücretsiz seçin veya Pro’ya geçin.",
+  "mergeSplitScreenTitle": "Birleştir, Böl ve Düzenle",
+  "tabMergePdfs": "PDF Birleştir",
+  "tabSplitOrganize": "Böl ve Düzenle",
+  "mergeAddPdfsButton": "PDF Ekle",
+  "mergeSummaryPill": "{fileCount} PDF • Toplam {pageCount} Sayfa",
+  "@mergeSummaryPill": {
+    "placeholders": {
+      "fileCount": {
+        "type": "int"
+      },
+      "pageCount": {
+        "type": "int"
+      }
+    }
+  },
+  "mergeCtaButton": "PDF’leri Birleştir",
+  "mergeNeedAtLeastTwoHint": "Sıralamak ve birleştirmek için en az 2 PDF dosyası ekleyin.",
+  "rangeInputHint": "Sayfa aralığı (örn. 1-3, 5)",
+  "rangeSelectAction": "Aralığı Seç",
+  "rangeExtractKeepAction": "Yalnızca Aralığı Ayıkla",
+  "rangeErrorInvalid": "Belge sınırları içinde geçerli sayfa numaraları girin.",
+  "organizeSelectAll": "Tümünü Seç",
+  "organizeRotateSelected": "90° Döndür",
+  "organizeDeleteSelected": "Seçilenleri Sil",
+  "organizeResetOriginal": "Sıfırla",
+  "organizeExportCta": "PDF Dışa Aktar ({count} Sayfa)",
+  "@organizeExportCta": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "pdfToImagesScreenTitle": "PDF’ten Görsele",
+  "formatJpgLabel": "JPG",
+  "formatPngLabel": "PNG",
+  "dpi150Label": "150 DPI (Hızlı)",
+  "dpi300Label": "300 DPI (Yüksek Baskı)",
+  "exportAllPagesToggle": "Tüm Sayfaları Dışa Aktar",
+  "convertToImagesCta": "Görsellere Dönüştür",
+  "exportedImagesSummaryPill": "{count} Görsel • {dpi} DPI {format}",
+  "@exportedImagesSummaryPill": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "dpi": {
+        "type": "int"
+      },
+      "format": {
+        "type": "String"
+      }
+    }
+  },
+  "saveToPhotosCta": "Fotoğraflar’a Kaydet",
+  "exportZipCta": ".ZIP Dışa Aktar",
+  "shareImagesCta": "Görselleri Paylaş",
+  "savedToPhotosSuccess": "{count} görsel Fotoğraflar’a kaydedildi",
+  "@savedToPhotosSuccess": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "quotaHankoProBanner": "Japon Hanko elektronik mühürleri (Maruin, Tarih Kaşesi ve Kakuin) Çevrimdışı Pro’ya dahildir. El yazısı imzalar ücretsiz planda kullanılabilir.",
+  "quotaPasswordProBanner": "AES PDF Şifre Koruması ve Kilit Açma Pro özelliğidir.",
+  "quotaVaultProBanner": "Biyometrik Özel Kasa Çevrimdışı Pro’ya dahildir.",
+  "signHankoScreenTitle": "İmza ve Mühür",
+  "addSignatureButton": "+ İmza Çiz",
+  "addHankoButton": "+ Hanko Mühür",
+  "savedStampsButton": "Kayıtlılar",
+  "noSavedStampsEmpty": "Henüz kayıtlı imza veya mühür yok.",
+  "saveToStampsToggle": "Sonra tekrar kullanmak için kaydet",
+  "defaultSignatureStampLabel": "İmza",
+  "signaturePadTitle": "El Yazısı İmza Çiz",
+  "inkColorBlack": "Siyah",
+  "inkColorNavy": "Lacivert",
+  "inkColorVermilion": "Mühür Kırmızısı",
+  "nibWeightFine": "İnce",
+  "nibWeightMedium": "Orta",
+  "nibWeightBold": "Kalın",
+  "actionUndo": "Geri Al",
+  "actionClear": "Temizle",
+  "placeOnDocumentButton": "Sayfaya Yerleştir",
+  "pageChipLabel": "S. {page}",
+  "@pageChipLabel": {
+    "placeholders": {
+      "page": {
+        "type": "int"
+      }
+    }
+  },
+  "pageChipWithStampsLabel": "S. {page} ({count})",
+  "@pageChipWithStampsLabel": {
+    "placeholders": {
+      "page": {
+        "type": "int"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "hankoGeneratorTitle": "Japon Hanko Mührü Oluştur",
+  "hankoTextFieldLabel": "Mühür Metni (1–4 karakter)",
+  "hankoTopBandLabel": "Üst Satır (Birim / Ünvan)",
+  "hankoBottomBandLabel": "Alt Satır (Ad / Onay)",
+  "hankoSquareTextLabel": "Kare Mühür Metni",
+  "hankoCalendarGregorian": "YYYY.AA.GG",
+  "hankoCalendarReiwa": "Reiwa Dönemi",
+  "hankoPickDateButton": "Tarihi Değiştir",
+  "hankoPresetCompleted": "済",
+  "hankoPresetApproved": "承認",
+  "hankoPresetInspected": "検収",
+  "hankoPresetConfidential": "秘",
+  "hankoPresetUrgent": "至急",
+  "stampScaleSmaller": "Küçült −",
+  "stampScaleLarger": "Büyüt +",
+  "stampRotateLeft": "−15°",
+  "stampRotateRight": "+15°",
+  "stampDuplicate": "Çoğalt",
+  "applyAndSavePdfCta": "Uygula ve PDF Kaydet ({count} Öğe)",
+  "@applyAndSavePdfCta": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "passwordStudioTitle": "PDF Şifre Koruması",
+  "tabLockPdf": "PDF Kilitle (AES)",
+  "tabUnlockPdf": "Kilidi Aç",
+  "openPasswordLabel": "Açılış Şifresi (Zorunlu)",
+  "confirmOpenPasswordLabel": "Açılış Şifresini Onayla",
+  "ownerPasswordOptionalLabel": "İzin / Sahip Şifresi (İsteğe Bağlı)",
+  "currentPdfPasswordLabel": "Mevcut PDF Şifresi",
+  "offlineAesReminder": "%100 Çevrimdışı AES Şifreleme • Şifreler asla sunucuya gönderilmez veya kaydedilmez; şifrenizi güvenle saklayın.",
+  "passwordMismatchError": "Şifreler eşleşmiyor.",
+  "passwordEmptyError": "Lütfen bir şifre girin.",
+  "lockPdfCta": "Şifrele ve PDF’i Kilitle",
+  "unlockPdfCta": "Kilidi Aç ve Şifreyi Kaldır",
+  "vaultUnlockedTitle": "Özel Kasa (Açık)",
+  "vaultAutoLockNotice": "Uygulama arka plana geçtiğinde anında kilitlenir",
+  "vaultLockNowTooltip": "Şimdi Kilitle",
+  "vaultAddFromLibraryButton": "+ Kasaya PDF Ekle",
+  "vaultEmptyUnlocked": "Özel Kasanız boş. Gizli PDF’leri Kitaplık’tan gizlemek için buraya taşıyın.",
+  "vaultDeviceNotConfiguredError": "Bu cihazda biyometri veya ekran kilidi ayarlanmamış. Önce sistem Ayarlar’ından ekran kilidini etkinleştirin.",
+  "vaultAuthFailedError": "Kimlik doğrulama iptal edildi veya başarısız oldu.",
+  "vaultAuthReason": "Çevrimdışı Özel Kasanızı açmak için doğrulayın",
+  "onboardingSkipButton": "Atla",
+  "onboardingNextButton": "İleri",
+  "onboardingStartButton": "Stüdyoyu Başlat",
+  "onboardingSlide1Title": "%100 Çevrimdışı Tarama ve PDF Dönüştürme",
+  "onboardingSlide1Body": "Kamera taramalarını, fotoğrafları ve HEIC dosyalarını buluta yüklemeden, filigransız net PDF'lere dönüştürün.",
+  "onboardingSlide2Title": "< 2 MB Akıllı Portal Sıkıştırma",
+  "onboardingSlide2Body": "Başvuru ve resmi portallar için büyük PDF'leri küçültün; sayfaları saniyeler içinde birleştirin, bölün veya döndürün.",
+  "onboardingSlide3Title": "İmza, Mühür ve Özel Kasa",
+  "onboardingSlide3Body": "El yazısı imza, AES parola şifreleme ve biyometrik Özel Kasa ile gizli belgelerinizi koruyun.",
+  "onboardingPaperPrompt": "Varsayılan Kağıt Boyutu",
+  "celebrationSaveToDeviceCta": "Cihaza Kopya Kaydet",
+  "celebrationSavedToDeviceToast": "PDF kopyası cihazınıza kaydedildi.",
+  "celebrationRenameTooltip": "PDF Adını Değiştir",
+  "librarySelectedCountLabel": "{count} seçildi",
+  "librarySelectAllTooltip": "Tümünü Seç",
+  "libraryClearSelectionTooltip": "Seçimi Temizle",
+  "batchDeleteConfirmTitle": "{count, plural, =1{1 PDF silinsin mi?} other{{count} PDF silinsin mi?}}",
+  "batchDeleteConfirmBody": "Seçilen PDF dosyaları çevrimdışı kitaplığınızdan kalıcı olarak kaldırılacaktır.",
+  "settingsReplayOnboardingButton": "Karşılama Turunu Tekrar Göster",
+  "proSubtitle": "%100 Çevrimdışı • Buluta Yükleme Yok • Ücretsiz ve Pro’da Filigran Yok",
+  "proActiveBadge": "Pro Aktif",
+  "proActiveSubtitle": "Tüm çevrimdışı PDF araçları, mühürler, AES şifreleme, Özel Kasa ve reklamsız stüdyo aktif.",
+  "proSettingsUpgradeSubtitle": "Sınırsız sayfa, < 2 MB portal sıkıştırma, Hanko mühürleri, AES kilit, Özel Kasa ve 0 reklam.",
+  "proBenefitUnlimitedPages": "Sınırsız sayfa ve günlük toplu PDF dışa aktarma",
+  "proBenefitPortalCompression": "< 2 MB Akıllı Resmi Kurum ve Başvuru Sıkıştırması",
+  "proBenefitHankoSuite": "3 Stilli Hanko Mühür Paketi (Yuvarlak, Tarih, Kare)",
+  "proBenefitAesPassword": "Çevrimdışı AES PDF Şifreleme ve Kilit Açma",
+  "proBenefitPrivateVault": "Biyometrik Korumalı Özel PDF Kasası",
+  "proBenefitAdFree": "%100 Reklamsız Profesyonel Stüdyo",
+  "proBestValueBadge": "En Avantajlı",
+  "proYearlySubtitle": "Yıllık faturalandırılır • %58 tasarruf",
+  "proLifetimeSubtitle": "Tek seferlik ödeme • Ömür boyu kullanım",
+  "proMonthlySubtitle": "Esnek aylık plan • İstediğiniz zaman iptal edin",
+  "proPeriodPerMonth": "{price} / ay",
+  "proPeriodPerYear": "{price} / yıl",
+  "proContinueWithPlanCta": "Devam Et — {price}",
+  "proProcessingLabel": "İşleniyor…",
+  "proPurchaseRestoredToast": "Pro satın alımları geri yüklendi.",
+  "proNoPurchasesFoundToast": "Bu hesapta önceki Pro satın alımı bulunamadı.",
+  "proPurchaseErrorToast": "Satın alma tamamlanamadı. Lütfen tekrar deneyin.",
+  "proApple312ComplianceNotice": "Abonelikler, mevcut dönemin bitiminden en az 24 saat önce iptal edilmediği sürece otomatik olarak yenilenir ve dönem bitiminden önceki 24 saat içinde hesabınızdan tahsil edilir. Mağaza hesap ayarlarınızdan istediğiniz zaman yönetebilir veya iptal edebilirsiniz. Ömür Boyu plan tekrarlanmayan tek seferlik bir satın alımdır.",
+  "privacyPolicyTitle": "Gizlilik Politikası",
+  "termsOfUseTitle": "Kullanım Koşulları"
+}

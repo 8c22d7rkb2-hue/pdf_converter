@@ -1,0 +1,479 @@
+{
+  "@@locale": "pl",
+  "appTitle": "Konwerter PDF i Podpis",
+  "studioSubtitle": "Precyzyjne studio dokumentów 100% offline",
+  "offlinePrivacyBadge": "100% offline • Zero wysyłania do chmury",
+  "navStudio": "Studio",
+  "navLibrary": "Biblioteka",
+  "navVault": "Sejf",
+  "navSettings": "Ustawienia",
+  "sectionCoreTools": "Narzędzia PDF",
+  "sectionSecurityAndVault": "Ochrona i pieczęcie",
+  "toolPhotoToPdfTitle": "Zdjęcia do PDF",
+  "toolPhotoToPdfSubtitle": "Seryjna konwersja HEIC, JPG i PNG",
+  "toolCameraScanTitle": "Skaner aparatu",
+  "toolCameraScanSubtitle": "Auto-kadrowanie i wyraźne filtry cz-b",
+  "toolCompressPdfTitle": "Kompresuj PDF",
+  "toolCompressPdfSubtitle": "Zmniejsz poniżej 2 MB do portali",
+  "toolMergeSplitTitle": "Połącz i uporządkuj",
+  "toolMergeSplitSubtitle": "Scalanie, dzielenie, kolejność i obrót",
+  "toolPdfToImageTitle": "PDF na obrazy",
+  "toolPdfToImageSubtitle": "150 / 300 DPI JPG lub PNG (ZIP)",
+  "toolHankoSignTitle": "Podpis i pieczęć",
+  "toolHankoSignSubtitle": "Wektorowy podpis i czerwone stemple",
+  "toolPasswordLockTitle": "Blokada hasłem",
+  "toolPasswordLockSubtitle": "Lokalne szyfrowanie PDF AES offline",
+  "toolPrivateVaultTitle": "Prywatny Sejf",
+  "toolPrivateVaultSubtitle": "Folder lokalny chroniony biometrią",
+  "paperA4": "A4",
+  "paperUsLetter": "US Letter",
+  "paperFitImage": "Dopasuj do obrazu",
+  "defaultPaperBadge": "Domyślny papier: {paper}",
+  "@defaultPaperBadge": {
+    "placeholders": {
+      "paper": {
+        "type": "String"
+      }
+    }
+  },
+  "compressionLightTitle": "Lekka (~200 DPI)",
+  "compressionLightSubtitle": "Wysoka ostrość druku przy umiarkowanej oszczędności",
+  "compressionBalancedTitle": "Zrównoważona (< 2 MB portale)",
+  "compressionBalancedSubtitle": "Idealna do urzędów (ePUAP), rekrutacji i wiz",
+  "compressionMaxTitle": "Maksymalna (~96 DPI)",
+  "compressionMaxSubtitle": "Najmniejszy rozmiar do e-maili i komunikatorów",
+  "compressionBeforeLabel": "Przed",
+  "compressionAfterLabel": "Po",
+  "compressionSavedPercent": "−{percent}%",
+  "@compressionSavedPercent": {
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "compressionSummaryTemplate": "{before} → {after} (−{percent}%)",
+  "@compressionSummaryTemplate": {
+    "placeholders": {
+      "before": {
+        "type": "String"
+      },
+      "after": {
+        "type": "String"
+      },
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "hankoStyleMaruin": "Pieczęć okrągła (Maruin)",
+  "hankoStyleHizukein": "Datownik (Hizukein)",
+  "hankoStyleKakuin": "Pieczęć kwadratowa (Kakuin)",
+  "hankoLegalNotice": "Tworzone tutaj wizualne pieczęcie elektroniczne służą do codziennego obiegu dokumentów i nie stanowią kwalifikowanych certyfikatów podpisu elektronicznego.",
+  "proTitle": "Odblokuj nielimitowane Offline Pro",
+  "proZeroWatermarkBadge": "Zero znaków wodnych — nawet w planie darmowym",
+  "proPlanMonthlyTitle": "Miesięczny",
+  "proPlanYearlyTitle": "Roczny",
+  "proPlanLifetimeTitle": "Dożywotni",
+  "proPlanLifetimeLabel": "Zakup jednorazowy",
+  "restorePurchases": "Przywróć zakupy",
+  "settingsLegalSectionTitle": "O aplikacji i informacje prawne",
+  "settingsPublisherLabel": "Wydawca",
+  "settingsSupportEmailLabel": "Wsparcie",
+  "settingsOfflineGuarantee": "Cała konwersja, kompresja i podpisywanie plików PDF odbywa się w 100% lokalnie na Twoim urządzeniu.",
+  "themeLightLabel": "Jasny",
+  "themeDarkLabel": "Ciemny",
+  "themeSystemLabel": "Systemowy",
+  "languageSelectorLabel": "Język",
+  "foundationReadyBanner": "Lokalny silnik PDF offline gotowy",
+  "importPdfButton": "Importuj PDF",
+  "recentDocumentsTitle": "Ostatnie dokumenty",
+  "viewAllLibraryButton": "Pokaż wszystkie",
+  "emptyRecentTitle": "Brak plików PDF w Twoim studiu",
+  "emptyRecentSubtitle": "Zaimportuj plik PDF lub uruchom Skaner aparatu albo Zdjęcia do PDF powyżej — 100% offline.",
+  "pageCountLabel": "{count, plural, =0{0 stron} =1{1 strona} few{{count} strony} many{{count} stron} other{{count} strony}}",
+  "@pageCountLabel": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "encryptedBadgeLabel": "Chroniony",
+  "librarySearchHint": "Szukaj PDF po tytule…",
+  "filterAllLabel": "Wszystkie",
+  "filterFavoritesLabel": "Ulubione",
+  "newFolderButton": "+ Nowy folder",
+  "newFolderDialogTitle": "Nowy folder",
+  "renameFolderDialogTitle": "Zmień nazwę folderu",
+  "deleteFolderDialogTitle": "Usunąć folder?",
+  "deleteFolderDialogBody": "Dokumenty znajdujące się w tym folderze pozostaną bezpiecznie w Bibliotece.",
+  "folderNameHint": "Nazwa folderu",
+  "noFolderUnassigned": "Bez folderu (Cała Biblioteka)",
+  "sortRecentLabel": "Najnowsze",
+  "sortNameAscLabel": "Nazwa A–Z",
+  "sortSizeDescLabel": "Największe",
+  "emptyLibraryFilteredTitle": "Brak pasujących dokumentów",
+  "sourceImported": "Zaimportowano",
+  "sourceCameraScan": "Skan",
+  "sourcePhotoToPdf": "Foto PDF",
+  "sourceCompressed": "Skompresowano",
+  "sourceMerged": "Połączono",
+  "sourceOrganized": "Uporządkowano",
+  "sourceSignedHanko": "Podpisano",
+  "sourcePasswordLocked": "Zaszyfrowano AES",
+  "sourcePasswordUnlocked": "Odblokowano",
+  "actionOpen": "Otwórz",
+  "actionShare": "Udostępnij",
+  "actionRename": "Zmień nazwę",
+  "actionMoveToFolder": "Przenieś do folderu",
+  "actionMoveToVault": "Przenieś do Sejfu",
+  "actionRemoveFromVault": "Przywróć do Biblioteki",
+  "actionDelete": "Usuń",
+  "actionCancel": "Anuluj",
+  "actionSave": "Zapisz",
+  "actionCreate": "Utwórz",
+  "renameDocumentDialogTitle": "Zmień nazwę pliku PDF",
+  "deleteDocumentDialogTitle": "Usunąć plik PDF na stałe?",
+  "deleteDocumentDialogBody": "Spowoduje to usunięcie lokalnej kopii pliku PDF z pamięci aplikacji.",
+  "movedToVaultNotice": "Przeniesiono do Prywatnego Sejfu",
+  "viewerEncryptedTitle": "Plik PDF chroniony hasłem",
+  "viewerEncryptedSubtitle": "Wprowadź hasło, aby wyświetlić strony lokalnie w pamięci RAM. Hasło nigdy nie jest zapisywane.",
+  "viewerPasswordHint": "Hasło dokumentu",
+  "viewerUnlockButton": "Odblokuj i otwórz",
+  "viewerInvalidPasswordError": "Nieprawidłowe hasło. Spróbuj ponownie.",
+  "viewerPageCounter": "{current} / {total}",
+  "@viewerPageCounter": {
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "viewerQuickActionsBanner": "Otwarto zewnętrzny PDF — Szybkie narzędzia:",
+  "viewerDismissBanner": "Zamknij",
+  "vaultGateTitle": "Biometryczny Prywatny Sejf",
+  "vaultGateSubtitle": "Poufne pliki PDF przeniesione do Sejfu są ukryte z Ostatnich i Biblioteki do czasu odblokowania odciskiem palca lub biometrią.",
+  "vaultLockedCountBadge": "{count, plural, =0{0 chronionych plików PDF w Sejfie} =1{1 chroniony plik PDF w Sejfie} few{{count} chronione pliki PDF w Sejfie} many{{count} chronionych plików PDF w Sejfie} other{{count} chronionego pliku PDF w Sejfie}}",
+  "@vaultLockedCountBadge": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "vaultUnlockCta": "Odblokuj Prywatny Sejf",
+  "vaultPhaseReadyNote": "Lokalna ochrona biometryczna aktywna.",
+  "settingsAppearanceSection": "Wygląd i język",
+  "settingsPaperSection": "Domyślny format papieru PDF",
+  "settingsPaperAutoNote": "Dobierany automatycznie według regionu (A4 międzynarodowy, US Letter dla angielskiego) lub wybierz poniżej.",
+  "settingsUseLocaleDefault": "Automatycznie ({paper})",
+  "@settingsUseLocaleDefault": {
+    "placeholders": {
+      "paper": {
+        "type": "String"
+      }
+    }
+  },
+  "toolWorkspaceReadyTitle": "Przestrzeń robocza offline",
+  "toolWorkspaceTargetDocument": "Wybrany PDF: {title}",
+  "@toolWorkspaceTargetDocument": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "toolWorkspaceNoDocument": "Gotowe do lokalnego przetwarzania plików offline.",
+  "scanIntakeCameraTitle": "Inteligentny skan aparatem",
+  "scanIntakeCameraSubtitle": "Automatyczne wykrywanie krawędzi i korekcja światła",
+  "scanIntakeGalleryTitle": "Galeria zdjęć i HEIC",
+  "scanIntakeGallerySubtitle": "Wybierz wiele zdjęć JPG, PNG i HEIC naraz",
+  "scanIntakeFilesTitle": "Przeglądaj pliki obrazów",
+  "scanIntakeFilesSubtitle": "Importuj pliki HEIC, PNG lub JPG z Plików",
+  "filterOriginal": "Oryginał",
+  "filterCrispBw": "Wyraźny cz-b",
+  "filterMagicContrast": "Magiczny kontrast",
+  "filterGrayscale": "Odcienie szarości",
+  "filterApplyToAll": "Zastosuj filtr do wszystkich stron",
+  "cropEditorTitle": "Perspektywa i filtr",
+  "cropResetFullPage": "Cała strona",
+  "cropRotate90": "Obróć o 90°",
+  "cropApplyButton": "Zastosuj",
+  "cropBadgeAdjusted": "Przycięto",
+  "pageMoveLeftTooltip": "Przesuń wcześniej",
+  "pageMoveRightTooltip": "Przesuń później",
+  "pageCropFilterAction": "Przytnij",
+  "addMorePagesButton": "Dodaj strony",
+  "clearAllPagesButton": "Wyczyść wszystko",
+  "marginPresetLabel": "Marginesy",
+  "marginNone": "Brak marginesu",
+  "marginCompact": "Wąski",
+  "marginStandard": "Standardowy",
+  "outputFileNameLabel": "Nazwa pliku PDF",
+  "createPdfCtaPages": "{count, plural, =1{Utwórz PDF (1 strona)} few{Utwórz PDF ({count} strony)} many{Utwórz PDF ({count} stron)} other{Utwórz PDF ({count} strony)}}",
+  "@createPdfCtaPages": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "exportingPdfProgress": "Tworzenie pliku PDF offline…",
+  "freePageLimitBanner": "Plan darmowy: do {limit} stron w pliku PDF (bez znaku wodnego). Odblokuj Pro, aby zyskać brak limitu stron.",
+  "@freePageLimitBanner": {
+    "placeholders": {
+      "limit": {
+        "type": "int"
+      }
+    }
+  },
+  "upgradeToProShort": "Odblokuj Pro",
+  "celebrationHeadline": "PDF gotowy • Bez znaku wodnego",
+  "celebrationStoredLocallyPill": "Zero znaków wodnych • Zapisano lokalnie",
+  "celebrationSharePdfCta": "Udostępnij PDF",
+  "celebrationOpenViewerCta": "Otwórz dokument",
+  "celebrationDoneCta": "Gotowe",
+  "pickerSelectPdfTitle": "Wybierz dokument PDF",
+  "pickerSelectPdfSubtitle": "Wybierz z lokalnej Biblioteki lub przeglądaj pliki urządzenia.",
+  "pickerChooseFromLibrary": "Wybierz z Biblioteki",
+  "pickerBrowseDeviceFiles": "Przeglądaj pliki",
+  "unlockedCopyTitle": "{title} (Odblokowany)",
+  "@unlockedCopyTitle": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "changePdfButton": "Zmień",
+  "compressorScreenTitle": "Kompresuj PDF",
+  "compressorCtaButton": "Kompresuj PDF",
+  "compressingProgressLabel": "Kompresowanie offline…",
+  "compressionComparisonHeadline": "Przed: {before} → Po: {after} (−{percent}%!)",
+  "@compressionComparisonHeadline": {
+    "placeholders": {
+      "before": {
+        "type": "String"
+      },
+      "after": {
+        "type": "String"
+      },
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "portalReadyUnder2MbBadge": "< 2,0 MB • Gotowy do portali",
+  "proBadgeShort": "PRO",
+  "openCelebrationCardButton": "Podsumowanie",
+  "quotaRemainingAdvancedBanner": "Darmowe eksporty dzisiaj: pozostało {remaining} z {total} (bez znaku wodnego)",
+  "@quotaRemainingAdvancedBanner": {
+    "placeholders": {
+      "remaining": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "quotaDailyLimitReachedBanner": "Wykorzystano 2 darmowe eksporty na dziś. Odblokuj Pro, aby kompresować, łączyć i podpisywać bez limitów.",
+  "quotaProPortalTierBanner": "Poziom < 2 MB do portali urzędowych to funkcja Pro. Wybierz Lekką/Maksymalną za darmo lub odblokuj Pro.",
+  "mergeSplitScreenTitle": "Połącz, podziel i uporządkuj",
+  "tabMergePdfs": "Połącz PDF",
+  "tabSplitOrganize": "Podziel i uporządkuj",
+  "mergeAddPdfsButton": "Dodaj PDF",
+  "mergeSummaryPill": "{fileCount, plural, =1{1 plik PDF} few{{fileCount} pliki PDF} many{{fileCount} plików PDF} other{{fileCount} pliku PDF}} • {pageCount, plural, =1{łącznie 1 strona} few{łącznie {pageCount} strony} many{łącznie {pageCount} stron} other{łącznie {pageCount} strony}}",
+  "@mergeSummaryPill": {
+    "placeholders": {
+      "fileCount": {
+        "type": "int"
+      },
+      "pageCount": {
+        "type": "int"
+      }
+    }
+  },
+  "mergeCtaButton": "Połącz pliki PDF",
+  "mergeNeedAtLeastTwoHint": "Dodaj co najmniej 2 pliki PDF, aby zmienić kolejność i je połączyć.",
+  "rangeInputHint": "Zakres stron (np. 1-3, 5)",
+  "rangeSelectAction": "Zaznacz zakres",
+  "rangeExtractKeepAction": "Wyodrębnij zakres",
+  "rangeErrorInvalid": "Wprowadź poprawne numery stron w granicach dokumentu.",
+  "organizeSelectAll": "Zaznacz wszystko",
+  "organizeRotateSelected": "Obróć o 90°",
+  "organizeDeleteSelected": "Usuń zaznaczone",
+  "organizeResetOriginal": "Resetuj",
+  "organizeExportCta": "{count, plural, =1{Eksportuj PDF (1 strona)} few{Eksportuj PDF ({count} strony)} many{Eksportuj PDF ({count} stron)} other{Eksportuj PDF ({count} strony)}}",
+  "@organizeExportCta": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "pdfToImagesScreenTitle": "PDF na obrazy",
+  "formatJpgLabel": "JPG",
+  "formatPngLabel": "PNG",
+  "dpi150Label": "150 DPI (Szybko)",
+  "dpi300Label": "300 DPI (Druk)",
+  "exportAllPagesToggle": "Eksportuj wszystkie strony",
+  "convertToImagesCta": "Konwertuj na obrazy",
+  "exportedImagesSummaryPill": "{count, plural, =1{1 obraz} few{{count} obrazy} many{{count} obrazów} other{{count} obrazu}} • {dpi} DPI {format}",
+  "@exportedImagesSummaryPill": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "dpi": {
+        "type": "int"
+      },
+      "format": {
+        "type": "String"
+      }
+    }
+  },
+  "saveToPhotosCta": "Zapisz w Zdjęciach",
+  "exportZipCta": "Eksportuj .ZIP",
+  "shareImagesCta": "Udostępnij obrazy",
+  "savedToPhotosSuccess": "{count, plural, =1{Zapisano 1 obraz w Zdjęciach} few{Zapisano {count} obrazy w Zdjęciach} many{Zapisano {count} obrazów w Zdjęciach} other{Zapisano {count} obrazu w Zdjęciach}}",
+  "@savedToPhotosSuccess": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "quotaHankoProBanner": "Japońskie pieczęcie elektroniczne Hanko (Maruin, datownik i Kakuin) są częścią Offline Pro. Podpisy odręczne są dostępne w planie darmowym.",
+  "quotaPasswordProBanner": "Lokalne szyfrowanie i odblokowywanie haseł PDF AES jest częścią Offline Pro.",
+  "quotaVaultProBanner": "Biometryczny Prywatny Sejf jest częścią Offline Pro.",
+  "signHankoScreenTitle": "Podpis i pieczęć",
+  "addSignatureButton": "+ Podpis odręczny",
+  "addHankoButton": "+ Pieczęć Hanko",
+  "savedStampsButton": "Zapisane",
+  "noSavedStampsEmpty": "Brak zapisanych podpisów lub pieczęci.",
+  "saveToStampsToggle": "Zapisz do ponownego użycia",
+  "defaultSignatureStampLabel": "Podpis",
+  "signaturePadTitle": "Złóż podpis odręczny",
+  "inkColorBlack": "Czarny",
+  "inkColorNavy": "Granatowy",
+  "inkColorVermilion": "Cynober",
+  "nibWeightFine": "Cienki",
+  "nibWeightMedium": "Średni",
+  "nibWeightBold": "Gruby",
+  "actionUndo": "Cofnij",
+  "actionClear": "Wyczyść",
+  "placeOnDocumentButton": "Umieść na stronie",
+  "pageChipLabel": "Str. {page}",
+  "@pageChipLabel": {
+    "placeholders": {
+      "page": {
+        "type": "int"
+      }
+    }
+  },
+  "pageChipWithStampsLabel": "Str. {page} ({count})",
+  "@pageChipWithStampsLabel": {
+    "placeholders": {
+      "page": {
+        "type": "int"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "hankoGeneratorTitle": "Utwórz pieczęć japońską Hanko",
+  "hankoTextFieldLabel": "Tekst pieczęci (1–4 znaki)",
+  "hankoTopBandLabel": "Górny wiersz (Dział / Stanowisko)",
+  "hankoBottomBandLabel": "Dolny wiersz (Imię / Akceptacja)",
+  "hankoSquareTextLabel": "Tekst pieczęci kwadratowej",
+  "hankoCalendarGregorian": "RRRR.MM.DD",
+  "hankoCalendarReiwa": "Era Reiwa",
+  "hankoPickDateButton": "Zmień datę",
+  "hankoPresetCompleted": "済",
+  "hankoPresetApproved": "承認",
+  "hankoPresetInspected": "検収",
+  "hankoPresetConfidential": "秘",
+  "hankoPresetUrgent": "至急",
+  "stampScaleSmaller": "Pomniejsz −",
+  "stampScaleLarger": "Powiększ +",
+  "stampRotateLeft": "−15°",
+  "stampRotateRight": "+15°",
+  "stampDuplicate": "Duplikuj",
+  "applyAndSavePdfCta": "{count, plural, =1{Zastosuj i zapisz PDF (1 element)} few{Zastosuj i zapisz PDF ({count} elementy)} many{Zastosuj i zapisz PDF ({count} elementów)} other{Zastosuj i zapisz PDF ({count} elementu)}}",
+  "@applyAndSavePdfCta": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "passwordStudioTitle": "Ochrona PDF hasłem",
+  "tabLockPdf": "Zablokuj PDF (AES)",
+  "tabUnlockPdf": "Odblokuj PDF",
+  "openPasswordLabel": "Hasło otwarcia (wymagane)",
+  "confirmOpenPasswordLabel": "Potwierdź hasło otwarcia",
+  "ownerPasswordOptionalLabel": "Hasło uprawnień (opcjonalne)",
+  "currentPdfPasswordLabel": "Aktualne hasło PDF",
+  "offlineAesReminder": "Szyfrowanie AES 100% offline • Hasła nigdy nie są wysyłane ani zapisywane; zachowaj swoje hasło w bezpiecznym miejscu.",
+  "passwordMismatchError": "Hasła nie są identyczne.",
+  "passwordEmptyError": "Wprowadź hasło.",
+  "lockPdfCta": "Zaszyfruj i zapisz PDF",
+  "unlockPdfCta": "Odblokuj i usuń hasło",
+  "vaultUnlockedTitle": "Prywatny Sejf (Otwarty)",
+  "vaultAutoLockNotice": "Blokuje się natychmiast po przejściu w tło",
+  "vaultLockNowTooltip": "Zablokuj teraz",
+  "vaultAddFromLibraryButton": "+ Dodaj PDF do Sejfu",
+  "vaultEmptyUnlocked": "Twój Prywatny Sejf jest pusty. Przenieś tutaj poufne pliki PDF, aby ukryć je z Biblioteki.",
+  "vaultDeviceNotConfiguredError": "Na tym urządzeniu nie skonfigurowano biometrii ani blokady ekranu. Włącz blokadę ekranu w Ustawieniach systemu.",
+  "vaultAuthFailedError": "Uwierzytelnianie anulowane lub nieudane.",
+  "vaultAuthReason": "Uwierzytelnij się, aby otworzyć Prywatny Sejf offline",
+  "onboardingSkipButton": "Pomiń",
+  "onboardingNextButton": "Dalej",
+  "onboardingStartButton": "Uruchom Studio",
+  "onboardingSlide1Title": "Skanowanie i konwersja 100% offline",
+  "onboardingSlide1Body": "Zamieniaj skany z aparatu, zdjęcia i pliki HEIC w wyraźne pliki PDF bez znaku wodnego — wyłącznie na urządzeniu.",
+  "onboardingSlide2Title": "Inteligentna kompresja < 2 MB",
+  "onboardingSlide2Body": "Zmniejszaj duże pliki PDF do portali urzędowych i rekrutacyjnych albo łącz, dziel i obracaj strony w kilka sekund.",
+  "onboardingSlide3Title": "Podpis, pieczęcie i Prywatny Sejf",
+  "onboardingSlide3Body": "Dodawaj odręczne podpisy, szyfrowanie hasłem AES oraz biometryczną ochronę w Prywatnym Sejfie.",
+  "onboardingPaperPrompt": "Domyślny format papieru",
+  "celebrationSaveToDeviceCta": "Zapisz kopię na urządzeniu",
+  "celebrationSavedToDeviceToast": "Kopia pliku PDF została zapisana na urządzeniu.",
+  "celebrationRenameTooltip": "Zmień nazwę PDF",
+  "librarySelectedCountLabel": "{count, plural, =1{Wybrano 1} few{Wybrano {count}} many{Wybrano {count}} other{Wybrano {count}}}",
+  "librarySelectAllTooltip": "Zaznacz wszystko",
+  "libraryClearSelectionTooltip": "Wyczyść zaznaczenie",
+  "batchDeleteConfirmTitle": "{count, plural, =1{Usunąć 1 plik PDF?} few{Usunąć {count} pliki PDF?} many{Usunąć {count} plików PDF?} other{Usunąć {count} pliku PDF?}}",
+  "batchDeleteConfirmBody": "Wybrane pliki PDF zostaną trwale usunięte z Twojej biblioteki offline.",
+  "settingsReplayOnboardingButton": "Pokaż ponownie wprowadzenie",
+  "proSubtitle": "100% offline • Zero chmury • Brak znaku wodnego w wersji Darmowej i Pro",
+  "proActiveBadge": "Pro Aktywne",
+  "proActiveSubtitle": "Wszystkie narzędzia PDF offline, pieczęcie, szyfrowanie AES, Sejf i tryb bez reklam są odblokowane.",
+  "proSettingsUpgradeSubtitle": "Bez limitu stron, kompresja < 2 MB do portali, pieczęcie, szyfr AES, Sejf i 0 reklam.",
+  "proBenefitUnlimitedPages": "Bez limitu stron i dziennych eksportów PDF",
+  "proBenefitPortalCompression": "Inteligentna kompresja < 2 MB do urzędów i rekrutacji",
+  "proBenefitHankoSuite": "Pakiet 3 pieczęci Hanko (Okrągła, Datownik, Kwadratowa)",
+  "proBenefitAesPassword": "Szyfrowanie i zdejmowanie hasła PDF AES offline",
+  "proBenefitPrivateVault": "Prywatny Sejf PDF chroniony biometrią",
+  "proBenefitAdFree": "Studio w 100% wolne od reklam",
+  "proBestValueBadge": "Najkorzystniej",
+  "proYearlySubtitle": "Rozliczane rocznie • Oszczędzasz 58%",
+  "proLifetimeSubtitle": "Zakup jednorazowy na zawsze • Bez opłat cyklicznych",
+  "proMonthlySubtitle": "Elastyczny plan miesięczny • Anuluj w dowolnej chwili",
+  "proPeriodPerMonth": "{price} / mies.",
+  "proPeriodPerYear": "{price} / rok",
+  "proContinueWithPlanCta": "Kontynuuj — {price}",
+  "proProcessingLabel": "Przetwarzanie…",
+  "proPurchaseRestoredToast": "Przywrócono zakupy Pro.",
+  "proNoPurchasesFoundToast": "Nie znaleziono wcześniejszych zakupów Pro na tym koncie.",
+  "proPurchaseErrorToast": "Nie udało się ukończyć zakupu. Spróbuj ponownie.",
+  "proApple312ComplianceNotice": "Subskrypcje odnawiają się automatycznie, o ile nie zostaną anulowane co najmniej 24 godziny przed końcem bieżącego okresu. Opłata za odnowienie jest pobierana w ciągu 24 godzin przed końcem okresu. Subskrypcją można zarządzać i anulować ją w ustawieniach konta sklepu. Plan Dożywotni to zakup jednorazowy bez odnowień.",
+  "privacyPolicyTitle": "Polityka prywatności",
+  "termsOfUseTitle": "Warunki korzystania"
+}

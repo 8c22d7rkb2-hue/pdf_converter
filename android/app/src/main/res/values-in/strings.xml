@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Konverter PDF</string>
+    <string name="widget_compact_2x2_name">Pindai PDF Cepat (2×2)</string>
+    <string name="widget_compact_2x2_description">Pintasan offline ke Pindai Kamera dan Foto ke PDF.</string>
+    <string name="widget_studio_4x2_name">Studio PDF Offline (4×2)</string>
+    <string name="widget_studio_4x2_description">Akses cepat Pindai, Foto ke PDF, Kompres, dan PDF terakhir.</string>
+    <string name="widget_action_scan">Pindai</string>
+    <string name="widget_action_photo_to_pdf">Foto PDF</string>
+    <string name="widget_action_compress">Kompres</string>
+    <string name="widget_action_last_pdf_label">PDF Terakhir:</string>
+    <string name="widget_action_last_pdf_empty">Buka Pustaka</string>
+    <string name="widget_preview_showcase_pdf_title">Tagihan_2026_A4.pdf</string>
+</resources>

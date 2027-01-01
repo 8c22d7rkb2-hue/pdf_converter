@@ -1,0 +1,479 @@
+{
+  "@@locale": "ja",
+  "appTitle": "PDF変換・圧縮・電子印鑑",
+  "studioSubtitle": "完全オフラインの高精度PDFスタジオ",
+  "offlinePrivacyBadge": "完全オフライン • クラウド送信ゼロ",
+  "navStudio": "スタジオ",
+  "navLibrary": "ライブラリ",
+  "navVault": "金庫",
+  "navSettings": "設定",
+  "sectionCoreTools": "PDFツール",
+  "sectionSecurityAndVault": "セキュリティ・印鑑",
+  "toolPhotoToPdfTitle": "写真PDF変換",
+  "toolPhotoToPdfSubtitle": "HEIC・JPG・PNGを一括PDF化",
+  "toolCameraScanTitle": "書類スキャン",
+  "toolCameraScanSubtitle": "自動台形補正・くっきり白黒",
+  "toolCompressPdfTitle": "PDF圧縮",
+  "toolCompressPdfSubtitle": "Web提出向けに2MB以下へ軽量化",
+  "toolMergeSplitTitle": "PDF結合・分割",
+  "toolMergeSplitSubtitle": "複数結合・ページ抽出・回転整理",
+  "toolPdfToImageTitle": "PDFを画像へ",
+  "toolPdfToImageSubtitle": "150/300 DPIの高画質JPG・PNG出力",
+  "toolHankoSignTitle": "電子印鑑・署名",
+  "toolHankoSignSubtitle": "丸印・日付印・角印と手書き署名",
+  "toolPasswordLockTitle": "パスワード保護",
+  "toolPasswordLockSubtitle": "AES暗号化ロック・解除",
+  "toolPrivateVaultTitle": "プライベート金庫",
+  "toolPrivateVaultSubtitle": "生体認証で守るローカル保管庫",
+  "paperA4": "A4",
+  "paperUsLetter": "USレター",
+  "paperFitImage": "画像サイズに合わせる",
+  "defaultPaperBadge": "標準用紙: {paper}",
+  "@defaultPaperBadge": {
+    "placeholders": {
+      "paper": {
+        "type": "String"
+      }
+    }
+  },
+  "compressionLightTitle": "高画質 (~200 DPI)",
+  "compressionLightSubtitle": "印刷に適した鮮明さを維持して軽量化",
+  "compressionBalancedTitle": "標準・Web提出用 (2MB以下)",
+  "compressionBalancedSubtitle": "就職・行政・各種申請ポータルへの提出に最適",
+  "compressionMaxTitle": "最大圧縮 (~96 DPI)",
+  "compressionMaxSubtitle": "チャット・メール送信用に最小サイズ化",
+  "compressionBeforeLabel": "圧縮前",
+  "compressionAfterLabel": "圧縮後",
+  "compressionSavedPercent": "{percent}% 削減",
+  "@compressionSavedPercent": {
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "compressionSummaryTemplate": "{before} → {after}（{percent}% 削減）",
+  "@compressionSummaryTemplate": {
+    "placeholders": {
+      "before": {
+        "type": "String"
+      },
+      "after": {
+        "type": "String"
+      },
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "hankoStyleMaruin": "丸印",
+  "hankoStyleHizukein": "日付印",
+  "hankoStyleKakuin": "角印",
+  "hankoLegalNotice": "※本機能で作成される印影は日常業務向けの視覚的な電子印鑑であり、電子署名法に基づく認証局発行の電子証明書ではありません。",
+  "proTitle": "オフラインProにアップグレード",
+  "proZeroWatermarkBadge": "無料プランでも透かし（ウォーターマーク）一切なし",
+  "proPlanMonthlyTitle": "月額プラン",
+  "proPlanYearlyTitle": "年額プラン",
+  "proPlanLifetimeTitle": "永久ライセンス",
+  "proPlanLifetimeLabel": "買い切り",
+  "restorePurchases": "購入を復元",
+  "settingsLegalSectionTitle": "アプリ情報・法的表記",
+  "settingsPublisherLabel": "提供元",
+  "settingsSupportEmailLabel": "サポート",
+  "settingsOfflineGuarantee": "PDF変換・圧縮・電子印鑑のすべての処理は端末内のみで完結し、外部サーバーへ送信されません。",
+  "themeLightLabel": "ライト",
+  "themeDarkLabel": "ダーク",
+  "themeSystemLabel": "自動",
+  "languageSelectorLabel": "言語",
+  "foundationReadyBanner": "オフラインPDFネイティブ基盤 準備完了",
+  "importPdfButton": "PDFを追加",
+  "recentDocumentsTitle": "最近の書類",
+  "viewAllLibraryButton": "すべて表示",
+  "emptyRecentTitle": "まだPDF書類がありません",
+  "emptyRecentSubtitle": "上のツールから書類スキャン・写真PDF変換を始めるか、端末内のPDFを読み込んでください。",
+  "pageCountLabel": "{count}ページ",
+  "@pageCountLabel": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "encryptedBadgeLabel": "保護済",
+  "librarySearchHint": "タイトルでPDFを検索…",
+  "filterAllLabel": "すべて",
+  "filterFavoritesLabel": "お気に入り",
+  "newFolderButton": "+ 新規フォルダ",
+  "newFolderDialogTitle": "新規フォルダを作成",
+  "renameFolderDialogTitle": "フォルダ名を変更",
+  "deleteFolderDialogTitle": "フォルダを削除しますか？",
+  "deleteFolderDialogBody": "フォルダ内のPDFは削除されず、ライブラリにそのまま残ります。",
+  "folderNameHint": "フォルダ名",
+  "noFolderUnassigned": "フォルダなし（未分類）",
+  "sortRecentLabel": "最近使った順",
+  "sortNameAscLabel": "名前順",
+  "sortSizeDescLabel": "サイズ順",
+  "emptyLibraryFilteredTitle": "一致するPDFが見つかりません",
+  "sourceImported": "取込済",
+  "sourceCameraScan": "スキャン",
+  "sourcePhotoToPdf": "写真PDF",
+  "sourceCompressed": "圧縮済",
+  "sourceMerged": "結合済",
+  "sourceOrganized": "整理済",
+  "sourceSignedHanko": "署名・印鑑",
+  "sourcePasswordLocked": "AES保護",
+  "sourcePasswordUnlocked": "解除済",
+  "actionOpen": "開く",
+  "actionShare": "共有",
+  "actionRename": "名前を変更",
+  "actionMoveToFolder": "フォルダへ移動",
+  "actionMoveToVault": "金庫へ移動",
+  "actionRemoveFromVault": "ライブラリへ戻す",
+  "actionDelete": "削除",
+  "actionCancel": "キャンセル",
+  "actionSave": "保存",
+  "actionCreate": "作成",
+  "renameDocumentDialogTitle": "PDFの名前を変更",
+  "deleteDocumentDialogTitle": "このPDFを完全に削除しますか？",
+  "deleteDocumentDialogBody": "アプリ内ストレージからこのPDFファイルを削除します。",
+  "movedToVaultNotice": "プライベート金庫へ移動しました",
+  "viewerEncryptedTitle": "パスワード保護されたPDF",
+  "viewerEncryptedSubtitle": "閲覧パスワードを入力してください。パスワードは保存されず、端末メモリ内でのみ照合されます。",
+  "viewerPasswordHint": "パスワードを入力",
+  "viewerUnlockButton": "ロック解除して表示",
+  "viewerInvalidPasswordError": "パスワードが正しくありません。もう一度お試しください。",
+  "viewerPageCounter": "{current} / {total}",
+  "@viewerPageCounter": {
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "viewerQuickActionsBanner": "外部PDFを開きました — クイック操作:",
+  "viewerDismissBanner": "閉じる",
+  "vaultGateTitle": "生体認証プライベート金庫",
+  "vaultGateSubtitle": "金庫に移動した機密PDFは「最近の書類」や「ライブラリ」から完全に非表示となり、生体認証でのみアクセスできます。",
+  "vaultLockedCountBadge": "保護中の機密PDF: {count}件",
+  "@vaultLockedCountBadge": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "vaultUnlockCta": "生体認証で金庫を開く",
+  "vaultPhaseReadyNote": "端末内の生体認証保護シールドが有効です。",
+  "settingsAppearanceSection": "外観と言語",
+  "settingsPaperSection": "標準の用紙サイズ",
+  "settingsPaperAutoNote": "地域に応じた標準サイズ（A4 / USレター）を自動選択するか、以下から固定できます。",
+  "settingsUseLocaleDefault": "自動 ({paper})",
+  "@settingsUseLocaleDefault": {
+    "placeholders": {
+      "paper": {
+        "type": "String"
+      }
+    }
+  },
+  "toolWorkspaceReadyTitle": "オフライン作業スタジオ",
+  "toolWorkspaceTargetDocument": "選択中のPDF: {title}",
+  "@toolWorkspaceTargetDocument": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "toolWorkspaceNoDocument": "端末内のファイルをオフラインで安全に処理します。",
+  "scanIntakeCameraTitle": "書類カメラスキャン",
+  "scanIntakeCameraSubtitle": "自動フチ検出・台形補正で書類を鮮明に撮影",
+  "scanIntakeGalleryTitle": "写真・HEICアルバム",
+  "scanIntakeGallerySubtitle": "複数の写真・HEIC画像を一括で選択",
+  "scanIntakeFilesTitle": "画像ファイルを選択",
+  "scanIntakeFilesSubtitle": "ファイルアプリからHEIC・PNG・JPGを追加",
+  "filterOriginal": "オリジナル",
+  "filterCrispBw": "くっきり白黒",
+  "filterMagicContrast": "マジック補正",
+  "filterGrayscale": "グレースケール",
+  "filterApplyToAll": "すべてのページに適用",
+  "cropEditorTitle": "4点台形補正・フィルター",
+  "cropResetFullPage": "全体に戻す",
+  "cropRotate90": "90°回転",
+  "cropApplyButton": "適用",
+  "cropBadgeAdjusted": "補正済",
+  "pageMoveLeftTooltip": "前へ移動",
+  "pageMoveRightTooltip": "後ろへ移動",
+  "pageCropFilterAction": "補正",
+  "addMorePagesButton": "ページ追加",
+  "clearAllPagesButton": "すべて消去",
+  "marginPresetLabel": "余白",
+  "marginNone": "余白なし",
+  "marginCompact": "コンパクト",
+  "marginStandard": "標準",
+  "outputFileNameLabel": "出力ファイル名",
+  "createPdfCtaPages": "PDFを作成 ({count}ページ)",
+  "@createPdfCtaPages": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "exportingPdfProgress": "オフラインでPDFを生成中…",
+  "freePageLimitBanner": "無料プランは1ファイル最大{limit}ページまで（透かし一切なし）。Proプランで無制限に作成できます。",
+  "@freePageLimitBanner": {
+    "placeholders": {
+      "limit": {
+        "type": "int"
+      }
+    }
+  },
+  "upgradeToProShort": "Proを見る",
+  "celebrationHeadline": "PDF作成完了 • 透かしなし",
+  "celebrationStoredLocallyPill": "透かしゼロ • 端末内に安全保存",
+  "celebrationSharePdfCta": "PDFを共有",
+  "celebrationOpenViewerCta": "ビューアで開く",
+  "celebrationDoneCta": "完了",
+  "pickerSelectPdfTitle": "対象のPDFを選択",
+  "pickerSelectPdfSubtitle": "アプリ内ライブラリまたは端末のファイルから選択してください。",
+  "pickerChooseFromLibrary": "ライブラリから選択",
+  "pickerBrowseDeviceFiles": "ファイルを参照",
+  "unlockedCopyTitle": "{title} (ロック解除済)",
+  "@unlockedCopyTitle": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "changePdfButton": "変更",
+  "compressorScreenTitle": "PDF圧縮スタジオ",
+  "compressorCtaButton": "PDFを圧縮する",
+  "compressingProgressLabel": "オフライン圧縮中…",
+  "compressionComparisonHeadline": "圧縮前: {before} → 圧縮後: {after}（{percent}% 削減！）",
+  "@compressionComparisonHeadline": {
+    "placeholders": {
+      "before": {
+        "type": "String"
+      },
+      "after": {
+        "type": "String"
+      },
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "portalReadyUnder2MbBadge": "2.0MB以下・Web提出対応",
+  "proBadgeShort": "PRO",
+  "openCelebrationCardButton": "結果サマリー",
+  "quotaRemainingAdvancedBanner": "本日の無料ツール出力残り: {remaining}/{total}回（透かしゼロ）",
+  "@quotaRemainingAdvancedBanner": {
+    "placeholders": {
+      "remaining": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "quotaDailyLimitReachedBanner": "本日の無料ツール出力（2回）を使い切りました。Proプランへのアップグレードで無制限に利用できます。",
+  "quotaProPortalTierBanner": "「標準・Web提出用 (2MB以下)」はPro限定機能です。高画質/最大圧縮を選ぶか、Proプランへアップグレードしてください。",
+  "mergeSplitScreenTitle": "PDF結合・分割・回転",
+  "tabMergePdfs": "複数PDFを結合",
+  "tabSplitOrganize": "分割・ページ整理",
+  "mergeAddPdfsButton": "PDFを追加",
+  "mergeSummaryPill": "{fileCount}件のPDF • 合計{pageCount}ページ",
+  "@mergeSummaryPill": {
+    "placeholders": {
+      "fileCount": {
+        "type": "int"
+      },
+      "pageCount": {
+        "type": "int"
+      }
+    }
+  },
+  "mergeCtaButton": "PDFを結合して出力",
+  "mergeNeedAtLeastTwoHint": "2つ以上のPDFを追加して順番を並べ替え・結合します。",
+  "rangeInputHint": "ページ範囲 (例: 1-3、5)",
+  "rangeSelectAction": "範囲を選択",
+  "rangeExtractKeepAction": "範囲のみ抽出",
+  "rangeErrorInvalid": "有効なページ番号または範囲を入力してください。",
+  "organizeSelectAll": "全選択",
+  "organizeRotateSelected": "選択を90°回転",
+  "organizeDeleteSelected": "選択を削除",
+  "organizeResetOriginal": "リセット",
+  "organizeExportCta": "PDFを出力 ({count}ページ)",
+  "@organizeExportCta": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "pdfToImagesScreenTitle": "PDFを画像へ変換",
+  "formatJpgLabel": "JPG",
+  "formatPngLabel": "PNG",
+  "dpi150Label": "150 DPI (標準)",
+  "dpi300Label": "300 DPI (高精細)",
+  "exportAllPagesToggle": "すべてのページを出力",
+  "convertToImagesCta": "画像に変換する",
+  "exportedImagesSummaryPill": "{count}枚の画像 • {dpi} DPI {format}",
+  "@exportedImagesSummaryPill": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "dpi": {
+        "type": "int"
+      },
+      "format": {
+        "type": "String"
+      }
+    }
+  },
+  "saveToPhotosCta": "写真に保存",
+  "exportZipCta": "ZIPで出力",
+  "shareImagesCta": "画像を共有",
+  "savedToPhotosSuccess": "写真アプリに{count}枚の画像を保存しました",
+  "@savedToPhotosSuccess": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "quotaHankoProBanner": "電子印鑑（丸印・日付印・角印）の押印出力はオフラインPro機能です。手書き署名は無料プランでもご利用いただけます。",
+  "quotaPasswordProBanner": "オフラインAES PDFパスワード保護・解除はProプラン限定機能です。",
+  "quotaVaultProBanner": "生体認証プライベート金庫はProプラン限定機能です。",
+  "signHankoScreenTitle": "電子印鑑・手書き署名",
+  "addSignatureButton": "+ 手書き署名",
+  "addHankoButton": "+ 電子印鑑を作成",
+  "savedStampsButton": "保存済み印鑑・署名",
+  "noSavedStampsEmpty": "保存された署名や電子印鑑はまだありません。",
+  "saveToStampsToggle": "次回使えるように保存する",
+  "defaultSignatureStampLabel": "手書き署名",
+  "signaturePadTitle": "手書き署名を作成",
+  "inkColorBlack": "墨黒",
+  "inkColorNavy": "濃紺",
+  "inkColorVermilion": "朱色",
+  "nibWeightFine": "細字",
+  "nibWeightMedium": "中字",
+  "nibWeightBold": "太字",
+  "actionUndo": "元に戻す",
+  "actionClear": "クリア",
+  "placeOnDocumentButton": "ページに配置する",
+  "pageChipLabel": "P{page}",
+  "@pageChipLabel": {
+    "placeholders": {
+      "page": {
+        "type": "int"
+      }
+    }
+  },
+  "pageChipWithStampsLabel": "P{page} ({count})",
+  "@pageChipWithStampsLabel": {
+    "placeholders": {
+      "page": {
+        "type": "int"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "hankoGeneratorTitle": "電子印鑑を作成",
+  "hankoTextFieldLabel": "印面テキスト (1〜4文字)",
+  "hankoTopBandLabel": "上段 (部署・役職など)",
+  "hankoBottomBandLabel": "下段 (氏名・承認など)",
+  "hankoSquareTextLabel": "角印テキスト",
+  "hankoCalendarGregorian": "西暦 (YYYY.MM.DD)",
+  "hankoCalendarReiwa": "和暦 (令和)",
+  "hankoPickDateButton": "日付変更",
+  "hankoPresetCompleted": "済",
+  "hankoPresetApproved": "承認",
+  "hankoPresetInspected": "検収",
+  "hankoPresetConfidential": "秘",
+  "hankoPresetUrgent": "至急",
+  "stampScaleSmaller": "縮小 −",
+  "stampScaleLarger": "拡大 +",
+  "stampRotateLeft": "左15°",
+  "stampRotateRight": "右15°",
+  "stampDuplicate": "複製",
+  "applyAndSavePdfCta": "PDFに反映して保存 ({count}件)",
+  "@applyAndSavePdfCta": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "passwordStudioTitle": "PDFパスワード保護",
+  "tabLockPdf": "暗号化ロック",
+  "tabUnlockPdf": "パスワード解除",
+  "openPasswordLabel": "閲覧パスワード (必須)",
+  "confirmOpenPasswordLabel": "閲覧パスワード (確認)",
+  "ownerPasswordOptionalLabel": "権限パスワード (任意)",
+  "currentPdfPasswordLabel": "現在のPDFパスワード",
+  "offlineAesReminder": "完全オフラインAES暗号化 • パスワードは外部送信も端末保存もされません。忘れないよう大切に保管してください。",
+  "passwordMismatchError": "確認用パスワードが一致しません。",
+  "passwordEmptyError": "パスワードを入力してください。",
+  "lockPdfCta": "暗号化して保存",
+  "unlockPdfCta": "ロック解除して保存",
+  "vaultUnlockedTitle": "プライベート金庫 (ロック解除中)",
+  "vaultAutoLockNotice": "バックグラウンド移行時に自動ロックされます",
+  "vaultLockNowTooltip": "今すぐロック",
+  "vaultAddFromLibraryButton": "+ 金庫にPDFを追加",
+  "vaultEmptyUnlocked": "プライベート金庫は空です。機密PDFをここへ移動するとライブラリから非表示になります。",
+  "vaultDeviceNotConfiguredError": "端末に生体認証または画面ロックが設定されていません。OSの設定から有効にしてください。",
+  "vaultAuthFailedError": "生体認証がキャンセルまたは失敗しました。",
+  "vaultAuthReason": "プライベート金庫を開くため認証してください",
+  "onboardingSkipButton": "スキップ",
+  "onboardingNextButton": "次へ",
+  "onboardingStartButton": "スタジオを始める",
+  "onboardingSlide1Title": "完全オフラインでスキャン＆PDF変換",
+  "onboardingSlide1Body": "書類スキャン・写真・HEIC画像を端末内だけで鮮明なPDFへ変換。透かしなし・クラウド送信ゼロ。",
+  "onboardingSlide2Title": "2MB以下の提出用スマートPDF圧縮",
+  "onboardingSlide2Body": "就活・行政ポータル向けに高画質のまま軽量化。複数PDFの結合・分割・ページ回転も数秒で完了します。",
+  "onboardingSlide3Title": "手書き署名・電子印鑑・秘密金庫",
+  "onboardingSlide3Body": "滑らかな署名や朱色の電子印鑑（丸印・日付印・角印）、AES暗号化、生体認証金庫で重要書類を保護します。",
+  "onboardingPaperPrompt": "既定の用紙サイズ",
+  "celebrationSaveToDeviceCta": "端末（ファイル）に保存",
+  "celebrationSavedToDeviceToast": "PDFのコピーを端末に保存しました。",
+  "celebrationRenameTooltip": "ファイル名を変更",
+  "librarySelectedCountLabel": "{count}件を選択中",
+  "librarySelectAllTooltip": "すべて選択",
+  "libraryClearSelectionTooltip": "選択を解除",
+  "batchDeleteConfirmTitle": "選択した{count}件のPDFを削除しますか？",
+  "batchDeleteConfirmBody": "選択したPDFファイルはオフラインライブラリから完全に削除されます。",
+  "settingsReplayOnboardingButton": "ウェルカムガイドを再表示",
+  "proSubtitle": "完全オフライン • クラウド送信ゼロ • 無料版もProも透かし一切なし",
+  "proActiveBadge": "Pro 有効",
+  "proActiveSubtitle": "無制限ページ変換、2MB以下圧縮、電子印鑑、AES暗号化、秘密金庫、広告非表示がすべて有効です。",
+  "proSettingsUpgradeSubtitle": "ページ無制限・2MB以下圧縮・電子印鑑3種・AES暗号化・生体認証金庫・広告ゼロを解放。",
+  "proBenefitUnlimitedPages": "ページ数＆1日の高度PDFツール書き出しが無制限",
+  "proBenefitPortalCompression": "就活・行政ポータル向け 2MB以下スマート圧縮",
+  "proBenefitHankoSuite": "本格3種の電子印鑑（丸印・令和対応日付印・角印）",
+  "proBenefitAesPassword": "完全オフライン AES PDFパスワード保護・解除",
+  "proBenefitPrivateVault": "顔・指紋などの生体認証で守るプライベート金庫",
+  "proBenefitAdFree": "広告ゼロの快適なドキュメントスタジオ",
+  "proBestValueBadge": "一番人気",
+  "proYearlySubtitle": "年額プラン • 月額比58%お得",
+  "proLifetimeSubtitle": "買い切り • 一度のお支払いで永続利用（追加課金なし）",
+  "proMonthlySubtitle": "いつでも解約できる柔軟な月額プラン",
+  "proPeriodPerMonth": "{price} / 月",
+  "proPeriodPerYear": "{price} / 年",
+  "proContinueWithPlanCta": "続ける — {price}",
+  "proProcessingLabel": "処理中…",
+  "proPurchaseRestoredToast": "Proの購入情報を復元しました。",
+  "proNoPurchasesFoundToast": "このアカウントに復元可能な購入履歴が見つかりませんでした。",
+  "proPurchaseErrorToast": "購入処理を完了できませんでした。もう一度お試しください。",
+  "proApple312ComplianceNotice": "定期購読（月額・年額）は現在の期間終了の24時間前までに解約しない限り自動更新され、期間終了前24時間以内に課金されます。購入後の管理・解約はストアのアカウント設定からいつでも行えます。「買い切り（ライフタイム）」は自動更新のない1回限りのお支払いです。",
+  "privacyPolicyTitle": "プライバシーポリシー",
+  "termsOfUseTitle": "利用規約"
+}

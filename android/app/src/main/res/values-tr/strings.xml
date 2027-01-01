@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PDF Dönüştürücü</string>
+    <string name="widget_compact_2x2_name">Hızlı PDF Tarama (2×2)</string>
+    <string name="widget_compact_2x2_description">Kamera Tarayıcı ve Fotoğraftan PDF’e tek dokunuşla çevrimdışı erişim.</string>
+    <string name="widget_studio_4x2_name">Çevrimdışı PDF Stüdyosu (4×2)</string>
+    <string name="widget_studio_4x2_description">Tara, Foto PDF, Sıkıştır ve son PDF belgenize hızlı erişim.</string>
+    <string name="widget_action_scan">Tara</string>
+    <string name="widget_action_photo_to_pdf">Foto PDF</string>
+    <string name="widget_action_compress">Sıkıştır</string>
+    <string name="widget_action_last_pdf_label">Son PDF:</string>
+    <string name="widget_action_last_pdf_empty">Kitaplığı Aç</string>
+    <string name="widget_preview_showcase_pdf_title">Fatura_2026_A4.pdf</string>
+</resources>

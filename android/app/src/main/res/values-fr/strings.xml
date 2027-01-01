@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Convertisseur PDF</string>
+    <string name="widget_compact_2x2_name">Scan PDF rapide (2×2)</string>
+    <string name="widget_compact_2x2_description">Raccourci hors ligne vers Scanner caméra et Photo en PDF.</string>
+    <string name="widget_studio_4x2_name">Studio PDF hors ligne (4×2)</string>
+    <string name="widget_studio_4x2_description">Accès rapide à Scanner, Photo en PDF, Compresser et votre dernier PDF.</string>
+    <string name="widget_action_scan">Scanner</string>
+    <string name="widget_action_photo_to_pdf">Photo PDF</string>
+    <string name="widget_action_compress">Compresser</string>
+    <string name="widget_action_last_pdf_label">Dernier PDF :</string>
+    <string name="widget_action_last_pdf_empty">Ouvrir la Bibliothèque</string>
+    <string name="widget_preview_showcase_pdf_title">Facture_2026_A4.pdf</string>
+</resources>

@@ -1,0 +1,71 @@
+name: pdf_converter
+description: "100% offline PDF Converter, Camera Scanner, Smart Compressor, Merger & Hanko Signer."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.14.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  material_ui: ^1.1.0
+  cupertino_icons: ^1.0.8
+  intl: any
+  flutter_riverpod: ^2.6.1
+  sqflite: ^2.4.1
+  path_provider: ^2.1.5
+  path: ^1.9.0
+  shared_preferences: ^2.3.5
+  image_picker: ^1.1.2
+  file_picker: ^8.1.7
+  share_plus: ^10.1.4
+  archive: ^4.0.2
+  local_auth: ^2.3.0
+  google_mobile_ads: ^9.3.0
+  app_tracking_transparency: ^2.0.6
+  url_launcher: ^6.3.1
+  in_app_purchase: ^3.2.0
+  in_app_review: ^2.0.10
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  sqflite_common_ffi: ^2.3.4+4
+
+flutter:
+  generate: true
+  uses-material-design: true
+  assets:
+    - assets/images/app_logo.png
+    - assets/fonts/IBMPlexSansArabic-OFL.txt
+    - assets/fonts/PlusJakartaSans-OFL.txt
+    - assets/fonts/NotoSerifJP-OFL.txt
+  fonts:
+    - family: PlusJakartaSans
+      fonts:
+        - asset: assets/fonts/PlusJakartaSans-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/PlusJakartaSans-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/PlusJakartaSans-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/PlusJakartaSans-Bold.ttf
+          weight: 700
+    - family: IBMPlexSansArabic
+      fonts:
+        - asset: assets/fonts/IBMPlexSansArabic-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/IBMPlexSansArabic-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/IBMPlexSansArabic-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/IBMPlexSansArabic-Bold.ttf
+          weight: 700
+    - family: KanjiSealSerif
+      fonts:
+        - asset: assets/fonts/NotoSerifJP-Bold.ttf
+          weight: 700

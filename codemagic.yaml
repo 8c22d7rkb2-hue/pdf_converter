@@ -1,0 +1,228 @@
+# Codemagic CI/CD Configuration — PDF Converter & Signer
+# Bundle ID: com.scanbinder.pdfconverter
+
+workflows:
+  ios-app-store-release:
+    name: PDF Converter • iOS App Store & TestFlight Release
+    instance_type: mac_mini_m2
+    max_build_duration: 60
+    integrations:
+      app_store_connect: codemagic
+    environment:
+      ios_signing:
+        distribution_type: app_store
+        bundle_identifier: com.scanbinder.pdfconverter
+      vars:
+        BUNDLE_ID: "com.scanbinder.pdfconverter"
+        XCODE_PROJECT: "ios/Runner.xcodeproj"
+        XCODE_SCHEME: "Runner"
+      flutter: stable
+      xcode: latest
+      cocoapods: default
+    scripts:
+      - name: Verify Flutter & Xcode toolchain + enable SwiftPM
+        script: |
+          set -e
+          flutter --version
+          xcodebuild -version
+          flutter config --enable-swift-package-manager
+
+      - name: Fetch Flutter packages & generate localizations
+        script: |
+          set -e
+          flutter pub get
+          if [ -f "l10n.yaml" ]; then
+            flutter gen-l10n
+          fi
+
+      - name: Run static analysis & automated tests
+        script: |
+          set -e
+          dart analyze
+          flutter analyze
+          flutter test
+
+      - name: Prepare iOS build config & install CocoaPods if Podfile exists (SwiftPM hybrid fallback)
+        script: |
+          set -e
+          flutter build ios --config-only --release --no-codesign
+          if [ -f "ios/Podfile" ]; then
+            find . -name "Podfile" -execdir pod install \;
+          else
+            echo "Using pure Swift Package Manager (SwiftPM) — no Podfile required."
+          fi
+
+      - name: Apply App Store provisioning profiles to Xcode project
+        script: |
+          set -e
+          xcode-project use-profiles
+
+      - name: Build signed Release IPA for App Store Connect & TestFlight
+        script: |
+          set -e
+          PUBSPEC_VERSION=$(grep '^version:' pubspec.yaml | tr -d '\r' | awk '{print $2}')
+          BUILD_NAME=$(echo "$PUBSPEC_VERSION" | cut -d'+' -f1)
+          PUBSPEC_BUILD_NUM=$(echo "$PUBSPEC_VERSION" | cut -d'+' -f2)
+          CI_BUILD_NUM=${PROJECT_BUILD_NUMBER:-1}
+          if [ "$CI_BUILD_NUM" -gt "$PUBSPEC_BUILD_NUM" ]; then
+            FINAL_BUILD_NUM="$CI_BUILD_NUM"
+          else
+            FINAL_BUILD_NUM="$PUBSPEC_BUILD_NUM"
+          fi
+
+          DART_DEFINES=""
+          if [ -n "$IOS_APP_STORE_ID" ]; then
+            DART_DEFINES="--dart-define=IOS_APP_STORE_ID=$IOS_APP_STORE_ID"
+          fi
+
+          echo "Building IPA v${BUILD_NAME} (${FINAL_BUILD_NUM})..."
+          flutter build ipa --release \
+            --build-name="$BUILD_NAME" \
+            --build-number="$FINAL_BUILD_NUM" \
+            $DART_DEFINES \
+            --dart-define=ADMOB_IOS_APP_OPEN_ID="${ADMOB_IOS_APP_OPEN_ID:-ca-app-pub-7700041399481940/9377747120}" \
+            --dart-define=ADMOB_IOS_INTERSTITIAL_ID="${ADMOB_IOS_INTERSTITIAL_ID:-ca-app-pub-7700041399481940/6807424107}" \
+            --export-options-plist=/Users/builder/export_options.plist
+
+    artifacts:
+      - build/ios/ipa/*.ipa
+      - /tmp/xcodebuild_logs/*.log
+      - $HOME/Library/Developer/Xcode/DerivedData/**/Build/**/*.dSYM
+      - flutter_drive.log
+
+    publishing:
+      app_store_connect:
+        auth: integration
+        submit_to_testflight: true
+        submit_to_app_store: false
+
+  ios-verify-no-codesign:
+    name: PDF Converter • iOS Compile Verification (No Codesign)
+    instance_type: mac_mini_m2
+    max_build_duration: 45
+    environment:
+      flutter: stable
+      xcode: latest
+      cocoapods: default
+    scripts:
+      - name: Configure SwiftPM & fetch packages
+        script: |
+          set -e
+          flutter config --enable-swift-package-manager
+          flutter pub get
+          if [ -f "l10n.yaml" ]; then
+            flutter gen-l10n
+          fi
+
+      - name: Run static analysis & automated unit/widget tests
+        script: |
+          set -e
+          dart analyze
+          flutter analyze
+          flutter test
+
+      - name: Prepare iOS config & install CocoaPods if Podfile exists
+        script: |
+          set -e
+          flutter build ios --config-only --release --no-codesign
+          if [ -f "ios/Podfile" ]; then
+            find . -name "Podfile" -execdir pod install \;
+          fi
+
+      - name: Compile Release iOS Runner.app (--no-codesign)
+        script: |
+          set -e
+          flutter build ios --release --no-codesign
+
+    artifacts:
+      - build/ios/iphoneos/*.app
+      - /tmp/xcodebuild_logs/*.log
+
+  ios-production-ipa:
+    name: iOS Production Release IPA (com.scanbinder.pdfconverter)
+    instance_type: mac_mini_m2
+    max_build_duration: 60
+    integrations:
+      app_store_connect: codemagic
+    environment:
+      ios_signing:
+        distribution_type: app_store
+        bundle_identifier: com.scanbinder.pdfconverter
+      vars:
+        BUNDLE_ID: "com.scanbinder.pdfconverter"
+        XCODE_PROJECT: "ios/Runner.xcodeproj"
+        XCODE_SCHEME: "Runner"
+      flutter: stable
+      xcode: latest
+      cocoapods: default
+    scripts:
+      - name: Pre-build Flutter quality gates (l10n, analyze, test)
+        script: |
+          set -e
+          flutter config --enable-swift-package-manager
+          flutter pub get
+          flutter gen-l10n
+          dart analyze
+          flutter test
+      - name: Prepare iOS config, CocoaPods & App Store profiles
+        script: |
+          set -e
+          flutter build ios --config-only --release --no-codesign
+          if [ -f "ios/Podfile" ]; then
+            find . -name "Podfile" -execdir pod install \;
+          fi
+          xcode-project use-profiles
+      - name: Build signed iOS Release IPA
+        script: |
+          set -e
+          flutter build ipa --release \
+            --export-options-plist=/Users/builder/export_options.plist \
+            --dart-define=ADMOB_IOS_APP_OPEN_ID="${ADMOB_IOS_APP_OPEN_ID:-ca-app-pub-7700041399481940/9377747120}" \
+            --dart-define=ADMOB_IOS_INTERSTITIAL_ID="${ADMOB_IOS_INTERSTITIAL_ID:-ca-app-pub-7700041399481940/6807424107}"
+    artifacts:
+      - build/ios/ipa/*.ipa
+      - /tmp/xcodebuild_logs/*.log
+    publishing:
+      app_store_connect:
+        auth: integration
+        submit_to_testflight: true
+        submit_to_app_store: false
+
+  android-production-aab:
+    name: Android Production Release AAB (com.scanbinder.pdfconverter)
+    max_build_duration: 60
+    instance_type: linux_x2
+    environment:
+      flutter: stable
+      java: 17
+      vars:
+        PACKAGE_NAME: "com.scanbinder.pdfconverter"
+    scripts:
+      - name: Decode isolated upload keystore & write key.properties
+        script: |
+          set -e
+          if [ -n "$CM_KEYSTORE" ]; then
+            echo "$CM_KEYSTORE" | base64 --decode > "$CM_BUILD_DIR/android/app/pdf_converter_upload.jks"
+            cat <<EOF > "$CM_BUILD_DIR/android/key.properties"
+          storePassword=$CM_KEYSTORE_PASSWORD
+          keyPassword=$CM_KEY_PASSWORD
+          keyAlias=$CM_KEY_ALIAS
+          storeFile=pdf_converter_upload.jks
+          EOF
+          fi
+      - name: Pre-build Flutter quality gates (l10n, analyze, test)
+        script: |
+          set -e
+          flutter pub get
+          flutter gen-l10n
+          dart analyze
+          flutter test
+      - name: Build signed Android App Bundle (.aab)
+        script: |
+          set -e
+          flutter build appbundle --release \
+            --dart-define=ADMOB_ANDROID_APP_OPEN_ID="${ADMOB_ANDROID_APP_OPEN_ID:-ca-app-pub-7700041399481940/6577795176}" \
+            --dart-define=ADMOB_ANDROID_INTERSTITIAL_ID="${ADMOB_ANDROID_INTERSTITIAL_ID:-ca-app-pub-7700041399481940/4412506697}"
+    artifacts:
+      - build/app/outputs/bundle/release/*.aab
+      - build/app/outputs/mapping/release/mapping.txt

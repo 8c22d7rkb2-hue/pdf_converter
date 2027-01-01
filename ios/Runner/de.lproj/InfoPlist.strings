@@ -1,0 +1,6 @@
+"CFBundleDisplayName" = "PDF-Konverter";
+"NSCameraUsageDescription" = "Der Kamerazugriff wird ausschließlich lokal auf Ihrem Gerät verwendet, um Dokumente als PDF zu scannen.";
+"NSFaceIDUsageDescription" = "Face ID schützt den Zugriff auf vertrauliche PDF-Dokumente in Ihrem lokalen Tresor.";
+"NSPhotoLibraryUsageDescription" = "Der Zugriff auf Ihre Fotomediathek ermöglicht die Auswahl von Fotos zur lokalen Umwandlung in PDF-Dateien.";
+"NSPhotoLibraryAddUsageDescription" = "Ermöglicht das direkte Speichern exportierter PDF-Seitenbilder in Ihrer Fotomediathek.";
+"NSUserTrackingUsageDescription" = "Diese Kennung wird verwendet, um in der kostenlosen Version relevantere Werbung anzuzeigen und Wiederholungen zu begrenzen. Ihre PDF-Dokumente und Tresordateien bleiben zu 100 % lokal auf Ihrem Gerät.";

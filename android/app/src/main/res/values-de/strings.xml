@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PDF-Konverter</string>
+    <string name="widget_compact_2x2_name">PDF-Schnellscan (2×2)</string>
+    <string name="widget_compact_2x2_description">Direktzugriff auf Dokumentenscan und Foto zu PDF.</string>
+    <string name="widget_studio_4x2_name">PDF-Offline-Studio (4×2)</string>
+    <string name="widget_studio_4x2_description">Scan, Foto zu PDF, Komprimieren und zuletzt geöffnetes PDF.</string>
+    <string name="widget_action_scan">Scannen</string>
+    <string name="widget_action_photo_to_pdf">Foto-PDF</string>
+    <string name="widget_action_compress">Verkleinern</string>
+    <string name="widget_action_last_pdf_label">Letztes PDF:</string>
+    <string name="widget_action_last_pdf_empty">Bibliothek öffnen</string>
+    <string name="widget_preview_showcase_pdf_title">Vertrag_2026_A4.pdf</string>
+</resources>

@@ -1,0 +1,6 @@
+"CFBundleDisplayName" = "PDF-converter";
+"NSCameraUsageDescription" = "Cameratoegang wordt uitsluitend offline op uw apparaat gebruikt om documenten naar PDF-bestanden te scannen.";
+"NSFaceIDUsageDescription" = "Face ID beveiligt de toegang tot vertrouwelijke PDF-documenten in uw offline Privékluis.";
+"NSPhotoLibraryUsageDescription" = "Toegang tot uw fotobibliotheek maakt het mogelijk om foto’s te selecteren en lokaal naar PDF om te zetten.";
+"NSPhotoLibraryAddUsageDescription" = "Maakt het mogelijk om geëxporteerde PDF-pagina-afbeeldingen rechtstreeks in Foto’s te bewaren.";
+"NSUserTrackingUsageDescription" = "Deze identificatie wordt gebruikt om relevantere advertenties in de gratis versie te tonen en herhaling te beperken. Uw PDF-documenten en Privékluis blijven 100% offline en privé op uw apparaat.";

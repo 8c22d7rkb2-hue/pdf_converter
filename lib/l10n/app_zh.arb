@@ -1,0 +1,479 @@
+{
+  "@@locale": "zh",
+  "appTitle": "PDF轉換・壓縮・電子印章",
+  "studioSubtitle": "100% 離線高精準度文件工作室",
+  "offlinePrivacyBadge": "100% 離線處理 • 零雲端上傳",
+  "navStudio": "工作室",
+  "navLibrary": "文件庫",
+  "navVault": "保險箱",
+  "navSettings": "設定",
+  "sectionCoreTools": "PDF 工具",
+  "sectionSecurityAndVault": "安全防護與印章",
+  "toolPhotoToPdfTitle": "照片轉 PDF",
+  "toolPhotoToPdfSubtitle": "批次將 HEIC、JPG、PNG 轉為 PDF",
+  "toolCameraScanTitle": "相機掃描",
+  "toolCameraScanSubtitle": "自動邊緣校正與清晰黑白濾鏡",
+  "toolCompressPdfTitle": "PDF 壓縮",
+  "toolCompressPdfSubtitle": "縮減至 2 MB 以下方便網站上傳",
+  "toolMergeSplitTitle": "合併與整理",
+  "toolMergeSplitSubtitle": "多檔合併、擷取頁面、排序與旋轉",
+  "toolPdfToImageTitle": "PDF 轉圖片",
+  "toolPdfToImageSubtitle": "150 / 300 DPI 高畫質 JPG 或 PNG",
+  "toolHankoSignTitle": "簽名與電子印章",
+  "toolHankoSignSubtitle": "手寫簽名與朱紅印鑑蓋印",
+  "toolPasswordLockTitle": "密碼保護",
+  "toolPasswordLockSubtitle": "離線 AES PDF 加密與解鎖",
+  "toolPrivateVaultTitle": "私密保險箱",
+  "toolPrivateVaultSubtitle": "生物辨識保護的本機加密資料夾",
+  "paperA4": "A4",
+  "paperUsLetter": "US Letter",
+  "paperFitImage": "依圖片原始尺寸",
+  "defaultPaperBadge": "預設紙張：{paper}",
+  "@defaultPaperBadge": {
+    "placeholders": {
+      "paper": {
+        "type": "String"
+      }
+    }
+  },
+  "compressionLightTitle": "高畫質 (~200 DPI)",
+  "compressionLightSubtitle": "保留清晰列印畫質並適度縮減檔案",
+  "compressionBalancedTitle": "標準・網站上傳 (2 MB 以下)",
+  "compressionBalancedSubtitle": "專為求職、簽證與政府網站上傳最佳化",
+  "compressionMaxTitle": "極限壓縮 (~96 DPI)",
+  "compressionMaxSubtitle": "最小檔案容量，適合通訊軟體與郵件傳送",
+  "compressionBeforeLabel": "壓縮前",
+  "compressionAfterLabel": "壓縮後",
+  "compressionSavedPercent": "減少 {percent}%",
+  "@compressionSavedPercent": {
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "compressionSummaryTemplate": "{before} → {after}（減少 {percent}%）",
+  "@compressionSummaryTemplate": {
+    "placeholders": {
+      "before": {
+        "type": "String"
+      },
+      "after": {
+        "type": "String"
+      },
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "hankoStyleMaruin": "圓章（私章）",
+  "hankoStyleHizukein": "日期章（收發章）",
+  "hankoStyleKakuin": "方章（公司章／核准章）",
+  "hankoLegalNotice": "※本功能產生之印影為日常辦公視覺電子印章，並非政府憑證機構核發之數位憑證。",
+  "proTitle": "升級至無限離線 Pro",
+  "proZeroWatermarkBadge": "免費方案亦完全無浮水印",
+  "proPlanMonthlyTitle": "月費方案",
+  "proPlanYearlyTitle": "年費方案",
+  "proPlanLifetimeTitle": "終身版",
+  "proPlanLifetimeLabel": "一次買斷",
+  "restorePurchases": "恢復購買項目",
+  "settingsLegalSectionTitle": "關於與法律資訊",
+  "settingsPublisherLabel": "發行者",
+  "settingsSupportEmailLabel": "支援服務",
+  "settingsOfflineGuarantee": "所有 PDF 轉換、壓縮與簽名皆 100% 於您的裝置本機完成，絕不上傳外部伺服器。",
+  "themeLightLabel": "淺色",
+  "themeDarkLabel": "深色",
+  "themeSystemLabel": "系統預設",
+  "languageSelectorLabel": "語言",
+  "foundationReadyBanner": "離線原生 PDF 引擎已就緒",
+  "importPdfButton": "匯入 PDF",
+  "recentDocumentsTitle": "最近的文件",
+  "viewAllLibraryButton": "查看全部",
+  "emptyRecentTitle": "工作室尚無 PDF 文件",
+  "emptyRecentSubtitle": "匯入現有 PDF，或點擊上方「相機掃描」、「照片轉 PDF」開始使用 — 100% 離線。",
+  "pageCountLabel": "{count} 頁",
+  "@pageCountLabel": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "encryptedBadgeLabel": "已加密",
+  "librarySearchHint": "依標題搜尋 PDF…",
+  "filterAllLabel": "全部",
+  "filterFavoritesLabel": "常用項目",
+  "newFolderButton": "+ 新增資料夾",
+  "newFolderDialogTitle": "新增資料夾",
+  "renameFolderDialogTitle": "重新命名資料夾",
+  "deleteFolderDialogTitle": "刪除此資料夾？",
+  "deleteFolderDialogBody": "資料夾內的 PDF 文件不會被刪除，仍會安全保留於文件庫中。",
+  "folderNameHint": "資料夾名稱",
+  "noFolderUnassigned": "未分類（全部文件庫）",
+  "sortRecentLabel": "最近開啟",
+  "sortNameAscLabel": "名稱 A–Z",
+  "sortSizeDescLabel": "檔案最大",
+  "emptyLibraryFilteredTitle": "找不到符合的文件",
+  "sourceImported": "已匯入",
+  "sourceCameraScan": "掃描",
+  "sourcePhotoToPdf": "照片 PDF",
+  "sourceCompressed": "已壓縮",
+  "sourceMerged": "已合併",
+  "sourceOrganized": "已整理",
+  "sourceSignedHanko": "已簽署",
+  "sourcePasswordLocked": "AES 加密",
+  "sourcePasswordUnlocked": "已解鎖",
+  "actionOpen": "開啟",
+  "actionShare": "分享",
+  "actionRename": "重新命名",
+  "actionMoveToFolder": "移至資料夾",
+  "actionMoveToVault": "移至私密保險箱",
+  "actionRemoveFromVault": "還原至文件庫",
+  "actionDelete": "刪除",
+  "actionCancel": "取消",
+  "actionSave": "儲存",
+  "actionCreate": "建立",
+  "renameDocumentDialogTitle": "重新命名 PDF",
+  "deleteDocumentDialogTitle": "永久刪除此 PDF？",
+  "deleteDocumentDialogBody": "此操作將從應用程式儲存空間移除此 PDF 本機檔案。",
+  "movedToVaultNotice": "已移至私密保險箱",
+  "viewerEncryptedTitle": "受密碼保護的 PDF",
+  "viewerEncryptedSubtitle": "請輸入密碼以於本機記憶體內開啟頁面，系統絕不會儲存您的密碼。",
+  "viewerPasswordHint": "輸入文件密碼",
+  "viewerUnlockButton": "解鎖並檢視",
+  "viewerInvalidPasswordError": "密碼不正確，請再試一次。",
+  "viewerPageCounter": "{current} / {total}",
+  "@viewerPageCounter": {
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "viewerQuickActionsBanner": "已開啟外部 PDF — 快速工具：",
+  "viewerDismissBanner": "關閉",
+  "vaultGateTitle": "生物辨識私密保險箱",
+  "vaultGateSubtitle": "移入保險箱的機密 PDF 將完全隱藏於「最近的文件」與「文件庫」之外，僅能透過指紋、臉部或裝置生物辨識解鎖。",
+  "vaultLockedCountBadge": "保險箱內受保護 PDF：{count} 份",
+  "@vaultLockedCountBadge": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "vaultUnlockCta": "解鎖私密保險箱",
+  "vaultPhaseReadyNote": "本機生物辨識防護已啟用。",
+  "settingsAppearanceSection": "外觀與語言",
+  "settingsPaperSection": "預設 PDF 紙張格式",
+  "settingsPaperAutoNote": "依地區自動套用標準尺寸（國際 A4／美規 US Letter），或於下方自訂。",
+  "settingsUseLocaleDefault": "自動 ({paper})",
+  "@settingsUseLocaleDefault": {
+    "placeholders": {
+      "paper": {
+        "type": "String"
+      }
+    }
+  },
+  "toolWorkspaceReadyTitle": "離線工作區",
+  "toolWorkspaceTargetDocument": "已選取 PDF：{title}",
+  "@toolWorkspaceTargetDocument": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "toolWorkspaceNoDocument": "準備好於本機離線處理您的檔案。",
+  "scanIntakeCameraTitle": "智慧相機文件掃描",
+  "scanIntakeCameraSubtitle": "自動偵測邊緣、梯形校正與文字增晰",
+  "scanIntakeGalleryTitle": "相簿與 HEIC 照片",
+  "scanIntakeGallerySubtitle": "批次選取多張 JPG、PNG 與 HEIC 照片",
+  "scanIntakeFilesTitle": "瀏覽圖片檔案",
+  "scanIntakeFilesSubtitle": "從「檔案」匯入 HEIC、PNG 或 JPG",
+  "filterOriginal": "原圖",
+  "filterCrispBw": "清晰黑白",
+  "filterMagicContrast": "智慧增晰",
+  "filterGrayscale": "灰階",
+  "filterApplyToAll": "套用濾鏡至所有頁面",
+  "cropEditorTitle": "四點透視裁切與濾鏡",
+  "cropResetFullPage": "重設全頁",
+  "cropRotate90": "旋轉 90°",
+  "cropApplyButton": "套用",
+  "cropBadgeAdjusted": "已裁切",
+  "pageMoveLeftTooltip": "往前移",
+  "pageMoveRightTooltip": "往後移",
+  "pageCropFilterAction": "裁切",
+  "addMorePagesButton": "新增頁面",
+  "clearAllPagesButton": "全部清除",
+  "marginPresetLabel": "邊界",
+  "marginNone": "無邊界",
+  "marginCompact": "窄邊界",
+  "marginStandard": "標準",
+  "outputFileNameLabel": "輸出檔案名稱",
+  "createPdfCtaPages": "建立 PDF ({count} 頁)",
+  "@createPdfCtaPages": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "exportingPdfProgress": "正在本機離線產生 PDF…",
+  "freePageLimitBanner": "免費方案每份 PDF 最多 {limit} 頁（完全無浮水印）。升級 Pro 可享無限頁數。",
+  "@freePageLimitBanner": {
+    "placeholders": {
+      "limit": {
+        "type": "int"
+      }
+    }
+  },
+  "upgradeToProShort": "升級 Pro",
+  "celebrationHeadline": "PDF 已就緒 • 無浮水印",
+  "celebrationStoredLocallyPill": "零浮水印 • 安全儲存於本機",
+  "celebrationSharePdfCta": "分享 PDF",
+  "celebrationOpenViewerCta": "開啟文件",
+  "celebrationDoneCta": "完成",
+  "pickerSelectPdfTitle": "選擇 PDF 文件",
+  "pickerSelectPdfSubtitle": "從本機文件庫選取，或瀏覽裝置上的檔案。",
+  "pickerChooseFromLibrary": "從文件庫選取",
+  "pickerBrowseDeviceFiles": "瀏覽檔案",
+  "unlockedCopyTitle": "{title} (已解鎖)",
+  "@unlockedCopyTitle": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "changePdfButton": "更換",
+  "compressorScreenTitle": "壓縮 PDF",
+  "compressorCtaButton": "壓縮 PDF",
+  "compressingProgressLabel": "正在離線壓縮…",
+  "compressionComparisonHeadline": "壓縮前：{before} → 壓縮後：{after}（減少 {percent}%！）",
+  "@compressionComparisonHeadline": {
+    "placeholders": {
+      "before": {
+        "type": "String"
+      },
+      "after": {
+        "type": "String"
+      },
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "portalReadyUnder2MbBadge": "2.0 MB 以下 • 符合網站上傳",
+  "proBadgeShort": "PRO",
+  "openCelebrationCardButton": "結果摘要",
+  "quotaRemainingAdvancedBanner": "今日免費進階匯出剩餘：{remaining}/{total} 次（無浮水印）",
+  "@quotaRemainingAdvancedBanner": {
+    "placeholders": {
+      "remaining": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "quotaDailyLimitReachedBanner": "今日 2 次免費進階匯出已用完。升級至 Pro 即可無限次離線壓縮、合併與簽署。",
+  "quotaProPortalTierBanner": "「標準・網站上傳 (2 MB 以下)」為 Pro 專屬功能。您可免費使用高畫質／極限壓縮，或升級至 Pro。",
+  "mergeSplitScreenTitle": "合併、分割與整理",
+  "tabMergePdfs": "合併 PDF",
+  "tabSplitOrganize": "分割與整理",
+  "mergeAddPdfsButton": "新增 PDF",
+  "mergeSummaryPill": "{fileCount} 份 PDF • 共 {pageCount} 頁",
+  "@mergeSummaryPill": {
+    "placeholders": {
+      "fileCount": {
+        "type": "int"
+      },
+      "pageCount": {
+        "type": "int"
+      }
+    }
+  },
+  "mergeCtaButton": "合併並輸出 PDF",
+  "mergeNeedAtLeastTwoHint": "請至少加入 2 份 PDF 檔案以調整順序並合併。",
+  "rangeInputHint": "頁碼範圍（例如 1-3, 5）",
+  "rangeSelectAction": "選取範圍",
+  "rangeExtractKeepAction": "僅擷取範圍",
+  "rangeErrorInvalid": "請輸入文件頁數範圍內的有效頁碼。",
+  "organizeSelectAll": "全選",
+  "organizeRotateSelected": "旋轉 90°",
+  "organizeDeleteSelected": "刪除已選",
+  "organizeResetOriginal": "重設",
+  "organizeExportCta": "匯出 PDF ({count} 頁)",
+  "@organizeExportCta": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "pdfToImagesScreenTitle": "PDF 轉圖片",
+  "formatJpgLabel": "JPG",
+  "formatPngLabel": "PNG",
+  "dpi150Label": "150 DPI (快速)",
+  "dpi300Label": "300 DPI (高解析列印)",
+  "exportAllPagesToggle": "匯出所有頁面",
+  "convertToImagesCta": "轉換為圖片",
+  "exportedImagesSummaryPill": "{count} 張圖片 • {dpi} DPI {format}",
+  "@exportedImagesSummaryPill": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "dpi": {
+        "type": "int"
+      },
+      "format": {
+        "type": "String"
+      }
+    }
+  },
+  "saveToPhotosCta": "儲存至相簿",
+  "exportZipCta": "匯出 .ZIP",
+  "shareImagesCta": "分享圖片",
+  "savedToPhotosSuccess": "已將 {count} 張圖片儲存至相簿",
+  "@savedToPhotosSuccess": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "quotaHankoProBanner": "電子印章（圓章、日期章與方章）屬於離線 Pro 功能；手寫簽名可於免費方案中使用。",
+  "quotaPasswordProBanner": "AES PDF 密碼加密與解鎖為 Pro 專屬功能。",
+  "quotaVaultProBanner": "生物辨識私密保險箱屬於離線 Pro 功能。",
+  "signHankoScreenTitle": "手寫簽名與電子印章",
+  "addSignatureButton": "+ 手寫簽名",
+  "addHankoButton": "+ 電子印章",
+  "savedStampsButton": "已存印章",
+  "noSavedStampsEmpty": "尚無已儲存的簽名或電子印章。",
+  "saveToStampsToggle": "儲存供日後重複使用",
+  "defaultSignatureStampLabel": "手寫簽名",
+  "signaturePadTitle": "繪製手寫簽名",
+  "inkColorBlack": "墨黑",
+  "inkColorNavy": "深藍",
+  "inkColorVermilion": "朱紅",
+  "nibWeightFine": "細字",
+  "nibWeightMedium": "適中",
+  "nibWeightBold": "粗體",
+  "actionUndo": "復原",
+  "actionClear": "清除",
+  "placeOnDocumentButton": "放置於頁面",
+  "pageChipLabel": "第 {page} 頁",
+  "@pageChipLabel": {
+    "placeholders": {
+      "page": {
+        "type": "int"
+      }
+    }
+  },
+  "pageChipWithStampsLabel": "第 {page} 頁 ({count})",
+  "@pageChipWithStampsLabel": {
+    "placeholders": {
+      "page": {
+        "type": "int"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "hankoGeneratorTitle": "製作電子印章",
+  "hankoTextFieldLabel": "印面文字（1–4 字）",
+  "hankoTopBandLabel": "上欄（部門／職稱）",
+  "hankoBottomBandLabel": "下欄（姓名／核准）",
+  "hankoSquareTextLabel": "方章文字",
+  "hankoCalendarGregorian": "西元 (YYYY.MM.DD)",
+  "hankoCalendarReiwa": "日本令和年號",
+  "hankoPickDateButton": "變更日期",
+  "hankoPresetCompleted": "済",
+  "hankoPresetApproved": "承認",
+  "hankoPresetInspected": "検収",
+  "hankoPresetConfidential": "秘",
+  "hankoPresetUrgent": "至急",
+  "stampScaleSmaller": "縮小 −",
+  "stampScaleLarger": "放大 +",
+  "stampRotateLeft": "−15°",
+  "stampRotateRight": "+15°",
+  "stampDuplicate": "複製",
+  "applyAndSavePdfCta": "套用並儲存 PDF ({count} 項)",
+  "@applyAndSavePdfCta": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "passwordStudioTitle": "PDF 密碼保護",
+  "tabLockPdf": "加密鎖定 (AES)",
+  "tabUnlockPdf": "移除密碼",
+  "openPasswordLabel": "開啟密碼（必填）",
+  "confirmOpenPasswordLabel": "確認開啟密碼",
+  "ownerPasswordOptionalLabel": "權限密碼（選填）",
+  "currentPdfPasswordLabel": "目前的 PDF 密碼",
+  "offlineAesReminder": "100% 離線 AES 加密 • 密碼絕不會上傳或儲存，請妥善保管您的密碼。",
+  "passwordMismatchError": "兩次輸入的密碼不一致。",
+  "passwordEmptyError": "請輸入密碼。",
+  "lockPdfCta": "加密並儲存 PDF",
+  "unlockPdfCta": "解鎖並移除密碼",
+  "vaultUnlockedTitle": "私密保險箱（已解鎖）",
+  "vaultAutoLockNotice": "切換至背景時將立即自動上鎖",
+  "vaultLockNowTooltip": "立即上鎖",
+  "vaultAddFromLibraryButton": "+ 將 PDF 加入保險箱",
+  "vaultEmptyUnlocked": "私密保險箱目前為空。將機密 PDF 移至此處即可從文件庫中隱藏。",
+  "vaultDeviceNotConfiguredError": "此裝置尚未設定生物辨識或螢幕鎖定，請先至系統「設定」啟用螢幕鎖定。",
+  "vaultAuthFailedError": "驗證已取消或失敗。",
+  "vaultAuthReason": "請驗證身分以解鎖離線私密保險箱",
+  "onboardingSkipButton": "略過",
+  "onboardingNextButton": "下一步",
+  "onboardingStartButton": "開始使用",
+  "onboardingSlide1Title": "100% 離線掃描與 PDF 轉換",
+  "onboardingSlide1Body": "在本機將相機掃描、照片與 HEIC 圖檔轉為清晰無浮水印的 PDF，零雲端上傳。",
+  "onboardingSlide2Title": "低於 2 MB 的智慧上傳壓縮",
+  "onboardingSlide2Body": "為求職、簽證與政府網站快速縮減 PDF 檔案大小，數秒內完成合併、分割與頁面旋轉。",
+  "onboardingSlide3Title": "手寫簽名、電子印鑑與私密保險箱",
+  "onboardingSlide3Body": "支援流暢手寫簽名、朱紅印章、AES 密碼加密與生物辨識私密保險箱。",
+  "onboardingPaperPrompt": "預設紙張尺寸",
+  "celebrationSaveToDeviceCta": "另存副本至裝置",
+  "celebrationSavedToDeviceToast": "已將 PDF 副本儲存至您的裝置。",
+  "celebrationRenameTooltip": "重新命名 PDF",
+  "librarySelectedCountLabel": "已選取 {count} 項",
+  "librarySelectAllTooltip": "全選",
+  "libraryClearSelectionTooltip": "取消選取",
+  "batchDeleteConfirmTitle": "確定要刪除所選的 {count} 份 PDF 嗎？",
+  "batchDeleteConfirmBody": "所選的 PDF 檔案將從您的離線文件庫中永久移除。",
+  "settingsReplayOnboardingButton": "重新觀看歡迎導覽",
+  "proSubtitle": "100% 離線處理 • 零雲端上傳 • 免費版與 Pro 均無浮水印",
+  "proActiveBadge": "Pro 已啟用",
+  "proActiveSubtitle": "所有離線 PDF 工具、電子印章、AES 加密、私密保險箱與無廣告體驗皆已解鎖。",
+  "proSettingsUpgradeSubtitle": "無限頁數、低於 2 MB 網站上傳壓縮、3 款電子印章、AES 密碼鎖、保險箱與零廣告。",
+  "proBenefitUnlimitedPages": "頁數與每日進階 PDF 匯出次數無上限",
+  "proBenefitPortalCompression": "低於 2 MB 求職與政府網站專用智慧壓縮",
+  "proBenefitHankoSuite": "3 款專業朱紅電子印章（圓印・日期印・方印）",
+  "proBenefitAesPassword": "完全離線 AES PDF 密碼加密與解鎖",
+  "proBenefitPrivateVault": "指紋與臉部生物辨識保護的私密保險箱",
+  "proBenefitAdFree": "100% 無廣告的專業文件工作坊",
+  "proBestValueBadge": "最超值",
+  "proYearlySubtitle": "按年計費 • 節省 58%",
+  "proLifetimeSubtitle": "買斷制 • 一次付費永久擁有，無後續扣款",
+  "proMonthlySubtitle": "彈性月訂方案 • 可隨時取消",
+  "proPeriodPerMonth": "{price} / 月",
+  "proPeriodPerYear": "{price} / 年",
+  "proContinueWithPlanCta": "繼續 — {price}",
+  "proProcessingLabel": "處理中…",
+  "proPurchaseRestoredToast": "已恢復 Pro 購買項目。",
+  "proNoPurchasesFoundToast": "此帳號查無先前的 Pro 購買紀錄。",
+  "proPurchaseErrorToast": "無法完成購買，請再試一次。",
+  "proApple312ComplianceNotice": "除非在當期結束前至少 24 小時取消，否則訂閱將自動續訂，並於當期結束前 24 小時內向您的帳號扣款。您可隨時前往商店帳號設定管理或取消訂閱。「終身買斷」為一次性付款，不會自動續訂。",
+  "privacyPolicyTitle": "隱私權政策",
+  "termsOfUseTitle": "使用條款"
+}
