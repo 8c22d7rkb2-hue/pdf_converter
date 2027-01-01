@@ -42,6 +42,142 @@
         "ar-SA": {
           "name": "PDF Converter Pro",
           "custom_app_name": "محول PDF"
+        },
+        "en-AU": {
+          "name": "PDF Converter Pro",
+          "custom_app_name": "PDF Converter"
+        },
+        "en-CA": {
+          "name": "PDF Converter Pro",
+          "custom_app_name": "PDF Converter"
+        },
+        "es-ES": {
+          "name": "Conversor PDF Pro",
+          "custom_app_name": "Conversor PDF"
+        },
+        "es-MX": {
+          "name": "Convertidor PDF Pro",
+          "custom_app_name": "Convertidor PDF"
+        },
+        "ca": {
+          "name": "Convertidor PDF Pro",
+          "custom_app_name": "Convertidor PDF"
+        },
+        "fr-FR": {
+          "name": "Convertisseur PDF Pro",
+          "custom_app_name": "Convertisseur PDF"
+        },
+        "fr-CA": {
+          "name": "Convertisseur PDF Pro",
+          "custom_app_name": "Convertisseur PDF"
+        },
+        "pt-BR": {
+          "name": "Conversor de PDF Pro",
+          "custom_app_name": "Conversor de PDF"
+        },
+        "pt-PT": {
+          "name": "Conversor de PDF Pro",
+          "custom_app_name": "Conversor de PDF"
+        },
+        "it": {
+          "name": "Convertitore PDF Pro",
+          "custom_app_name": "Convertitore PDF"
+        },
+        "nl-NL": {
+          "name": "PDF-converter Pro",
+          "custom_app_name": "PDF-converter"
+        },
+        "da": {
+          "name": "PDF-konverter Pro",
+          "custom_app_name": "PDF-konverter"
+        },
+        "sv": {
+          "name": "PDF-konverterare Pro",
+          "custom_app_name": "PDF-konverterare"
+        },
+        "no": {
+          "name": "PDF-konverterer Pro",
+          "custom_app_name": "PDF-konverterer"
+        },
+        "fi": {
+          "name": "PDF-muunnin Pro",
+          "custom_app_name": "PDF-muunnin"
+        },
+        "ko": {
+          "name": "PDF 변환기 Pro",
+          "custom_app_name": "PDF 변환기"
+        },
+        "zh-Hans": {
+          "name": "PDF 转换器 Pro",
+          "custom_app_name": "PDF 转换器"
+        },
+        "zh-Hant": {
+          "name": "PDF 轉換器 Pro",
+          "custom_app_name": "PDF 轉換器"
+        },
+        "hi": {
+          "name": "PDF कन्वर्टर Pro",
+          "custom_app_name": "PDF कन्वर्टर"
+        },
+        "id": {
+          "name": "Konverter PDF Pro",
+          "custom_app_name": "Konverter PDF"
+        },
+        "ms": {
+          "name": "Penukar PDF Pro",
+          "custom_app_name": "Penukar PDF"
+        },
+        "th": {
+          "name": "แปลงไฟล์ PDF Pro",
+          "custom_app_name": "แปลงไฟล์ PDF"
+        },
+        "vi": {
+          "name": "Chuyển Đổi PDF Pro",
+          "custom_app_name": "Chuyển Đổi PDF"
+        },
+        "tr": {
+          "name": "PDF Dönüştürücü Pro",
+          "custom_app_name": "PDF Dönüştürücü"
+        },
+        "he": {
+          "name": "ממיר PDF Pro",
+          "custom_app_name": "ממיר PDF"
+        },
+        "pl": {
+          "name": "Konwerter PDF Pro",
+          "custom_app_name": "Konwerter PDF"
+        },
+        "cs": {
+          "name": "Převodník PDF Pro",
+          "custom_app_name": "Převodník PDF"
+        },
+        "sk": {
+          "name": "Konvertor PDF Pro",
+          "custom_app_name": "Konvertor PDF"
+        },
+        "hu": {
+          "name": "PDF Konverter Pro",
+          "custom_app_name": "PDF Konverter"
+        },
+        "ro": {
+          "name": "Convertor PDF Pro",
+          "custom_app_name": "Convertor PDF"
+        },
+        "ru": {
+          "name": "PDF Конвертер Pro",
+          "custom_app_name": "PDF Конвертер"
+        },
+        "uk": {
+          "name": "PDF Конвертер Pro",
+          "custom_app_name": "PDF Конвертер"
+        },
+        "el": {
+          "name": "Μετατροπέας PDF Pro",
+          "custom_app_name": "Μετατροπέας PDF"
+        },
+        "hr": {
+          "name": "PDF Pretvarač Pro",
+          "custom_app_name": "PDF Pretvarač"
         }
       },
       "subscriptions": [
@@ -76,6 +212,142 @@
             "ar-SA": {
               "name": "اشتراك Pro السنوي",
               "description": "صفحات غير محدودة وضغط أقل من 2MB وأختام وبدون إعلانات"
+            },
+            "en-AU": {
+              "name": "Pro Studio Annual",
+              "description": "Unlimited PDF pages, ≤2MB compress, seals & ad-free"
+            },
+            "en-CA": {
+              "name": "Pro Studio Annual",
+              "description": "Unlimited PDF pages, ≤2MB compress, seals & ad-free"
+            },
+            "es-ES": {
+              "name": "Estudio Pro Anual",
+              "description": "PDF ilimitados, compresión ≤2MB, sellos y sin anuncios"
+            },
+            "es-MX": {
+              "name": "Estudio Pro Anual",
+              "description": "Páginas PDF ilimitadas, ≤2 MB, sellos y sin anuncios"
+            },
+            "ca": {
+              "name": "Estudi Pro Anual",
+              "description": "Pàgines PDF sense límit, ≤2MB, segells i sense anuncis"
+            },
+            "fr-FR": {
+              "name": "Pro Studio Annuel",
+              "description": "PDF illimité, compression ≤2 Mo, tampons et sans pub"
+            },
+            "fr-CA": {
+              "name": "Pro Studio Annuel",
+              "description": "Pages PDF illimitées, ≤2 Mo, sceaux et sans publicité"
+            },
+            "pt-BR": {
+              "name": "Pro Studio Anual",
+              "description": "PDF ilimitado, compressão ≤2MB, selos e sem anúncios"
+            },
+            "pt-PT": {
+              "name": "Pro Studio Anual",
+              "description": "PDF ilimitado, ≤2 MB, carimbos e sem publicidade"
+            },
+            "it": {
+              "name": "Pro Studio Annuale",
+              "description": "PDF illimitati, ≤2 MB, timbri e senza pubblicità"
+            },
+            "nl-NL": {
+              "name": "Pro Studio Jaarlijks",
+              "description": "Onbeperkt PDF, ≤2MB-compressie, stempels & reclamevrij"
+            },
+            "da": {
+              "name": "Pro Studio Årligt",
+              "description": "Ubegrænsede PDF-sider, ≤2MB, stempler & reklamefri"
+            },
+            "sv": {
+              "name": "Pro Studio Årsvis",
+              "description": "Obegränsade PDF-sidor, ≤2MB, stämplar & reklamfritt"
+            },
+            "no": {
+              "name": "Pro Studio Årlig",
+              "description": "Ubegrensede PDF-sider, ≤2MB, stempler & reklamefritt"
+            },
+            "fi": {
+              "name": "Pro Studio Vuositilaus",
+              "description": "Rajattomat PDF:t, ≤2 Mt pakkaus, leimat, ei mainoksia"
+            },
+            "ko": {
+              "name": "Pro 스튜디오 연간 구독",
+              "description": "무제한 PDF 페이지, ≤2MB 압축, 도장·서명 및 광고 제거"
+            },
+            "zh-Hans": {
+              "name": "Pro 工作室年度订阅",
+              "description": "无限页数 PDF、≤2MB 智能压缩、电子签章与无广告体验"
+            },
+            "zh-Hant": {
+              "name": "Pro 工作室年度訂閱",
+              "description": "無限頁數 PDF、≤2MB 智慧壓縮、電子簽章與無廣告體驗"
+            },
+            "hi": {
+              "name": "Pro स्टूडियो वार्षिक",
+              "description": "असीमित PDF पेज, ≤2MB कंप्रेस, मुहर व विज्ञापन-मुक्त"
+            },
+            "id": {
+              "name": "Pro Studio Tahunan",
+              "description": "PDF tanpa batas, kompres ≤2MB, stempel & bebas iklan"
+            },
+            "ms": {
+              "name": "Pro Studio Tahunan",
+              "description": "Halaman PDF tanpa had, mampat ≤2MB, cop & bebas iklan"
+            },
+            "th": {
+              "name": "Pro Studio รายปี",
+              "description": "หน้า PDF ไม่จำกัด บีบอัด ≤2MB ตราประทับ ไร้โฆษณา"
+            },
+            "vi": {
+              "name": "Pro Studio Hàng Năm",
+              "description": "Trang PDF vô hạn, nén ≤2MB, con dấu & không quảng cáo"
+            },
+            "tr": {
+              "name": "Pro Studio Yıllık",
+              "description": "Sınırsız PDF, ≤2MB sıkıştırma, mühür ve reklamsız"
+            },
+            "he": {
+              "name": "Pro Studio שנתי",
+              "description": "דפי PDF ללא הגבלה, דחיסה ≤2MB, חותמות וללא פרסומות"
+            },
+            "pl": {
+              "name": "Pro Studio – Roczny",
+              "description": "PDF bez limitu, kompresja ≤2MB, pieczęcie, bez reklam"
+            },
+            "cs": {
+              "name": "Pro Studio – Roční",
+              "description": "Neomezené PDF, komprese ≤2 MB, razítka a bez reklam"
+            },
+            "sk": {
+              "name": "Pro Studio – Ročné",
+              "description": "Neobmedzené PDF, kompresia ≤2 MB, pečiatky, bez reklám"
+            },
+            "hu": {
+              "name": "Pro Studio – Éves",
+              "description": "Korlátlan PDF, ≤2 MB tömörítés, pecsétek, reklámmentes"
+            },
+            "ro": {
+              "name": "Pro Studio – Anual",
+              "description": "PDF nelimitat, compresie ≤2 MB, ștampile, fără reclame"
+            },
+            "ru": {
+              "name": "Pro Studio — Годовая",
+              "description": "Безлимит PDF, сжатие ≤2 МБ, печати и без рекламы"
+            },
+            "uk": {
+              "name": "Pro Studio — Річна",
+              "description": "Безліміт PDF, стиснення ≤2 МБ, печатки й без реклами"
+            },
+            "el": {
+              "name": "Pro Studio — Ετήσια",
+              "description": "Απεριόριστα PDF, ≤2MB, σφραγίδες, χωρίς διαφημίσεις"
+            },
+            "hr": {
+              "name": "Pro Studio — Godišnja",
+              "description": "Neograničen PDF, sažimanje ≤2 MB, pečati i bez oglasa"
             }
           }
         },
@@ -110,6 +382,142 @@
             "ar-SA": {
               "name": "اشتراك Pro الشهري",
               "description": "وصول شهري كامل لجميع أدوات PDF والأختام والخزنة الخاصة"
+            },
+            "en-AU": {
+              "name": "Pro Studio Monthly",
+              "description": "Unlimited PDF tools, seals, AES lock & Private Vault"
+            },
+            "en-CA": {
+              "name": "Pro Studio Monthly",
+              "description": "Unlimited PDF tools, seals, AES lock & Private Vault"
+            },
+            "es-ES": {
+              "name": "Estudio Pro Mensual",
+              "description": "Herramientas PDF sin límite, sellos, AES y Caja fuerte"
+            },
+            "es-MX": {
+              "name": "Estudio Pro Mensual",
+              "description": "PDF ilimitado al mes, sellos, cifrado AES y Bóveda"
+            },
+            "ca": {
+              "name": "Estudi Pro Mensual",
+              "description": "Eines PDF sense límit, segells, AES i Caixa forta"
+            },
+            "fr-FR": {
+              "name": "Pro Studio Mensuel",
+              "description": "Outils PDF illimités, tampons, AES et coffre privé"
+            },
+            "fr-CA": {
+              "name": "Pro Studio Mensuel",
+              "description": "Outils PDF illimités, sceaux, AES et coffre privé"
+            },
+            "pt-BR": {
+              "name": "Pro Studio Mensal",
+              "description": "PDF ilimitado mensal, selos, AES e Cofre Privado"
+            },
+            "pt-PT": {
+              "name": "Pro Studio Mensal",
+              "description": "Ferramentas PDF mensais, selos, AES e Cofre Privado"
+            },
+            "it": {
+              "name": "Pro Studio Mensile",
+              "description": "Strumenti PDF illimitati, timbri, AES e Cassaforte"
+            },
+            "nl-NL": {
+              "name": "Pro Studio Maandelijks",
+              "description": "Maandelijks alle PDF-tools, stempels, AES & Privékluis"
+            },
+            "da": {
+              "name": "Pro Studio Månedligt",
+              "description": "Ubegrænset PDF månedligt, stempler, AES & Privat boks"
+            },
+            "sv": {
+              "name": "Pro Studio Månadsvis",
+              "description": "Obegränsad PDF månadsvis, stämplar, AES & Privat valv"
+            },
+            "no": {
+              "name": "Pro Studio Månedlig",
+              "description": "Ubegrenset PDF månedlig, stempler, AES & Privat hvelv"
+            },
+            "fi": {
+              "name": "Pro Studio Kuukausitilaus",
+              "description": "Rajattomat PDF-työkalut/kk, leimat, AES ja Turvaholvi"
+            },
+            "ko": {
+              "name": "Pro 스튜디오 월간 구독",
+              "description": "월간 무제한 PDF 도구, 전자도장, AES 잠금 및 보안 금고"
+            },
+            "zh-Hans": {
+              "name": "Pro 工作室月度订阅",
+              "description": "按月畅享无限 PDF 工具、电子签章、AES 加密与私密保险箱"
+            },
+            "zh-Hant": {
+              "name": "Pro 工作室月度訂閱",
+              "description": "按月暢享無限 PDF 工具、電子簽章、AES 加密與私密保險箱"
+            },
+            "hi": {
+              "name": "Pro स्टूडियो मासिक",
+              "description": "मासिक असीमित PDF टूल, मुहर, AES लॉक व प्राइवेट वॉल्ट"
+            },
+            "id": {
+              "name": "Pro Studio Bulanan",
+              "description": "Alat PDF bulanan tanpa batas, stempel, AES & Brankas"
+            },
+            "ms": {
+              "name": "Pro Studio Bulanan",
+              "description": "Alat PDF tanpa had bulanan, cop, AES & Peti Besi"
+            },
+            "th": {
+              "name": "Pro Studio รายเดือน",
+              "description": "ใช้ PDF ไม่จำกัดรายเดือน ตราประทับ AES และตู้เซฟ"
+            },
+            "vi": {
+              "name": "Pro Studio Hàng Tháng",
+              "description": "Công cụ PDF hàng tháng, con dấu, khóa AES & Kho riêng"
+            },
+            "tr": {
+              "name": "Pro Studio Aylık",
+              "description": "Aylık sınırsız PDF araçları, mühür, AES ve Özel Kasa"
+            },
+            "he": {
+              "name": "Pro Studio חודשי",
+              "description": "כלי PDF ללא הגבלה מדי חודש, חותמות, AES וכספת פרטית"
+            },
+            "pl": {
+              "name": "Pro Studio – Miesięczny",
+              "description": "Narzędzia PDF bez limitu, pieczęcie, szyfr AES i Sejf"
+            },
+            "cs": {
+              "name": "Pro Studio – Měsíční",
+              "description": "Neomezené nástroje PDF, razítka, šifra AES a Trezor"
+            },
+            "sk": {
+              "name": "Pro Studio – Mesačné",
+              "description": "Neobmedzené nástroje PDF, pečiatky, AES a Trezor"
+            },
+            "hu": {
+              "name": "Pro Studio – Havi",
+              "description": "Korlátlan PDF eszközök, pecsétek, AES és Privát Széf"
+            },
+            "ro": {
+              "name": "Pro Studio – Lunar",
+              "description": "Instrumente PDF nelimitate, ștampile, AES și Seif"
+            },
+            "ru": {
+              "name": "Pro Studio — Месячная",
+              "description": "Месячный безлимит PDF, печати, защита AES и сейф"
+            },
+            "uk": {
+              "name": "Pro Studio — Місячна",
+              "description": "Місячний безліміт PDF, печатки, захист AES і сейф"
+            },
+            "el": {
+              "name": "Pro Studio — Μηνιαία",
+              "description": "Μηνιαία εργαλεία PDF, σφραγίδες, AES & Χρηματοκιβώτιο"
+            },
+            "hr": {
+              "name": "Pro Studio — Mjesečna",
+              "description": "Mjesečni neograničeni PDF alati, pečati, AES i Trezor"
             }
           }
         }
@@ -147,6 +555,142 @@
         "ar-SA": {
           "name": "نسخة Pro مدى الحياة",
           "description": "فتح مدى الحياة لجميع أدوات PDF دفعة واحدة"
+        },
+        "en-AU": {
+          "name": "Pro Studio Lifetime",
+          "description": "One-time unlock for all offline Pro PDF tools"
+        },
+        "en-CA": {
+          "name": "Pro Studio Lifetime",
+          "description": "One-time unlock for all offline Pro PDF tools"
+        },
+        "es-ES": {
+          "name": "Estudio Pro de por vida",
+          "description": "Pago único: funciones PDF Pro sin conexión"
+        },
+        "es-MX": {
+          "name": "Estudio Pro de por vida",
+          "description": "Un solo pago: funciones PDF Pro sin conexión"
+        },
+        "ca": {
+          "name": "Estudi Pro Vitalici",
+          "description": "Pagament únic: eines PDF Pro sense connexió"
+        },
+        "fr-FR": {
+          "name": "Pro Studio à vie",
+          "description": "Achat unique : outils PDF Pro hors ligne"
+        },
+        "fr-CA": {
+          "name": "Pro Studio à vie",
+          "description": "Accès unique aux outils PDF Pro hors ligne"
+        },
+        "pt-BR": {
+          "name": "Pro Studio Vitalício",
+          "description": "Compra única: ferramentas PDF Pro offline"
+        },
+        "pt-PT": {
+          "name": "Pro Studio Vitalício",
+          "description": "Compra única das ferramentas PDF Pro offline"
+        },
+        "it": {
+          "name": "Pro Studio a vita",
+          "description": "Acquisto unico: strumenti PDF Pro offline"
+        },
+        "nl-NL": {
+          "name": "Pro Studio Levenslang",
+          "description": "Alle offline Pro PDF-tools in één aankoop"
+        },
+        "da": {
+          "name": "Pro Studio Livstid",
+          "description": "Engangskøb af alle offline Pro PDF-værktøjer"
+        },
+        "sv": {
+          "name": "Pro Studio Livstid",
+          "description": "Engångsköp för alla offline Pro PDF-verktyg"
+        },
+        "no": {
+          "name": "Pro Studio Livstid",
+          "description": "Engangskjøp for alle offline Pro PDF-verktøy"
+        },
+        "fi": {
+          "name": "Pro Studio Elinikäinen",
+          "description": "Kertaostos: kaikki offline Pro PDF -työkalut"
+        },
+        "ko": {
+          "name": "Pro 스튜디오 평생 이용권",
+          "description": "한 번 결제로 모든 오프라인 Pro PDF 도구 평생 잠금 해제"
+        },
+        "zh-Hans": {
+          "name": "Pro 工作室终身版",
+          "description": "一次购买，永久解锁全部离线 Pro PDF 专业工具"
+        },
+        "zh-Hant": {
+          "name": "Pro 工作室終身版",
+          "description": "一次購買，永久解鎖所有離線 Pro PDF 專業工具"
+        },
+        "hi": {
+          "name": "Pro स्टूडियो लाइफटाइम",
+          "description": "सभी ऑफ़लाइन Pro PDF टूल्स एक बार में अनलॉक"
+        },
+        "id": {
+          "name": "Pro Studio Seumur Hidup",
+          "description": "Buka semua alat PDF Pro offline sekali beli"
+        },
+        "ms": {
+          "name": "Pro Studio Seumur Hidup",
+          "description": "Beli sekali: semua alat PDF Pro luar talian"
+        },
+        "th": {
+          "name": "Pro Studio ตลอดชีพ",
+          "description": "ซื้อครั้งเดียวปลดล็อก PDF Pro ออฟไลน์ครบ"
+        },
+        "vi": {
+          "name": "Pro Studio Trọn Đời",
+          "description": "Mua một lần, mở mọi công cụ PDF ngoại tuyến"
+        },
+        "tr": {
+          "name": "Pro Studio Ömür Boyu",
+          "description": "Tüm çevrimdışı Pro PDF araçlarını kalıcı aç"
+        },
+        "he": {
+          "name": "Pro Studio לכל החיים",
+          "description": "פתיחה חד-פעמית לכל כלי PDF Pro ללא אינטרנט"
+        },
+        "pl": {
+          "name": "Pro Studio – Na zawsze",
+          "description": "Odblokuj na stałe narzędzia Pro PDF offline"
+        },
+        "cs": {
+          "name": "Pro Studio – Doživotní",
+          "description": "Jednorázově odemkne offline nástroje Pro PDF"
+        },
+        "sk": {
+          "name": "Pro Studio – Doživotné",
+          "description": "Jednorazovo odomkne offline nástroje Pro PDF"
+        },
+        "hu": {
+          "name": "Pro Studio – Örökre",
+          "description": "Minden offline Pro PDF eszköz örök feloldása"
+        },
+        "ro": {
+          "name": "Pro Studio – Pe viață",
+          "description": "Acces permanent la funcțiile Pro PDF offline"
+        },
+        "ru": {
+          "name": "Pro Studio — Навсегда",
+          "description": "Разовая покупка всех офлайн-функций Pro PDF"
+        },
+        "uk": {
+          "name": "Pro Studio — Назавжди",
+          "description": "Разова купівля всіх офлайн-функцій Pro PDF"
+        },
+        "el": {
+          "name": "Pro Studio — Εφ' όρου ζωής",
+          "description": "Εφάπαξ αγορά όλων των offline εργαλείων PDF"
+        },
+        "hr": {
+          "name": "Pro Studio — Doživotno",
+          "description": "Jednokratna kupnja svih offline PDF alata"
         }
       }
     }
@@ -286,7 +830,7 @@
       "name": "Photo en PDF: Scanner, Signer",
       "subtitle": "Compresser, Fusionner & Créer",
       "promotionalText": "100 % hors ligne et sans filigrane : convertissez vos photos en PDF, numérisez vos documents, compressez sous 2 Mo, fusionnez et signez en toute confidentialité.",
-      "keywords": "convertir,convertisseur,signature,lecteur,document,image,jpg,diviser,converter,photo,to,compress",
+      "keywords": "convertir,convertisseur,signature,lecteur,document,image,jpg,diviser,converter,reduire,to,compress",
       "description": "Convertissez vos photos en PDF, numérisez vos documents, compressez vos PDF sous 2 Mo, fusionnez ou divisez vos pages et signez hors ligne — 100 % en local sur votre téléphone, sans compte, sans cloud et sans aucun filigrane.\n\n• Confidentialité 100 % Hors Ligne : Conversion, scan, compression, signature et chiffrement AES restent strictement sur votre appareil.\n• Zéro Filigrane — Même en Gratuit : Exportez des PDF A4 propres sans logo imposé.\n• Photo en PDF (HEIC, JPG, PNG) & Scanner PDF : Import par lot, recadrage automatique des bords et filtres Noir & Blanc nets.\n• Compresser PDF (≤ 2 Mo) : 3 niveaux dont le mode Portail (≤ 2 Mo) idéal pour CV, visas et démarches administratives.\n• Fusionner, Diviser & PDF en Images : Combinez plusieurs PDF, réorganisez ou pivotez les pages et exportez en JPG/PNG 150 ou 300 DPI.\n• Signature PDF, Tampons, Mot de Passe AES & Coffre Biométrique : Signez au doigt, ajoutez un tampon daté et verrouillez vos fichiers sensibles.\n\nNote : Les signatures et cachets visuels sont destinés aux flux documentaires courants et ne constituent pas des certificats cryptographiques qualifiés.\n\nOptions Pro Studio :\nLe plan gratuit inclut Photo & Scan vers PDF sans filigrane (jusqu'à 5 pages/doc) + 2 exports avancés par jour. Passez à Pro pour des pages et exports illimités, la compression ≤ 2 Mo, les tampons, le verrouillage AES, le coffre biométrique et zéro publicité — en abonnement Mensuel ou Annuel (renouvellement automatique sauf résiliation au moins 24 h avant la fin de la période dans les réglages App Store) ou Achat Unique à Vie.\n\nConditions d'utilisation (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPolitique de confidentialité: https://sorastudioad.blogspot.com/2026/12/pdf-converter-signer-privacy-policy.html",
       "whatsNew": "Première version : conversion Photo en PDF 100 % hors ligne, scanner, compression ≤ 2 Mo, fusion, signature et chiffrement AES.",
       "supportUrl": "https://sorastudioad.blogspot.com/2026/12/pdf-converter-signer-privacy-policy.html",
@@ -366,7 +910,7 @@
       "name": "PDF変換・圧縮・結合：写真をPDF化＆電子印鑑スキャン",
       "subtitle": "書類スキャン・分割・作成・手書き署名・ハンコ作成・履歴書",
       "promotionalText": "登録不要・完全オフラインでクラウド送信ゼロ！写真や書類スキャンを透かしなしでPDF変換、Web提出用2MB以下へのPDF圧縮、複数結合・分割、手書き署名、令和対応の日付印・丸印・角印、AES暗号化まで1台で完結。",
-      "keywords": "無料,画像,変換,保存,閲覧,印刷,データ,容量,縮小,軽量,丸印,日付印,角印,認印,はんこ,サイン,暗号,ロック,解除,パスワード,リーダー,ビューア,カメラ,アルバム,ファイル,画像圧縮,社印",
+      "keywords": "無料,画像,契約書,保存,閲覧,印刷,データ,容量,縮小,軽量,丸印,日付印,角印,認印,はんこ,サイン,暗号,ロック,解除,パスワード,リーダー,ビューア,カメラ,アルバム,ファイル,画像圧縮,社印",
       "description": "写真をPDFに変換、書類カメラスキャン、Web提出用の2MB以下PDF圧縮、複数PDFの結合・分割、手書き署名、さらに本格的な朱色の電子印鑑（丸印・日付印・角印）まで。会員登録不要・クラウド送信ゼロの「100%端末内オフライン処理」で、無料プランでも透かし（ウォーターマーク）は一切入りません。\n\n• 完全オフライン＆クラウド送信ゼロ：PDF変換・圧縮・結合・署名・印鑑・AES暗号化のすべてがスマホ内のみで完結。機密書類や履歴書も外部サーバーへ送信されません。\n• 無料プランでも透かし一切なし：A4・USレター・画像サイズ合わせに対応し、余計なロゴ透かしなしで綺麗なPDFを即座に保存・共有・印刷できます。\n• 写真をPDF化＆高精度書類スキャン：HEIC・JPG・PNGの一括変換に加え、自動台形補正・くっきり白黒・マジックコントラスト対応のスキャナーを搭載。\n• 3段階スマートPDF圧縮（2MB以下ポータル提出モード）：高画質（200 DPI）・Web提出・就活・行政申請向けの標準（2MB以下目標）・最大軽量化（96 DPI）で削減率を即座に比較。\n• PDF結合・分割・ページ整理・画像変換：複数PDFの結合、ページ抽出・削除・90度回転、さらに150 / 300 DPIの高画質JPG・PNG（ZIP一括出力）に対応。\n• 手書き署名＆3種の本格電子印鑑（朱色）：筆圧感のある滑らかなサインと、縦書き丸印・和暦（令和）＆西暦対応の日付印・角印（済・承認・検収・秘・至急）をPDFへ鮮明に押印。\n• AESパスワード保護＆生体認証プライベート金庫：PDFのパスワード暗号化・解除と、生体認証で隠せるローカル金庫フォルダを搭載。\n\n※電子印鑑に関するご注意：本機能で作成される印影は日常業務・書類提出向けの視覚的な電子印鑑であり、電子署名法に基づく認証局発行の電子証明書ではありません。\n\nオフラインProアップグレードについて：\n無料プランでも透かしなしで写真・スキャンPDF作成（1書類5ページまで無制限）および高度なPDFツール書き出し（1日2回まで）をご利用いただけます。Proではページ数無制限（最大500ページ）、全ツール回数無制限、2MB以下Web提出用スマート圧縮、3種の電子印鑑フル機能、AESパスワード保護・解除、生体認証プライベート金庫、および広告非表示がすべて解放されます。月額プラン、年額プラン（自動更新サブスクリプション）、または買い切り永久ライセンス（1回払い）から選択可能です。定期サブスクリプションは現在の期間終了の24時間前までにApp Storeのアカウント設定で解約しない限り自動更新されます。\n\n利用規約 (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nプライバシーポリシー: https://sorastudioad.blogspot.com/2026/12/pdf-converter-signer-privacy-policy.html",
       "whatsNew": "初回リリース：完全オフライン・透かしなしの写真PDF変換、自動台形補正スキャナー、2MB以下スマートPDF圧縮、結合・分割、電子印鑑（丸印・日付印・角印）＆手書き署名、AESパスワード保護を搭載。",
       "supportUrl": "https://sorastudioad.blogspot.com/2026/12/pdf-converter-signer-privacy-policy.html",
@@ -426,7 +970,7 @@
       "name": "Transformar Foto em PDF, Criar",
       "subtitle": "Imagem, Comprimir e Assinatura",
       "promotionalText": "100% offline e sem marca d'água: transforme fotos em PDF, escaneie documentos, comprima abaixo de 2 MB, junte ou divida páginas e adicione assinatura digital.",
-      "keywords": "para,converter,conversor,juntar,assinar,digital,scanner,escanear,leitor,dividir,jpg,converter,reduce",
+      "keywords": "para,converter,conversor,juntar,assinar,digital,scanner,escanear,leitor,dividir,jpg,reduzir,reduce",
       "description": "Transforme foto em PDF, digitalize documentos com a câmera, comprima PDF para menos de 2 MB, junte ou divida páginas e adicione sua assinatura — 100% offline no seu celular, sem cadastro, sem nuvem e zero marca d'água mesmo no plano grátis.\n\n• Privacidade 100% Offline no Aparelho: Conversão, scanner, compressão, assinatura e senha AES rodam localmente sem enviar seus arquivos para servidores.\n• Zero Marca d'Água no Plano Grátis: Gere arquivos PDF A4 limpos e profissionais para currículos, contratos e faculdade.\n• Transformar Foto e Imagem para PDF + Scanner: Converta HEIC, JPG e PNG em lote ou escaneie documentos com recorte automático e filtro P&B nítido.\n• Comprimir PDF (≤ 2 MB para Portais): 3 níveis de compressão com comparativo imediato de tamanho antes e depois.\n• Juntar, Dividir, Girar e PDF para JPG/PNG: Una vários PDFs, extraia páginas e exporte imagens em 150 ou 300 DPI.\n• Assinar PDF, Carimbos, Senha AES e Cofre Biométrico: Assinatura vetorial fluida, carimbos com data, proteção por senha e cofre privado.\n\nAviso: Assinaturas e carimbos visuais destinam-se ao uso cotidiano em documentos e não substituem certificados digitais ICP governamentais.\n\nOpções Pro Studio:\nO plano gratuito inclui Foto e Scanner para PDF sem marca d'água (até 5 páginas/doc) + 2 exportações avançadas por dia. Desbloqueie o Pro para páginas e exportações ilimitadas, compressão ≤ 2 MB, carimbos completos, senha AES, cofre biométrico e zero anúncios — em assinatura Mensal ou Anual (renovação automática salvo cancelamento pelo menos 24 horas antes nos Ajustes da App Store) ou Compra Única Vitalícia.\n\nTermos de Uso (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPolítica de Privacidade: https://sorastudioad.blogspot.com/2026/12/pdf-converter-signer-privacy-policy.html",
       "whatsNew": "Lançamento inicial: Foto para PDF 100% offline sem marca d'água, scanner, compressão ≤ 2 MB, juntar/dividir, assinatura e senha AES.",
       "supportUrl": "https://sorastudioad.blogspot.com/2026/12/pdf-converter-signer-privacy-policy.html",
@@ -436,7 +980,7 @@
       "name": "Converter Foto em PDF & Scan",
       "subtitle": "Comprimir, Juntar e Assinar",
       "promotionalText": "100% offline e sem marca de água: converta fotos para PDF, digitalize documentos, comprima abaixo de 2 MB, junte páginas e assine PDFs no telemóvel.",
-      "keywords": "para,imagem,conversor,criar,digitalizar,scanner,dividir,assinatura,leitor,jpg,senha,converter",
+      "keywords": "para,imagem,conversor,criar,digitalizar,scanner,dividir,assinatura,leitor,jpg,senha,reduzir",
       "description": "Transforme foto em PDF, digitalize documentos com a câmera, comprima PDF para menos de 2 MB, junte ou divida páginas e adicione sua assinatura — 100% offline no seu celular, sem cadastro, sem nuvem e zero marca d'água mesmo no plano grátis.\n\n• Privacidade 100% Offline no Aparelho: Conversão, scanner, compressão, assinatura e senha AES rodam localmente sem enviar seus arquivos para servidores.\n• Zero Marca d'Água no Plano Grátis: Gere arquivos PDF A4 limpos e profissionais para currículos, contratos e faculdade.\n• Transformar Foto e Imagem para PDF + Scanner: Converta HEIC, JPG e PNG em lote ou escaneie documentos com recorte automático e filtro P&B nítido.\n• Comprimir PDF (≤ 2 MB para Portais): 3 níveis de compressão com comparativo imediato de tamanho antes e depois.\n• Juntar, Dividir, Girar e PDF para JPG/PNG: Una vários PDFs, extraia páginas e exporte imagens em 150 ou 300 DPI.\n• Assinar PDF, Carimbos, Senha AES e Cofre Biométrico: Assinatura vetorial fluida, carimbos com data, proteção por senha e cofre privado.\n\nAviso: Assinaturas e carimbos visuais destinam-se ao uso cotidiano em documentos e não substituem certificados digitais ICP governamentais.\n\nOpções Pro Studio:\nO plano gratuito inclui Foto e Scanner para PDF sem marca d'água (até 5 páginas/doc) + 2 exportações avançadas por dia. Desbloqueie o Pro para páginas e exportações ilimitadas, compressão ≤ 2 MB, carimbos completos, senha AES, cofre biométrico e zero anúncios — em assinatura Mensal ou Anual (renovação automática salvo cancelamento pelo menos 24 horas antes nos Ajustes da App Store) ou Compra Única Vitalícia.\n\nTermos de Uso (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPolítica de Privacidade: https://sorastudioad.blogspot.com/2026/12/pdf-converter-signer-privacy-policy.html",
       "whatsNew": "Lançamento inicial: Foto para PDF 100% offline sem marca de água, scanner, compressão ≤ 2 MB, juntar e assinar.",
       "supportUrl": "https://sorastudioad.blogspot.com/2026/12/pdf-converter-signer-privacy-policy.html",
@@ -516,7 +1060,7 @@
       "name": "Photo & File Converter to PDF",
       "subtitle": "Compress, Combine & Sign Tool",
       "promotionalText": "Convert photos, HEIC, JPEG & PNG to PDF offline, shrink PDF file size under 2 MB, combine or split pages, add ink signatures, and lock confidential PDFs.",
-      "keywords": "free,jpeg,heic,pic,viewer,signer,compressor,unlock,password,lock,resize,printer,iphone,offline,stamp",
+      "keywords": "free,jpeg,heic,pic,viewer,signer,compressor,unlock,password,lock,resize,printer,ghép,offline,stamp",
       "description": "Convert photos to PDF, scan paper documents, shrink PDF file size under 2 MB, merge or split pages, and sign with smooth vector ink or electronic seals — 100% offline on your device with zero cloud uploads and zero watermarks.\n\n• 100% On-Device Offline Privacy: Every conversion, scan, compression, signature, and AES password runs locally on your phone. No account required and zero cloud servers.\n• Zero Watermarks — Even on Free Plan: Export clean, professional A4 and US Letter PDFs without forced branding stamps.\n• Photo, HEIC, JPG & PNG to PDF + Camera Scanner: Batch-convert gallery photos or scan documents with auto perspective crop and crisp B&W, Magic Contrast, or Grayscale filters.\n• 3-Tier Smart PDF Compressor (≤ 2 MB Portal Target): Choose Light (200 DPI), Balanced (≤ 2 MB tuned for job, visa & government portals), or Max (96 DPI) with instant Before-to-After size savings.\n• Merge, Split, Reorder & Rotate Pages: Combine multiple PDFs, extract custom page ranges, delete unwanted sheets, or rotate pages 90 degrees visually.\n• High-Resolution PDF to Images: Export PDF pages as sharp 150 DPI or 300 DPI JPG or PNG images to your gallery or a single ZIP archive.\n• Vector Ink Signature, Hanko Seals & AES Password Lock: Draw reusable smooth ink signatures, stamp custom round, date, or square seals, encrypt or unlock PDFs with AES passwords, and protect sensitive files in a Biometric Private Vault.\n\nNote on Visual Electronic Seals: Electronic stamps and visual signatures created in the app are designed for everyday personal and business document workflows and do not constitute government-issued cryptographic certificates.\n\nPro Studio Upgrade Options:\nThe free plan includes watermark-free Photo & Camera Scan to PDF (up to 5 pages per document) plus 2 free Advanced Tool exports every day. Upgrade to Pro for unlimited pages per document (up to 500), unlimited daily tool exports, ≤ 2 MB Portal Smart Compression, the 3-Style Electronic Hanko Seal Suite, Offline AES Password Lock & Unlock, Biometric Private Vault, and a 100% ad-free studio. Available as a Monthly ($2.99/month) or Annual ($14.99/year) auto-renewable subscription, or a Lifetime One-Time Purchase ($29.99). Payment is charged to your Apple ID account at confirmation of purchase. Subscriptions renew automatically unless canceled at least 24 hours before the end of the current period in App Store Account Settings.\n\nTerms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacy Policy: https://sorastudioad.blogspot.com/2026/12/pdf-converter-signer-privacy-policy.html",
       "whatsNew": "Initial release: 100% offline Photo to PDF converter, smart PDF compressor, page merger & splitter, vector ink signature, and AES password protection.",
       "supportUrl": "https://sorastudioad.blogspot.com/2026/12/pdf-converter-signer-privacy-policy.html",
@@ -526,7 +1070,7 @@
       "name": "PDF转换器 & 文档扫描：照片转PDF・压缩・电子签名",
       "subtitle": "图片转PDF・合并分割・印章盖章・文件加密与阅读器",
       "promotionalText": "免登录、零云端上传、免费版也无水印！100%本地离线完成照片转PDF、文档扫描、2MB以下智能压缩、PDF合并分割、手写电子签名、日期印章与AES密码保护。",
-      "keywords": "免费,手机,制作,生成,缩小,瘦身,相册,表格,简历,解锁,盖章,扫描仪,export,batch,reduce,size,flatten,binder,folio,vault",
+      "keywords": "免费,手机,制作,生成,缩小,瘦身,相册,表格,简历,解锁,电子章,扫描仪,export,batch,reduce,size,flatten,binder,folio,vault",
       "description": "照片轉PDF、相機文件掃描、2MB以下PDF壓縮、合併與分割頁面、手寫電子簽名與日式朱紅印章 — 免註冊、零雲端上傳，100%在手機本機離線完成，免費版也絕不加浮水印。\n\n• 100%本機離線隱私保護：所有PDF轉檔、掃描、壓縮、合併、簽名與AES密碼加密皆在裝置內執行，絕不上傳外部伺服器。\n• 免費版同樣零浮水印：支援A4與US Letter紙張格式，履歷、合約與申請文件乾淨俐落。\n• 照片轉PDF（HEIC、JPG、PNG）＆文件掃描：批次轉檔、自動四角梯形校正與高對比黑白濾鏡。\n• 3段智慧PDF壓縮（2MB以下求職／政府入口網站專用）：即時顯示壓縮前後容量與節省百分比。\n• PDF合併、分割、旋轉與高畫質轉圖片：支援頁面擷取與150 / 300 DPI JPG・PNG ZIP匯出。\n• 手寫電子簽名、日期印章、AES密碼鎖與生物辨識私密金庫：流暢筆跡簽名、圓印／日期印／方印與私密保險箱。\n\n提醒：本應用產生之視覺電子簽名與印章適用於日常文件簽核流程，並非政府憑證機構核發之加密數位憑證。\n\nPro專業版升級選項：免費版提供零浮水印照片與掃描轉PDF（每份最多5頁）及每日2次進階工具匯出。升級Pro即可解鎖無限頁數、無限次匯出、2MB以下專屬壓縮、完整電子印章組、AES密碼加密／解鎖、生物辨識金庫與無廣告體驗——提供月訂、年訂自動續訂方案（除非於當期結束至少24小時前至App Store帳戶設定取消，否則自動續訂）或買斷制永久授權。\n\n使用條款 (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\n隱私權政策: https://sorastudioad.blogspot.com/2026/12/pdf-converter-signer-privacy-policy.html",
       "whatsNew": "首发版本：100%离线无水印照片转PDF、文档扫描、2MB以下智能压缩、合并分割、电子签名印章与AES密码锁。",
       "supportUrl": "https://sorastudioad.blogspot.com/2026/12/pdf-converter-signer-privacy-policy.html",
